@@ -32,6 +32,33 @@ BAND_H = {'Grab bars and paper holder': [(2.62, 3.0)], 'Grab bars, valve and ben
           'Cabinets and vanity top': [(2.75, 2.96), (6.88, 7.08)], 'Washer box': [(3.0, 4.0)], 'TV above the fireplace': [(4.0, 6.0)]}   # blocking heights, ft above the slab
 
 
+SHEATH = 'ZIP System R-12 sheathing (7/16" ZIP OSB panel bonded to 2" polyiso, 2-1/2" thick)'   # owner, 2026-12-27
+BRACE_MIN = 4.0   # ft: ZIP R-12 braced wall panel, minimum length for walls up to 10' tall (ESR-3373 Table 1)
+BRACE_END = 10.0  # ft: the first braced panel starts within 10' of each end of a braced wall line (IRC R602.10.2.2)
+
+
+def bracing(R):
+    """ZIP R-12 counts as Method WSP bracing (ESR-3373), not continuous sheathing, so only full-height segments with no
+    opening that are at least 4' long are braced wall panels. For each exterior run: those segments, their total, and whether
+    one starts within 10' of each end. The garage door piers and anything short are flagged for a portal frame or the engineer."""
+    out = []
+    for r in R:
+        if r['kind'] != 'E': continue
+        cuts = sorted((o['span'][0], o['span'][1]) for o in r['openings'])
+        segs, a = [], r['a0']
+        for c0, c1 in cuts:
+            if c0 > a: segs.append((a, c0))
+            a = max(a, c1)
+        if r['a1'] > a: segs.append((a, r['a1']))
+        good = [g for g in segs if g[1] - g[0] >= BRACE_MIN - 0.02]
+        short = [g for g in segs if g[1] - g[0] < BRACE_MIN - 0.02 and g[1] - g[0] > 0.3]
+        ends = (good[0][0] - r['a0'], r['a1'] - good[-1][1]) if good else (r['len'], r['len'])
+        ok = bool(good) and max(ends) <= BRACE_END + 1e-6 and sum(ends) <= 12.0 + 1e-6
+        if r['len'] < BRACE_MIN: ok = None   # a short jog, part of the braced wall line beside it
+        out.append(dict(run=r, good=good, short=short, total=sum(g[1] - g[0] for g in good), ends=ends, ok=ok))
+    return out
+
+
 def ftype(w):
     return 'S' if w.get('frame') == 'S' else w['kind']
 
@@ -320,7 +347,7 @@ def build():
         if r['kind'] == 'S': notes.append('sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry')
         if r['kind'] == 'S' and any(o['kind'] == 'pocket' for o in r['openings']): notes.append('the pocket door D11 needs a 2x6 pocket frame here')
         if r['wet'] and r['kind'] == 'I': notes.append('plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1)')
-        if r['kind'] == 'E': notes.append('PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6\' o.c. and 12" from ends')
+        if r['kind'] == 'E': notes.append('PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6\' o.c. and 12" from ends; ZIP R-12 outside')
         if r['recesses']: notes.append('recessed manifold cabinet ' + ', '.join(c['id'] for c in r['recesses']) + ' (R-1): framed opening, see the recess schedule')
         bl = [b for b in BL if b['wall'] == r['n']]
         if bl: notes.append('blocking: ' + ', '.join(f"{b['what'].lower()} ({b['name']})" for b in bl))
@@ -355,10 +382,14 @@ def build():
         mid = (s0 + s1) / 2
         if o['otype'] == 'window':
             rm = ROOMS[o['room']]['name']
-            title = f"{o['id']} · window {ft_in(o['w'])} x {ft_in(o['h'])} · {rm}"
+            unit = 'casement' if len(o['sashes']) == 1 else 'casement pair (' + ' + '.join(ft_in(w_) for w_ in o['sashes']) + ' sashes)'
+            title = f"{o['id']} · {unit} {ft_in(o['w'])} x {ft_in(o['h'])} · {rm}"
             egress = ''
-            if ROOMS[o['room']]['kind'] == 'bed' and o['room'] != 'office':
-                egress = f"Bedroom: needs 5.7 sf net opening, 20\" clear width, 24\" clear height, sill ≤ 44\" (sill here {ft_in(o['sill'])}{' — too high' if o['sill'] > 44 / 12 else ''})"
+            if ROOMS[o['room']]['kind'] == 'bed' and o['room'] != 'office':   # bedrooms only (owner, 2026-12-27)
+                cw, ch = o['clear']
+                fails = [t for t, bad in (('clear width under 20"', cw < 20 / 12), ('clear height under 24"', ch < 2.0), ('under 5.7 sf clear', o['clear_sf'] < 5.7), ('sill over 44"', o['sill'] > 44 / 12)) if bad]
+                egress = (f"Bedroom: egress casement, {round(cw * 12)}\" x {round(ch * 12)}\" clear ({o['clear_sf']:.1f} sf, egress hinges), sill {ft_in(o['sill'])}: "
+                          + ('MEETS 5.7 sf / 20\" / 24\" / 44\" sill' if not fails else 'FAILS: ' + ', '.join(fails)))
             # outside the exterior wall
             probe = room_at(mid, line - 1.0) if o['axis'] == 'y' else room_at(line - 1.0, mid)
             out_dir = -1 if probe is None or probe['kind'] == 'outdoor' else 1
@@ -368,11 +399,11 @@ def build():
                     cands.append((mid + sh_, line + out_dir * d) if o['axis'] == 'y' else (line + out_dir * d, mid + sh_))
             tx, ty = pl.place(cands, 0.42 * len(o['id']) + 0.5, 1.05)
             box_tag(sh, tx, ty, o['id'], WIN_TAG, o['id'], title)
-            fields = [('Room', rm), ('Unit', f"{ft_in(o['w'])} wide x {ft_in(o['h'])} tall (scaled from the elevations)"), ('Rough opening', rough(o)),
+            fields = [('Room', rm), ('Unit', f"{unit}, {ft_in(o['w'])} wide x {ft_in(o['h'])} tall (width scaled from the elevations)"), ('Rough opening', rough(o)),
                       ('Head / sill', f"{ft_in(o['head'])} / {ft_in(o['sill'])} above slab"), ('Header', hd), ('Wall', f"wall {host['n']}" if host else '—')]
             if egress: fields.append(('Egress', egress))
             picks[o['id']] = dict(tag=o['id'], sub='Window · ' + rm, fields=fields)
-            win_rows.append((o['id'], [o['id'], rm, f"{ft_in(o['w'])} x {ft_in(o['h'])}", rough(o), f"{ft_in(o['head'])} / {ft_in(o['sill'])}", hd, egress or '—']))
+            win_rows.append((o['id'], [o['id'], rm, f"{unit}, {ft_in(o['w'])} x {ft_in(o['h'])}", rough(o), f"{ft_in(o['head'])} / {ft_in(o['sill'])}", hd, egress or '—']))
         else:
             kinds = {'entry': 'exterior entry door', 'french': 'French door pair', 'exterior': 'exterior door', 'overhead': 'overhead garage door', 'fire': '20-min fire-rated, self-closing', 'double': 'door pair',
                      'swing': 'swing door', 'opening': 'cased opening', 'pocket': 'pocket door', 'bypass': 'bypass (sliding) pair'}
@@ -431,7 +462,7 @@ def build():
     heated = [r for r in HOUSE['rooms'] if r['kind'] not in ('garage', 'outdoor')]
     vault = [r for r in heated if r['id'] in HOUSE['meta']['vault']['rooms']]
     ceil_flat = sum(r['area_sf'] for r in heated if r not in vault)
-    ceil_vault = sum(r['area_sf'] for r in vault) * math.hypot(12, 4) / 12
+    ceil_vault = sum(r['area_sf'] for r in vault) * math.hypot(1, HOUSE['meta']['vault']['rise_per_ft'])
     tub_shower_backer = (4 + 6 + 6) * 8 + (5.1 + 3.37 * 2) * 8 + (5.5 + 2.73) * 6   # shower walls to 8', tub surround to 6'
     garage_x = lf([r for r in R if r['garage']]) * CEIL + HOUSE['totals']['garage_sf']
     studs_total = sum(studs(r) for r in R)
@@ -441,24 +472,41 @@ def build():
         (None, ['Partitions, 2x4', f'{int_lf:,.0f} lf', f'{sum(studs(r) for r in inte if r["kind"] == "I")} studs 2x4 precut', 'PT bottom plate on slab']),
         (None, ['Laundry sound walls', f'{stag_lf:,.0f} lf', f'{sum(studs(r) for r in inte if r["kind"] == "S")} studs 2x4 precut on 2x6 plates', 'R-15 batt woven between the faces']),
         (None, ['Plates', f"2x6: {plates['2x6']:,.0f} lf · 2x4: {plates['2x4']:,.0f} lf", 'one bottom, two top', 'buy 16\' lengths: ' + f"{math.ceil(plates['2x6'] / 16 * 1.1)} x 2x6, {math.ceil(plates['2x4'] / 16 * 1.1)} x 2x4 (10% waste)"]),
-        (None, ['Wall sheathing', f'{(lf(ext) * (CEIL + 1) - op_area(ext)) / 32 * 1.1:,.0f} sheets 7/16" OSB 4x8', 'exterior walls incl. garage, rim to top plate, 10% waste', 'plus housewrap']),
+        (None, ['Wall sheathing', f'{(lf(ext) * (CEIL + 1) - op_area(ext)) / 32 * 1.1:,.0f} sheets ZIP System R-12 4x8', 'exterior walls incl. garage, rim to top plate, 10% waste', 'no housewrap: tape every seam with ZIP tape; 0.131" x 4" nails; 1x4 furring over it for the siding']),
         (None, ['Blocking', f"{sum(b['len'] for b in BL):,.0f} lf of bands", f"{len(BL)} bands (blocking schedule)", '2x6 to 2x10 offcuts']),
         (None, ['Roof trusses', f"{T['summary']['trusses']} trusses", 'roof framing schedule below', 'priced by the truss maker from their layout']),
         (None, ['Patio and porch rafters', f"{T['summary']['rafters']} rafters", '2x10 patio, 2x8 porch, at 24" o.c.', 'plus beams, ledger and hangers']),
         (None, ['Drywall, walls', f'{wall_board:,.0f} sf · {math.ceil(wall_board / 48 * 1.1)} sheets 1/2" 4x12', 'house walls, both faces of partitions, less openings', '']),
-        (None, ['Drywall, ceilings', f'{ceil_flat + ceil_vault:,.0f} sf · {math.ceil((ceil_flat + ceil_vault) / 48 * 1.1)} sheets 5/8" ceiling board 4x12', f'flat {ceil_flat:,.0f} sf + vault {ceil_vault:,.0f} sf (4:12)', 'trusses at 24" o.c.: 5/8" board']),
+        (None, ['Drywall, ceilings', f'{ceil_flat + ceil_vault:,.0f} sf · {math.ceil((ceil_flat + ceil_vault) / 48 * 1.1)} sheets 5/8" ceiling board 4x12', f'flat {ceil_flat:,.0f} sf + living room vault {ceil_vault:,.0f} sf (4:12)', 'trusses at 24" o.c.: 5/8" board']),
         (None, ['Drywall, garage', f'{garage_x:,.0f} sf · {math.ceil(garage_x / 48 * 1.1)} sheets 5/8" Type X 4x12', 'walls to the house and the ceiling', 'tape and seal for the house separation']),
         (None, ['Tile backer', f'{tub_shower_backer:,.0f} sf cement board', 'two showers to 8\', tub surround to 6\'', 'pedestal tub needs none']),
         (None, ['Studs, total', f'{studs_total:,} pcs', 'kings, jacks and corners included', 'add 10% for blocking and waste']),
     ]
+    BR = bracing(R)
+    brace_rows = []
+    for b in BR:
+        r = b['run']
+        rooms = ', '.join(ROOMS[n]['name'] if n in ROOMS else 'outside' for n in r['rooms'] if n != 'outside')
+        segs = ', '.join(ft_in(g[1] - g[0]) for g in b['good']) or 'none'
+        short = ', '.join(ft_in(g[1] - g[0]) for g in b['short'])
+        if b['ok'] is None: verdict = 'short jog: braced with the line it joins'
+        elif b['ok'] and not short: verdict = 'OK'
+        elif b['ok']: verdict = f'OK; piers under 4\' ({short}) don\'t count'
+        elif not b['good']: verdict = 'FAILS as WSP: no full-height panel 4\' long between the openings' + (f' (piers {short})' if short else '') + '; engineered shear wall (215 plf, force transfer around openings) or portal frames'
+        else: verdict = f'FAILS as WSP: no 4\' panel within 10\' of an end ({ft_in(b["ends"][0])} / {ft_in(b["ends"][1])}); engineer'
+        if any(o.get('kind') == 'overhead' for o in r['openings']): verdict += '; garage doors: portal frame (Method PFH/ABW) or engineered shear wall at the door piers'
+        brace_rows.append((r['id'], [f"wall {r['n']}", rooms, ft_in(r['len']), segs, ft_in(b['total']), verdict]))
     block_rows = [(None, [f"wall {b['wall']}", ROOMS[b['room']]['name'], b['name'], b['what'], b['how']]) for b in sorted(BL, key=lambda b: b['wall'])]
     notes = [
         'Datum 0,0 (blue target, top left of the drawing): where the outside face of the garage-door wall (X = 0) meets the line of the outside face of the master bedroom\'s rear wall (Y = 0). It is the rear-left corner of the layout string lines, not a wall corner: set it from those two lines. The grid is 5\'-0" each way from it; X runs to the right (toward the bedroom wing), Y toward the front (the porch). Every sheet uses it.',
         'Walls: 2x6 exterior, 2x4 interior (owner, 2026-10-13), drawn at stud depth (5-1/2" and 3-1/2"). Plumbing walls are 2x4 like the rest; where a 3" drain or vent goes through a plate, strap it (IRC R602.6.1).',
         'Laundry sound walls (green, owner 2026-10-13): 2x6 plates with 2x4 studs alternating faces at 12" o.c. (24" o.c. on each face), R-15 batt woven between, no stud touching both faces. They grow 2" into the laundry, so the master bedroom, master closet, mud room, master hall and powder room keep their A-1 sizes; the laundry is 2" smaller each way. D11 needs a 2x6 pocket frame.',
-        'Plate height 9\'-1 1/8" (PT plate, 104-5/8" precut studs, double top plate) for 9\'-0" ceilings. The kitchen and living vault is in the trusses (4:12 scissor bottom chords); no wall runs past the plate.',
-        'Headers: with 8\' heads there is 7-5/8" between the rough opening and the top plates, so exterior headers are 7-1/4" deep: 2-2x8 up to a 4\' opening, LVL above that (the two 9\' garage doors and the 8\' patio French doors: engineer to confirm, or raise the plate). Interior walls carry no roof: a flat 2x4 header with cripples (IRC R602.7.4).',
-        'Roof: trusses at 24" o.c. bearing on the exterior walls (roof framing schedule). The main trusses span front to rear on the A-2 ridge line; a 2-ply girder truss (G1) on the master-wing/kitchen line carries the master wing and garage trusses, so the wall under it is a partition. Hang every partition top plate with slip clips (no nails into the bottom chords) so truss uplift doesn\'t crack the ceilings.',
+        'Plate height 9\'-1 1/8" (PT plate, 104-5/8" precut studs, double top plate) for 9\'-0" ceilings. The living room vault (the only one, owner 2026-12-27) is in the trusses (4:12 scissor bottom chords under the 6:12 great-room trusses); no wall runs past the plate.',
+        'Sheathing (owner, 2026-12-27): ZIP System R-12 on every exterior wall, house and garage: a 7/16" ZIP OSB panel bonded to 2" polyiso (R-12), 2-1/2" thick, installed foam to the studs with 0.131" x 4" nails at 3" on the panel edges and 12" in the field (ESR-3373), every seam and the rough openings taped with ZIP tape (no housewrap). The wall grows 2" outward: walls are still laid out to the stud face, siding goes on 1x4 furring over the panels, windows and doors need 2-1/2" extension jambs or plywood bucks, and the porch ledger and patio beam bolts get longer.',
+        'Shear check for ZIP R-12 (ESR-3373, Huber): as prescriptive bracing it is equal to Method WSP (intermittent wood structural panels), NOT continuous sheathing, so only full-height panels of 4\' or more with no opening count, each braced panel needs 1/2" drywall on the inside, and nothing cuts through a braced panel. As an engineered shear wall it is rated 215 plf (wind or seismic, studs at 24" max, DF-L, aspect ratio 2:1 max). It is limited to Seismic Design Categories A to C (ER-0482 covers high seismic) and to areas where IRC wind design isn\'t required. The braced wall panel table checks every exterior wall.',
+        'Headers: with 8\' heads there is 7-5/8" between the rough opening and the top plates, so exterior headers are 7-1/4" deep: 2-2x8 up to a 4\' opening, LVL above that (the two 9\' garage doors and the 8\' patio French doors: engineer to confirm, or raise the plate). Interior walls carry no roof: a flat 2x4 header with cripples (IRC R602.7.4). Interior doors are 6\'-8" (owner, 2026-12-27), so their headers sit at about 6\'-10 1/2" with cripples above.',
+        'Roof: trusses at 24" o.c. bearing on the exterior walls (roof framing schedule). Truss direction (owner, 2026-12-27): east-west over the garage and master wing, north-south over the rest of the house (kitchen, dining, living, office, bedroom wing) on the A-2 ridge line. The roof peaks over the middle of the house (owner, 2026-12-27): the 6:12 main ridge runs the full length on the A-2 ridge line (Y 29\'-5"), about 22\' above the slab, hipped at both ends (the roof as seamless as possible, owner 2026-12-27), the east hip on the master wing\'s east wall; no covered walk, so the east eave steps out 5\' with the garage wall. The garage\'s projection toward the street is a 6:12 hip (ridge at X 15\'-4 1/2", about 17\'-10" above the slab), its ridge dying into the main roof\'s north slope with two valleys; 2-ply girder G2 across the garage on the front wall line (Y 53\'-9") carries the main trusses\' north ends there. Every pitch is 6:12 except the porches and the 8:12 accent gables (porch and garage bump-out). Scissor trusses (4:12 bottom chord) over the living room only; every other room has a flat 9\' ceiling, and every interior wall is a partition. Hang every partition top plate with slip clips (no nails into the bottom chords) so truss uplift doesn\'t crack the ceilings.',
+        'Windows (owner, 2026-12-27): every window is a casement. Only the bedroom windows (bedrooms 1-3 and the master) need to be egress size (owner, 2026-12-27); they get egress hinges: one sash at least 20" clear wide, 24" clear tall and 5.7 sf clear, sill no higher than 44" (IRC R310). Bedroom 3\'s 4\'-0" front window (W17) becomes a 2\'-6" egress casement mulled to a 1\'-6" casement, 4\'-6" tall with a 3\'-6" sill; the pantry and office windows (W15, W16) match it so the front elevation stays even, without needing egress.',
         'Door rough openings: leaf + 2" wide, + 2-1/2" tall; pockets 2 x leaf + 1". Window rough openings: unit + 1/2" each way (confirm with the window maker).',
         'Garage separation: 5/8" Type X on the garage side of the walls to the house and on the garage ceiling; D6 is a 20-minute self-closing door.',
         'Recessed manifold cabinets (purple, R-1): MF-K, MF-5, MF-3 and MF-4 sit in 2x4 partitions. Each is a framed opening: kings full height, a flat 2x4 header with cripples above, a flat 2x4 sill, and no cripples below it because the loop leaders come up out of the slab in that bay. Bore the bottom plate and sill 7/8" at each port; nothing else goes in the bay (no boxes, cable or pipe).',
@@ -469,20 +517,29 @@ def build():
         *[f"{k}: " + '; '.join(v) + '.' for k, v in RC.items() if v],
         'Datum: confirm the 0,0 layout corner with the surveyor\'s pins before the forms go in.',
         'Window sizes and heights are scaled from the elevations; confirm the window schedule with the supplier before framing.',
-        f"Bedroom 3's only window (W17, 4'x4') scales with a {ft_in(4.0)} sill: above the 44\" egress limit. Lower it or use a casement sized for egress.",
-        'Interior door heights are not on the plans (8\'-0" assumed to match the exterior doors on the elevations).',
-        'Roof trusses: the layout here is a draft from A-2. The truss maker designs the trusses, the hip and valley sets, the G1 girder and its end posts, and the over-framed 8:12 gables at the entry and office.',
-        'Heel: 12" energy heel assumed (full R-49 to the wall line); it sets the eave height on the elevations.',
+        'Window clear openings are estimated (sash less 5-1/2" each way); get each egress unit\'s published clear opening from the window maker before ordering.',
+        'Seismic Design Category for the lot: ZIP R-12 bracing per ESR-3373 is limited to SDC A to C. Confirm Powell\'s SDC and design wind speed with the building department; if it is D0 or wind design is required, the engineer designs the shear walls (ER-0482).',
+        'Main roof (owner, 2026-12-27): the 4:12 living room vault is the most a 6:12 scissor allows; the truss maker confirms it. Snow drift into the garage valleys per the truss maker.',
+        'Accent gables (owner, 2026-12-27): three 8:12 gables: over the office windows, over the entry on the porch beam, and over the garage\'s front bump-out, each with a cedar-tone timber truss bracket; the porch posts sit on stone bases. Every other roof is a 6:12 hip. Detail the accent gables\' over-framing with the truss maker.',
+        'Roof trusses: the layout here is a draft from A-2. The truss maker designs the trusses, the hip and valley sets, the G2 girder and its end posts, and the over-framed 8:12 gables at the entry and office.',
+        f'Heel: {round(roof.HEEL * 12)}" energy heel (owner, 2026-12-27): full R-49 out past the wall line; it raises the eaves {round(roof.HEEL * 12) - 12}" over the 12" heel first drawn, so the fascia, soffit and the elevations go up with it. Block the heel with vented baffles at every truss bay.',
         'Fireplace insert: chimney chase framing through the vaulted living ceiling and roof; clearances per the insert\'s manual.',
         'Living room label on A-1 says 17\'-4" wide; the walls measure about 20\'-5". Framing follows the walls.',
-        'Foundation (slab assumed: the garage and mechanical floor drains, the radiant slab), thickened footings under G1\'s end posts and the patio and porch posts, anchor schedule.',
+        'Foundation (slab assumed: the garage and mechanical floor drains, the radiant slab), thickened footings under G2\'s end posts and the patio and porch posts, anchor schedule.',
     ]
+    fails = [b['run'] for b in BR if b['ok'] is False]
+    if fails:
+        open_items.insert(0, 'Shear with ZIP R-12: walls ' + ', '.join(str(r['n']) for r in fails) + ' (' + ', '.join(sorted({ROOMS[n]['name'] for r in fails for n in r['rooms'] if n in ROOMS})) +
+                          ') have windows or doors too close together for a 4\' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. '
+                          'Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.')
     sh.title_block(['Exterior 2x6 (brown), partitions 2x4 (tan), laundry sound walls 2x6 plate with staggered 2x4 studs (green).',
-                    'Tags: wall numbers in red circles, doors in tan boxes, windows in blue.', 'Roof trusses bear on the exterior walls and girder G1; every interior wall is non-bearing.'])
+                    'Tags: wall numbers in red circles, doors in tan boxes, windows in blue.', 'Roof trusses bear on the exterior walls and girder G2; every interior wall is non-bearing.'])
     tables = [
         dict(key='walls', title='Wall schedule', cols=['Wall', 'Type', 'Length', 'Between', 'Openings', 'Studs', 'Notes'], rows=wall_rows),
         dict(key='doors', title='Door schedule', cols=['Door', 'Name', 'Type', 'Leaf', 'Rough opening', 'Header', 'Between'], rows=door_rows),
         dict(key='windows', title='Window schedule', cols=['Window', 'Room', 'Unit', 'Rough opening', 'Head / sill', 'Header', 'Egress'], rows=win_rows),
+        dict(key='bracing', title='Braced wall panels (ZIP R-12)', lede='Exterior walls only. ZIP R-12 bracing counts as Method WSP: full-height panels 4\' or longer, no openings, 0.131" x 4" nails at 3"/12", 1/2" drywall inside. A first panel within 10\' of each end of the wall line. The engineer or the building department confirms the required lengths for the lot\'s wind and seismic numbers.',
+             cols=['Wall', 'Rooms', 'Length', 'Panels 4\' and up', 'Braced length', 'Check'], rows=brace_rows),
         dict(key='roof', title='Roof framing schedule', lede='Draft truss layout from A-2 (see the 3D model\'s roof trusses layer). Stations are feet from the datum. The truss maker designs the final layout.',
              cols=['Mark', 'Roof', 'Type', 'Span', 'Pitch', 'Peak above slab', 'Count', 'Where'], rows=T['rows']),
         dict(key='recesses', title='Recessed manifold cabinets', lede='R-1\'s manifold cabinets that sit in the 2x4 partitions. MF-1, MF-2 and MF-G are surface-mounted and need no framing.',
@@ -493,7 +550,7 @@ def build():
     summary = dict(ext_lf=round(ext_lf), int_lf=round(int_lf + stag_lf), studs=studs_total, wall_board=round(wall_board), ceiling_board=round(ceil_flat + ceil_vault), runs=len(R),
                    trusses=T['summary']['trusses'])
     legend = [(COL['2x6 exterior'], '2x6 exterior @ 16"'), (COL['2x4 partition'], '2x4 partition @ 16"'), (COL['2x6 plate, staggered 2x4 studs'], '2x6 plate, staggered 2x4 studs (laundry)'), (BLOCK, 'blocking')]
-    return dict(sheet=sh, legend=legend, picks=picks, tables=tables, notes=notes, open=open_items, summary=summary, runs=R, roof=T, blocking=BL)
+    return dict(sheet=sh, legend=legend, picks=picks, tables=tables, notes=notes, open=open_items, summary=summary, runs=R, roof=T, blocking=BL, bracing=BR)
 
 
 if __name__ == '__main__':

@@ -13,12 +13,12 @@ Reads plan/house.json; writes
 Bump VERSION below (and in contractor/sw.js) whenever the app changes so phones pick up the new copy.
 Python 3.8+, standard library only.
 """
-import base64, html, json, os, re, sys
+import base64, html, json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROOT = os.path.dirname(HERE)
-VERSION = 'v32'
+VERSION = 'v35'
 
 import plan, framing, electrical, plumbing, hvac, radiant   # noqa: E402
 import structure3d                                  # noqa: E402
@@ -162,7 +162,7 @@ def main():
     floor_svg = base64.b64encode(floor.svg().encode()).decode()
     t = HOUSE['totals']; hv = built['m1'][2]['summary']; el = built['e1'][2]['summary']
     facts = [('Heated', f"{t['heated_gross_sf']:,} sq ft"), ('Garage', f"{t['garage_gross_sf']:,} sq ft"), ('Porch / patio', f"{t['porch_sf']} / {t['patio_sf']} sq ft"),
-             ('Bedrooms', '3 + office'), ('Baths', '2 full + master + powder'), ('Ceilings', "9' · 4:12 vault"), ('Cooling', f"{hv['units']} mini-splits, {hv['heads']} heads"), ('Service', f"200 A ({el['amps']} A calc.)")]
+             ('Bedrooms', '3 + office'), ('Baths', '2 full + master + powder'), ('Ceilings', f"9' · {HOUSE['meta']['vault']['pitch']} vault"), ('Cooling', f"{hv['units']} mini-splits, {hv['heads']} heads"), ('Service', f"200 A ({el['amps']} A calc.)")]
     plans_html = []
     captions = [('A-1', 'First floor plan with room sizes and dimensions'), ('A-2', 'Roof plan over the floor plan: pitches, vaulted ceiling notes'), ('A-3', 'Site plan with the north arrow'),
                 ('A-3', 'Front and rear elevations'), ('A-4', 'Left and right elevations'), ('A-5', 'Floor plan with fixtures, cabinets and appliances')]
@@ -190,7 +190,7 @@ def main():
             d = sum(o['w'] * o['h'] for o in ops if 'head' not in o and o['kind'] != 'overhead')
             if e['kind'] == 'garage': env['garage_wall'] += e['len'] * 9 - d; env['doors'] += d
             else: env['walls'] += e['len'] * 9 - g - d; env['windows'] += g; env['doors'] += d; env['slab_ft'] += e['len']
-        if l['id'] in hvac.VAULT: env['vault'] += r['area_sf'] * 1.054
+        if l['id'] in hvac.VAULT: env['vault'] += r['area_sf'] * math.hypot(1, HOUSE['meta']['vault']['rise_per_ft'])
         else: env['ceiling'] += r['area_sf']
         env['volume'] += l['vol']
     prop = dict(version=VERSION, meta=HOUSE['meta'], totals=t, climate=CLIMATE, envelope_defaults=ENVELOPE,

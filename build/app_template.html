@@ -356,8 +356,8 @@ tbody tr:last-child td { border-bottom: 0; }
           <label class="toggle"><input type="checkbox" id="ly-elec" checked><span class="sw" style="background:#d08a00"></span> Electrical devices and lights (E-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-plumb" checked><span class="sw" style="background:#2c6aa0"></span> Plumbing: drains and PEX supply under the slab, vents up the walls and across the attic, stacks through the roof, floor drains (P-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-hvac" checked><span class="sw" style="background:#e3a05a"></span> HVAC: mini-split heads, outdoor units and line sets (M-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., scissors over the kitchen and living vault, girder G1 (S-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: massing from A-2</label>
+          <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., north-south the full length of the house, east-west over the garage hip, scissors over the living room vault, girder G2 (S-1)</label>
+          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: 6:12 hips, main ridge the full length, 8:12 accent gables</label>
           <label class="toggle"><input type="checkbox" id="ly-radiant" checked><span class="sw" style="background:#c62828"></span> Radiant floor heat: PEX loops in the slab, manifolds and the boiler (R-1); red zone 1, orange 2, blue 3, green garage. Turn the plan drawing off to see the slab</label>
           <label class="toggle"><input type="checkbox" id="ly-furn" checked><span class="sw" style="background:#dfe8df"></span> Fixtures, cabinets and appliances (A-5)</label>
           <label class="toggle"><input type="checkbox" id="ly-floor" checked><span class="sw" style="background:#ffffff"></span> Plan drawing on the floor and the slab (A-1); turn it off to see everything under the slab</label>
@@ -949,7 +949,7 @@ const EXT_MATS = { out: MAT.siding, in: MAT.wall }, INT_MATS = { in: MAT.wall };
 const wallBand = w => w.x1 - w.x0 >= w.y1 - w.y0 ? { axis: 'y', at: w.y0, t: w.y1 - w.y0, s0: w.x0, s1: w.x1 } : { axis: 'x', at: w.x0, t: w.x1 - w.x0, s0: w.y0, s1: w.y1 };
 for (const w of H.walls) {
   const b = wallBand(w), ext = w.kind === 'E', side = ext ? outSide(b.axis, b.at, b.t, b.s0, b.s1) : 0;
-  const data = ext ? { kind: 'wall', name: 'Exterior wall', text: `2x6 at 16" o.c., R-21 batts, sheathing and ${H.meta.siding || 'board-and-batten siding'} outside, 1/2" drywall inside; ${ftIn(b.s1 - b.s0)} segment` }
+  const data = ext ? { kind: 'wall', name: 'Exterior wall', text: `2x6 at 16" o.c., R-21 batts, ${H.meta.sheathing || 'sheathing'} and ${H.meta.siding || 'board-and-batten siding'} outside, 1/2" drywall inside; ${ftIn(b.s1 - b.s0)} segment` }
                    : { kind: 'wall', name: 'Interior wall', text: `2x4 partition, 1/2" drywall both faces; ${ftIn(b.s1 - b.s0)} segment` };
   for (const m of band(b.axis, b.at, b.t, b.s0, b.s1, 0, CEIL, side, data, ext ? G.ext : G.walls, ext ? EXT_MATS : INT_MATS)) if (m) m.userData.finish = ext && m.material === MAT.siding ? 'siding' : 'wall';
 }
@@ -974,6 +974,14 @@ for (const o of H.doors) {
   if (o.axis === 'y') box(s0, mid - th / 2, s1, mid + th / 2, 0, o.h, leaf, d, group); else box(mid - th / 2, s0, mid + th / 2, s1, 0, o.h, leaf, d, group);
 }
 for (const [x, y] of H.posts) box(x - 0.33, y - 0.33, x + 0.33, y + 0.33, 0, CEIL, MAT.post, { kind: 'post', name: 'Porch / patio post', text: 'Timber post (A-1, A-3)' }, G.ext);
+for (const [x, y] of H.posts) if (y > 60) box(x - 0.75, y - 0.75, x + 0.75, y + 0.75, 0, 2.75, MAT.stone, { kind: 'post', name: 'Porch post base', text: 'Stone base under the timber post (owner photo, 2026-12-27)' }, G.ext);
+{ // stone veneer on the garage's front gable wall, around its windows
+  const SD = { kind: 'wall', name: 'Garage front stone veneer', text: 'Stone veneer on the front garage wall (A-3; owner photo, 2026-12-27)' };
+  const wins = H.windows.filter(w => w.axis === 'y' && Math.abs(w.at - 70.093) < 0.3).map(w => [w.span[0], w.span[1], w.sill, w.head]).sort((p, q) => p[0] - q[0]);
+  let xa = 14.96;
+  for (const [a, b, sl, hd] of wins) { box(xa, 70.093, a, 70.27, 0, CEIL + 1.0, MAT.stone, SD, G.ext); box(a, 70.093, b, 70.27, 0, sl, MAT.stone, SD, G.ext); box(a, 70.093, b, 70.27, hd, CEIL + 1.0, MAT.stone, SD, G.ext); xa = b; }
+  box(xa, 70.093, 31.0, 70.27, 0, CEIL + 1.0, MAT.stone, SD, G.ext);
+}
 
 // ---------------------------------------------------------------- fixtures, cabinets and appliances (A-5)
 const FH = { wc: 1.4, tub: 1.8, lav: 2.8, sink: 3.0, shower: 0.1, drain: 0.05, cabinet: 3.0, island: 3.0, range: 3.0, ref: 6.0, dw: 2.9, washer: 3.2, dryer: 3.2, fireplace: 3.5 };
@@ -986,25 +994,65 @@ for (const f of H.fixtures) {
   box(x - w / 2, y - d / 2, x + w / 2, y + d / 2, 0, h, material, data, G.furn);
 }
 
-// ---------------------------------------------------------------- roof massing from A-2: hips over the wings at 6:12, eaves 1'-6" past the walls, a 2:12 porch shed
+// ---------------------------------------------------------------- roof massing (S-1 roof parts): the full-length main roof, the garage hip and three
+// accent gables; where parts overlap the higher surface shows, which makes the valleys
 layer('roof', function roof() {
-  const OH = 1.5, top = CEIL + 1.0;
-  function hip(x0, y0, x1, y1, pitch) {
-    x0 -= OH; y0 -= OH; x1 += OH; y1 += OH;
-    const w = x1 - x0, d = y1 - y0, run = Math.min(w, d) / 2, rise = run * pitch;
-    const along = w >= d; const r0 = along ? [x0 + run, (y0 + y1) / 2] : [(x0 + x1) / 2, y0 + run], r1 = along ? [x1 - run, (y0 + y1) / 2] : [(x0 + x1) / 2, y1 - run];
-    const P = (x, y, h) => { const m = M(x, y); return [m.x, h, m.z]; };
-    const c = [P(x0, y0, top), P(x1, y0, top), P(x1, y1, top), P(x0, y1, top)], a = P(...r0, top + rise), b = P(...r1, top + rise);
-    const tris = along ? [c[0], c[1], b, c[0], b, a, c[1], c[2], b, c[2], c[3], a, c[2], a, b, c[3], c[0], a]
-                       : [c[0], c[1], a, c[1], c[2], b, c[1], b, a, c[2], c[3], b, c[3], c[0], a, c[3], a, b];
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(tris.flat(), 3)); g.computeVertexNormals();
-    const m = new THREE.Mesh(g, MAT.roof); m.castShadow = true; m.userData = { kind: 'roof', name: 'Roof (massing)', text: 'Standing-seam metal; hips and gables per A-2. Massing only: the truss designer sets the real geometry.' }; pickables.push(m); G.roof.add(m);
+  const OH = 1.5, top = CEIL + 1.0, ST = DATA.struct3d || {};
+  const PARTS = ST.roof || [], TOPP = ST.top || top;
+  const P3 = (x, y, h) => { const m = M(x, y); return [m.x, h, m.z]; };
+  function partH(pt, x, y) {
+    const c = pt.axis === 'y' ? x : y, a = pt.axis === 'y' ? y : x;
+    let h = pt.H - pt.p * Math.abs(c - pt.r);
+    for (const [end, e] of pt.hips) h = Math.min(h, (pt.base || TOPP) + pt.p * (end === 'lo' ? a - e : e - a));
+    return pt.cap ? Math.min(h, pt.cap) : h;
   }
-  hip(0, 34.1, 31.0, 70.1, 0.5);        // garage
-  hip(5.4, 0, 31.0, 34.1, 0.5);         // master wing
-  hip(31.0, 5.1, 64.0, 53.7, 0.5);      // great room
-  hip(64.0, 5.1, 83.4, 53.7, 0.5);      // bedroom wing
-  hip(44.2, 0, 64.0, 16.4, 0.5);        // patio
+  function axisPts(lo, hi, extra) {   // grid lines about 0.5' apart, plus the ridge and hip break lines
+    const n = Math.max(2, Math.ceil((hi - lo) / 0.5)), v = [];
+    for (let i = 0; i <= n; i++) v.push(lo + (hi - lo) * i / n);
+    for (const e of extra) if (e > lo && e < hi) v.push(e);
+    return v.sort((p, q) => p - q).filter((e, i, arr) => i === 0 || e - arr[i - 1] > 0.02);
+  }
+  for (const pt of PARTS) {
+    const [x0, y0, x1, y1] = pt.rect, tris = [];
+    const Hc = pt.cap ? Math.min(pt.H, pt.cap) : pt.H, d = (pt.H - Hc) / pt.p;   // a flat top cuts the slopes at the cap
+    const hipBreaks = pt.hips.map(([end, e]) => end === 'lo' ? e + (Hc - (pt.base || TOPP)) / pt.p : e - (Hc - (pt.base || TOPP)) / pt.p);
+    const ridgeBreaks = d > 0 ? [pt.r - d, pt.r + d] : [pt.r];
+    const xs = axisPts(x0, x1, pt.axis === 'y' ? ridgeBreaks : hipBreaks), ys = axisPts(y0, y1, pt.axis === 'x' ? ridgeBreaks : hipBreaks);
+    const Z = ys.map(y => xs.map(x => partH(pt, x, y)));
+    for (let j = 0; j < ys.length - 1; j++) for (let i = 0; i < xs.length - 1; i++) {
+      const a = P3(xs[i], ys[j], Z[j][i]), b = P3(xs[i + 1], ys[j], Z[j][i + 1]), c = P3(xs[i + 1], ys[j + 1], Z[j + 1][i + 1]), d = P3(xs[i], ys[j + 1], Z[j + 1][i]);
+      const mid = partH(pt, (xs[i] + xs[i + 1]) / 2, (ys[j] + ys[j + 1]) / 2);   // split along the diagonal that follows a hip or valley
+      if (Math.abs((Z[j][i] + Z[j + 1][i + 1]) / 2 - mid) <= Math.abs((Z[j][i + 1] + Z[j + 1][i]) / 2 - mid)) tris.push(a, b, c, a, c, d); else tris.push(a, b, d, b, c, d);
+    }
+    const gl = [...(pt.gables || []).map(g => [...g, 'y']), ...(pt.xgables || []).map(g => [...g, 'x'])];
+    for (const [end, at, fin, ax] of gl) {   // gable walls: siding or stone up to the roof, an open timber gable on the porch and patio
+      const Q = (u, h) => ax === 'y' ? P3(u, at, h) : P3(at, u, h), H2 = (u) => ax === 'y' ? partH(pt, u, at) : partH(pt, at, u);
+      const ua = (ax === 'y' ? x0 : y0) + OH, ub = (ax === 'y' ? x1 : y1) - OH, eL = H2(ua), eR = H2(ub), pk = H2(pt.r), lo = pt.base || CEIL;
+      const face = [Q(ua, lo), Q(ub, lo), Q(ub, eR), Q(ua, lo), Q(ub, eR), Q(pt.r, pk), Q(ua, lo), Q(pt.r, pk), Q(ua, eL)];
+      if (fin !== 'open') {
+        const gf = new THREE.BufferGeometry(); gf.setAttribute('position', new THREE.Float32BufferAttribute(face.flat(), 3)); gf.computeVertexNormals();
+        const mf = new THREE.Mesh(gf, fin === 'stone' ? MAT.stone : MAT.siding); mf.userData = { kind: 'roof', name: 'Gable · ' + pt.name, text: fin === 'stone' ? 'Stone veneer gable with a timber truss bracket (owner photo, 2026-12-27)' : 'Board-and-batten gable with a timber truss bracket (owner photo, 2026-12-27)' };
+        pickables.push(mf); G.roof.add(mf);
+      }
+      if (pt.timber) {   // decorative timber truss in the gable: a collar, a king post and two struts, just proud of the face
+        const off = end === 'hi' ? 0.35 : -0.35, w = 0.3, half = (ub - ua) / 2, cz = lo + (pk - lo) * 0.38;
+        const at2 = at + off, R3 = (u, h) => ax === 'y' ? P3(u, at2, h) : P3(at2, u, h);
+        const tb = (au, az, bu, bz) => {
+          const a3 = R3(au, az), b3 = R3(bu, bz), len = Math.hypot(b3[0] - a3[0], b3[1] - a3[1], b3[2] - a3[2]);
+          const mesh = new THREE.Mesh(new THREE.BoxGeometry(len, w, w), MAT.post);
+          mesh.position.set((a3[0] + b3[0]) / 2, (a3[1] + b3[1]) / 2, (a3[2] + b3[2]) / 2);
+          mesh.lookAt(b3[0], b3[1], b3[2]); mesh.rotateY(Math.PI / 2);
+          mesh.userData = { kind: 'roof', name: 'Timber truss · ' + pt.name, text: 'Decorative timber gable truss, cedar-tone (owner photo, 2026-12-27)' }; pickables.push(mesh); G.roof.add(mesh);
+        };
+        const uL = pt.r - half * 0.62, uR = pt.r + half * 0.62, zL = H2(uL) - 0.25, zR = H2(uR) - 0.25;
+        tb(uL, cz, uR, cz); tb(pt.r, cz, pt.r, pk - 0.3); tb(pt.r, cz, uL + (pt.r - uL) * 0.35, zL + (pk - zL) * 0.35); tb(pt.r, cz, uR - (uR - pt.r) * 0.35, zR + (pk - zR) * 0.35);
+      }
+    }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(tris.flat(), 3)); g.computeVertexNormals();
+    const m = new THREE.Mesh(g, MAT.roof); m.castShadow = true;
+    m.userData = { kind: 'roof', name: 'Roof · ' + pt.name, text: `Standing-seam metal, ${Math.round(pt.p * 12)}:12. The 6:12 main ridge runs the full length of the house over the middle, hipped at both ends; the garage hip ties into it with valleys (S-1). Massing: the truss designer sets the real geometry.` };
+    pickables.push(m); G.roof.add(m);
+  }
   const a = M(31.0 - OH, 53.7), b = M(77.9 + OH, 62.24 + OH), rise = (b.z - a.z) * 2 / 12;
   const g = new THREE.BufferGeometry();
   g.setAttribute('position', new THREE.Float32BufferAttribute([a.x, top, a.z, b.x, top, a.z, b.x, top - rise, b.z, a.x, top, a.z, b.x, top - rise, b.z, a.x, top - rise, b.z], 3)); g.computeVertexNormals();

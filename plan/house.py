@@ -34,8 +34,8 @@ META = {
     'scale': '1/4" = 1\'-0"',
     'stories': 1,
     'ceiling_ft': 9.0,
-    'vault': {'rooms': ['kitchen', 'living'], 'pitch': '4:12',
-              'note': 'A-2: vaulted ceiling 4:12 over kitchen and living; all other interior ceilings 9\''},
+    'vault': {'rooms': ['living'], 'pitch': '4:12', 'rise_per_ft': 4 / 12,
+              'note': '4:12 vault over the living room only (owner, 2026-12-27; A-2 drew it over kitchen and living); the most a 6:12 scissor truss allows; kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9\''},
     'patio_vault': {'pitch': '6:12', 'note': 'A-2: 6:12 vaulted patio ceiling'},
     'roof': {
         'main_pitch': '6:12', 'gable_pitch': '8:12', 'porch_pitch': '2:12',
@@ -43,6 +43,7 @@ META = {
         'note': 'Hips and gables per A-2; 8:12 on the front entry gable and the gable over the office/entry, 2:12 shed over the front porch.',
     },
     'siding': 'vertical board-and-batten (tan), stone veneer on the front garage gable, cedar-tone posts and gable bracket at the entry',
+    'sheathing': 'ZIP System R-12 (7/16" ZIP panel + 2" polyiso, taped seams; owner 2026-12-27)',
     'ext_wall_ft': 0.46,   # 5-1/2": 2x6 as drawn
     'int_wall_ft': 0.293,  # 3-1/2": 2x4 as drawn
     'overall': {'width_ft': 83.44, 'depth_ft': 70.09,
@@ -90,12 +91,19 @@ ROOMS = [
 # Exterior windows: gaps in the A-1 exterior walls. Sizes on the elevations
 # (A-3, A-4) aren't dimensioned; heights and sills below are scaled off them
 # and are the open items the window supplier confirms.
-W25 = dict(w=2.5, h=5.0, head=8.0)    # the 2'-6" units: tall, divided-lite on the front
-W40 = dict(w=4.0, h=4.0, head=8.0)    # the 4'-0" units on the front porch wall
+# Every window is a casement (owner, 2026-12-27). 'sashes' are the operating
+# sash widths across the unit (two = a mulled pair). Only bedroom windows
+# (bedrooms 1-3 and the master; owner, 2026-12-27) are sized for egress: one sash
+# opens at least 20" wide, 24" tall and 5.7 sq ft clear with egress hinges,
+# sill no higher than 44" (IRC R310). Clear opening is estimated as the sash
+# less CLEAR_DEDUCT each way; the window maker confirms it.
+CLEAR_DEDUCT = 5.5 / 12
+W25 = dict(w=2.5, h=5.0, head=8.0, sashes=[2.5])            # the 2'-6" units: one tall casement, divided-lite on the front
+W40 = dict(w=4.0, h=4.5, head=8.0, sashes=[2.5, 1.5])       # the 4'-0" units on the front porch wall: a 2'-6" egress casement mulled to a 1'-6" casement
 WINDOWS = [
     dict(id='W1', room='master_bed', wall='rear', x=(17.507, 20.007), y=0.0, **W25),
     dict(id='W2', room='master_bed', wall='rear', x=(27.0, 29.5), y=0.0, **W25),
-    dict(id='W3', room='master_bath', wall='rear', x=(8.747, 13.247), y=5.08, w=4.5, h=3.0, head=8.0),
+    dict(id='W3', room='master_bath', wall='rear', x=(8.747, 13.247), y=5.08, w=4.5, h=3.0, head=8.0, sashes=[2.25, 2.25]),
     dict(id='W4', room='dining', wall='rear', x=(32.1, 34.6), y=5.08, **W25),
     dict(id='W5', room='dining', wall='rear', x=(35.94, 38.44), y=5.08, **W25),
     dict(id='W6', room='dining', wall='rear', x=(39.747, 42.247), y=5.08, **W25),
@@ -117,33 +125,34 @@ WINDOWS = [
 
 # Doors and cased openings. 'at' is the wall line, 'span' the opening along
 # it. Swings are from the A-1 door arcs. 'into' is the room the leaf swings
-# into. Interior heights are not on the plans: 8'-0" is assumed to match the
-# exterior doors on the elevations (open item).
+# into. Interior doors and door-width openings are 6'-8" (owner, 2026-12-27);
+# the three wide cased openings (O1-O3) stay 8'-0", like the exterior doors on
+# the elevations (open item).
 DOORS = [
     dict(id='D1', kind='entry', name='Front entry', between=('entry', 'porch'), axis='y', at=53.273, span=(45.793, 49.293), w=3.0, h=8.0, into='entry', ext=True),
     dict(id='D2', kind='french', name='Patio French doors', between=('living', 'patio'), axis='y', at=16.387, span=(51.033, 56.967), w=6.0, h=8.0, into='living', ext=True, leaves=2),
     dict(id='D3', kind='exterior', name='Garage service door', between=('garage', 'outside'), axis='y', at=36.673, span=(1.307, 4.433), w=3.0, h=6.667, into='garage', ext=True),
     dict(id='D4', kind='overhead', name='Garage door 1', between=('garage', 'outside'), axis='x', at=0.0, span=(41.073, 50.193), w=9.0, h=8.0, ext=True),
     dict(id='D5', kind='overhead', name='Garage door 2', between=('garage', 'outside'), axis='x', at=0.0, span=(54.073, 63.193), w=9.0, h=8.0, ext=True),
-    dict(id='D6', kind='fire', name='Garage to mud room', between=('garage', 'mud'), axis='y', at=42.213, span=(26.427, 29.553), w=3.0, h=8.0, into='mud'),
-    dict(id='D7', kind='double', name='Mechanical (from garage)', between=('garage', 'mechanical'), axis='x', at=30.54, span=(46.627, 51.753), w=5.0, h=8.0, into='garage', leaves=2),
-    dict(id='D8', kind='swing', name='Master bedroom', between=('master_hall', 'master_bed'), axis='y', at=17.54, span=(26.38, 29.5), w=3.0, h=8.0, into='master_bed'),
-    dict(id='D9', kind='opening', name='Master bed to bath', between=('master_bed', 'master_bath'), axis='x', at=16.167, span=(14.0, 17.12), w=3.0, h=8.0),
-    dict(id='D10', kind='opening', name='Master bath to closet', between=('master_bath', 'master_closet'), axis='y', at=24.167, span=(11.647, 14.273), w=2.5, h=8.0),
-    dict(id='D11', kind='pocket', name='Master closet to laundry', between=('master_closet', 'laundry'), axis='x', at=16.08, span=(25.307, 27.933), w=2.5, h=8.0),
-    dict(id='D12', kind='swing', name='Laundry', between=('mud', 'laundry'), axis='y', at=29.967, span=(19.167, 21.96), w=2.667, h=8.0, into='laundry'),
-    dict(id='D13', kind='swing', name='Powder', between=('mud', 'powder'), axis='y', at=27.647, span=(25.733, 28.36), w=2.5, h=8.0, into='powder'),
-    dict(id='D14', kind='opening', name='Pantry', between=('kitchen', 'pantry'), axis='y', at=44.9, span=(38.5, 41.127), w=2.5, h=8.0),
-    dict(id='D15', kind='swing', name='Coat closet', between=('entry', 'coat'), axis='x', at=43.707, span=(43.213, 45.333), w=2.0, h=8.0, into='entry'),
-    dict(id='D16', kind='french', name='Office French doors', between=('entry', 'office'), axis='x', at=51.08, span=(45.46, 50.587), w=5.0, h=8.0, into='office', leaves=2),
-    dict(id='D17', kind='swing', name='Bedroom 1', between=('hall', 'bed1'), axis='y', at=18.94, span=(64.94, 68.06), w=3.0, h=8.0, into='bed1'),
-    dict(id='D18', kind='bypass', name='Bedroom 1 closet', between=('bed1', 'bed1_closet'), axis='y', at=18.94, span=(70.127, 76.247), w=6.0, h=8.0),
-    dict(id='D19', kind='swing', name='Bath 1', between=('bed1', 'bath1'), axis='x', at=77.58, span=(6.027, 8.647), w=2.5, h=8.0, into='bath1'),
-    dict(id='D20', kind='swing', name='Bedroom 2 closet', between=('bed2', 'bed2_closet'), axis='y', at=21.233, span=(79.113, 81.74), w=2.5, h=8.0, into='bed2'),
-    dict(id='D21', kind='swing', name='Bedroom 2', between=('hall', 'bed2'), axis='x', at=68.54, span=(30.94, 33.567), w=2.5, h=8.0, into='bed2'),
-    dict(id='D22', kind='swing', name='Bath 2', between=('hall', 'bath2'), axis='x', at=68.54, span=(34.773, 37.4), w=2.5, h=8.0, into='bath2'),
-    dict(id='D23', kind='swing', name='Bedroom 3', between=('hall', 'bed3'), axis='y', at=39.98, span=(65.1, 67.887), w=2.667, h=8.0, into='bed3'),
-    dict(id='D24', kind='swing', name='Bedroom 3 closet', between=('bed3', 'bed3_closet'), axis='x', at=77.46, span=(41.46, 44.087), w=2.5, h=8.0, into='bed3'),
+    dict(id='D6', kind='fire', name='Garage to mud room', between=('garage', 'mud'), axis='y', at=42.213, span=(26.427, 29.553), w=3.0, h=6.667, into='mud'),
+    dict(id='D7', kind='double', name='Mechanical (from garage)', between=('garage', 'mechanical'), axis='x', at=30.54, span=(46.627, 51.753), w=5.0, h=6.667, into='garage', leaves=2),
+    dict(id='D8', kind='swing', name='Master bedroom', between=('master_hall', 'master_bed'), axis='y', at=17.54, span=(26.38, 29.5), w=3.0, h=6.667, into='master_bed'),
+    dict(id='D9', kind='opening', name='Master bed to bath', between=('master_bed', 'master_bath'), axis='x', at=16.167, span=(14.0, 17.12), w=3.0, h=6.667),
+    dict(id='D10', kind='opening', name='Master bath to closet', between=('master_bath', 'master_closet'), axis='y', at=24.167, span=(11.647, 14.273), w=2.5, h=6.667),
+    dict(id='D11', kind='pocket', name='Master closet to laundry', between=('master_closet', 'laundry'), axis='x', at=16.08, span=(25.307, 27.933), w=2.5, h=6.667),
+    dict(id='D12', kind='swing', name='Laundry', between=('mud', 'laundry'), axis='y', at=29.967, span=(19.167, 21.96), w=2.667, h=6.667, into='laundry'),
+    dict(id='D13', kind='swing', name='Powder', between=('mud', 'powder'), axis='y', at=27.647, span=(25.733, 28.36), w=2.5, h=6.667, into='powder'),
+    dict(id='D14', kind='opening', name='Pantry', between=('kitchen', 'pantry'), axis='y', at=44.9, span=(38.5, 41.127), w=2.5, h=6.667),
+    dict(id='D15', kind='swing', name='Coat closet', between=('entry', 'coat'), axis='x', at=43.707, span=(43.213, 45.333), w=2.0, h=6.667, into='entry'),
+    dict(id='D16', kind='french', name='Office French doors', between=('entry', 'office'), axis='x', at=51.08, span=(45.46, 50.587), w=5.0, h=6.667, into='office', leaves=2),
+    dict(id='D17', kind='swing', name='Bedroom 1', between=('hall', 'bed1'), axis='y', at=18.94, span=(64.94, 68.06), w=3.0, h=6.667, into='bed1'),
+    dict(id='D18', kind='bypass', name='Bedroom 1 closet', between=('bed1', 'bed1_closet'), axis='y', at=18.94, span=(70.127, 76.247), w=6.0, h=6.667),
+    dict(id='D19', kind='swing', name='Bath 1', between=('bed1', 'bath1'), axis='x', at=77.58, span=(6.027, 8.647), w=2.5, h=6.667, into='bath1'),
+    dict(id='D20', kind='swing', name='Bedroom 2 closet', between=('bed2', 'bed2_closet'), axis='y', at=21.233, span=(79.113, 81.74), w=2.5, h=6.667, into='bed2'),
+    dict(id='D21', kind='swing', name='Bedroom 2', between=('hall', 'bed2'), axis='x', at=68.54, span=(30.94, 33.567), w=2.5, h=6.667, into='bed2'),
+    dict(id='D22', kind='swing', name='Bath 2', between=('hall', 'bath2'), axis='x', at=68.54, span=(34.773, 37.4), w=2.5, h=6.667, into='bath2'),
+    dict(id='D23', kind='swing', name='Bedroom 3', between=('hall', 'bed3'), axis='y', at=39.98, span=(65.1, 67.887), w=2.667, h=6.667, into='bed3'),
+    dict(id='D24', kind='swing', name='Bedroom 3 closet', between=('bed3', 'bed3_closet'), axis='x', at=77.46, span=(41.46, 44.087), w=2.5, h=6.667, into='bed3'),
     dict(id='D25', kind='glass', name='Master shower glass door', between=('master_bath', 'master_bath'), axis='x', at=9.833, span=(19.9, 21.4), w=1.5, h=7.0),
     dict(id='O1', kind='opening', name='Kitchen to master hall', between=('kitchen', 'master_hall'), axis='x', at=30.54, span=(18.127, 21.54), w=3.4, h=8.0),
     dict(id='O2', kind='opening', name='Kitchen to mud room', between=('kitchen', 'mud'), axis='x', at=30.54, span=(38.193, 41.82), w=3.6, h=8.0),
@@ -166,7 +175,7 @@ FIXTURES = [
     dict(id='B1-SHR', room='bath1', kind='shower', name='Shower 5\' x 3\'-4"', at=(80.43, 14.15), size=(5.1, 3.37)),
     dict(id='B1-FD', room='bath1', kind='drain', name='Shower drain K-9135', at=(80.5, 14.02), size=(0.55, 0.54)),
     dict(id='PR-WC', room='powder', kind='wc', name='ADA toilet', at=(29.33, 23.59), size=(2.35, 1.67)),
-    dict(id='PR-LAV', room='powder', kind='lav', name='Lavatory (not drawn on A-5; assumed)', at=(26.0, 25.0), size=(1.5, 1.6)),
+    dict(id='PR-LAV', room='powder', kind='lav', name='Lavatory (owner 2026-12-27; not drawn on A-5)', at=(26.0, 25.0), size=(1.5, 1.6)),
     dict(id='LA-WASH', room='laundry', kind='washer', name='Washer (curved front loading)', at=(23.6, 23.3), size=(2.25, 2.5)),
     dict(id='LA-DRY', room='laundry', kind='dryer', name='Dryer (curved)', at=(23.6, 20.6), size=(2.25, 2.5)),
     dict(id='LA-CAB', room='laundry', kind='cabinet', name='Laundry cabinets / counter', at=(17.54, 26.117), size=(2.0, 7.366)),
@@ -390,6 +399,10 @@ def build():
         else:
             w['at'], w['span'] = w.pop('x'), list(w.pop('y'))
         w['sill'] = round(w['head'] - w['h'], 3)
+        w['type'] = 'casement'
+        big = max(w['sashes'])
+        w['clear'] = [round(big - CLEAR_DEDUCT, 3), round(w['h'] - CLEAR_DEDUCT, 3)]   # widest sash's clear opening, ft
+        w['clear_sf'] = round(w['clear'][0] * w['clear'][1], 2)
         windows.append(w)
     heated = [r for r in rooms if r['kind'] not in ('garage', 'outdoor')]
     out = {

@@ -111,4 +111,5 @@ def build(s1):
                          boxes=[[round(v, 3) if isinstance(v, float) else v for v in bx] for bx in boxes]))
     trusses = [dict(axis=t['axis'], s=t['s'], m=t['members'], k=t['kind'], ref=t['mark'], name=f"Roof truss {t['mark']}" if t['kind'] not in ('rafter',) else ('Patio rafter' if t['area'] == 'PR' else 'Porch rafter'), text=t['text'])
                for t in T['trusses']]
-    return dict(mats=MATS, runs=runs, trusses=trusses, beams=T['beams'])
+    import roof
+    return dict(mats=MATS, runs=runs, trusses=trusses, beams=T['beams'], roof=[dict(pt, rect=list(pt['rect']), hips=[list(h) for h in pt['hips']], gables=[list(g) for g in pt.get('gables', [])]) for pt in roof.PARTS], top=roof.TOPP)

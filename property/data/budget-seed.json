@@ -142,10 +142,10 @@
    "id": "b16",
    "group": "Exterior",
    "name": "Board-and-batten siding and trim",
-   "qty": 3124,
+   "qty": 3122,
    "unit": "sq ft",
    "price": 9,
-   "basis": "about 3,124 sq ft of wall"
+   "basis": "about 3,122 sq ft of wall"
   },
   {
    "id": "b17",
@@ -205,10 +205,10 @@
    "id": "b23",
    "group": "Electrical",
    "name": "Rough and finish wiring",
-   "qty": 228,
+   "qty": 232,
    "unit": "device",
    "price": 115,
-   "basis": "228 devices on 28 circuits (E-1)"
+   "basis": "232 devices on 30 circuits (E-1)"
   },
   {
    "id": "b24",
@@ -217,7 +217,7 @@
    "qty": 1,
    "unit": "lot",
    "price": 6500,
-   "basis": "load calc about 143 A"
+   "basis": "load calc about 132 A"
   },
   {
    "id": "b25",
@@ -232,7 +232,7 @@
    "id": "b26",
    "group": "Insulation",
    "name": "Walls, ceilings and air sealing",
-   "qty": 4842,
+   "qty": 4816,
    "unit": "sq ft",
    "price": 3.2,
    "basis": "to the energy page's R-values"
@@ -241,7 +241,7 @@
    "id": "b27",
    "group": "Interior",
    "name": "Drywall, hang and finish",
-   "qty": 10590,
+   "qty": 10711,
    "unit": "sq ft",
    "price": 3.6,
    "basis": "wall and ceiling board (S-1)"

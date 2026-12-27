@@ -33,11 +33,11 @@ ROOMNAME = {**{r['id']: r['name'] for r in HOUSE['rooms']}, 'outside': 'Outside'
 # ---------------------------------------------------------------- circuits on panel P1
 # key, breaker, wire, load name, serves, kind (wire colour), VA (for the load calc)
 CIRCUITS = [
-    ('1-2', '240V 50A 2P', '#6 Cu', 'Range, 48" electric', 'kitchen, left wall', '240', 12000),
+    ('1-2', '240V 50A 2P', '#6 Cu', 'Range, 48" dual fuel (electric oven)', 'kitchen, left wall; the range is gas or dual fuel (owner, 2026-12-27): this feeds a dual-fuel oven, and 35 serves a gas-only range', '240', 12000),
     ('3-4', '240V 30A 2P', '#10 Cu', 'Dryer', 'laundry', '240', 5000),
     ('5-6', '240V 25A 2P', '#10 Cu', 'Mini-split CU-1, 24k (master, dining, living heads)', 'rear alcove between the master bedroom and the covered patio; heads fed from the unit (MCA ~20A)', '240', 4800),
     ('7-8', '240V 25A 2P', '#10 Cu', 'Mini-split CU-2, 24k (bedrooms 1-3 heads)', 'right side yard, Bath 2 wall; heads fed from the unit (MCA ~20A)', '240', 4800),
-    ('9-10', '240V 50A 2P', '#6 Cu', 'EV-ready receptacle (NEMA 14-50)', 'garage, front wall', '240', 9600),
+    ('9-10', '240V 20A 2P', '#12 Cu', 'Well pump (submersible, 1 hp)', 'pump control and pressure switch in the mechanical closet, then out to the well (owner, 2026-12-27: water is a well); size to the pump bought', '240', 2400),
     ('11', '20A AFCI', '#12', 'Kitchen small appliance 1 + dining', 'left counter run, dining walls', 'rec', 1500),
     ('12', '20A AFCI', '#12', 'Kitchen small appliance 2 + pantry', 'island, front counter, pantry counter', 'rec', 1500),
     ('13', '20A AFCI', '#12', 'Refrigerator', 'kitchen, front wall', 'rec', 800),
@@ -57,11 +57,13 @@ CIRCUITS = [
     ('27', '15A AFCI', '#14', 'Boiler, circulators, zone controls', 'mechanical room, the three manifold stations (MF-1 laundry, MF-2/MF-G garage, MF-3 hall)', 'rec', 700),
     ('28', '15A AFCI', '#14', 'Water heater (power vent)', 'mechanical room', 'rec', 400),
     ('29', '15A AFCI', '#14', 'Lighting A', 'master suite, master hall, laundry, powder, mud room', 'light', 0),
-    ('30', '15A AFCI', '#14', 'Lighting B', 'kitchen, dining, pantry, mech, living, entry, coat closet, porch, patio', 'light', 0),
+    ('30', '15A AFCI', '#14', 'Lighting B', 'kitchen, dining, pantry, mech, living, entry, coat closet, patio fan', 'light', 0),
     ('31', '15A AFCI', '#14', 'Lighting C + alarms', 'office, bedroom wing, baths, closets, every smoke and CO alarm', 'light', 0),
-    ('32', '15A', '#14', 'Garage + garage exterior lights', 'garage, garage door and service door lights', 'light', 0),
+    ('32', '15A', '#14', 'Garage lights', 'garage shop lights', 'light', 0),
     ('33', '15A AFCI', '#14', 'Media panel + low voltage', 'media panel in the pantry, doorbell transformer', 'rec', 300),
-    ('34-40', '', '', 'Spare', 'seven spaces', '', 0),
+    ('34', '15A AFCI', '#14', 'Exterior lighting', 'porch, patio, garage door and service door lights, on their own circuit (owner, 2026-12-27)', 'light', 0),
+    ('35', '20A GFCI/AFCI', '#12', 'Range, 120V', 'receptacle behind the range for a gas range\'s igniters and oven (owner, 2026-12-27: gas or dual fuel)', 'rec', 600),
+    ('36-40', '', '', 'Spare', 'five spaces', '', 0),
 ]
 CKT = {c[0]: dict(key=c[0], breaker=c[1], wire=c[2], name=c[3], serves=c[4], kind=c[5], va=c[6]) for c in CIRCUITS}
 
@@ -84,7 +86,7 @@ leg('laundry', 'Laundry', 'laundry', 'switch at the laundry door, latch side', '
 leg('powder-light', 'Powder lights', 'powder', 'rocker 1 at the powder door', 'vanity light and the fan unit\'s light')
 leg('powder-fan', 'Powder fan', 'powder', 'rocker 2 with a 20-minute timer', '')
 leg('mud', 'Mud room cans', 'mud', '3-way: garage door and the kitchen opening', '')
-leg('kit-cans', 'Kitchen cans', 'kitchen', '3-way dimmer: mud room opening and the master hall opening', 'sloped-ceiling trims under the 4:12 vault')
+leg('kit-cans', 'Kitchen cans', 'kitchen', '3-way dimmer: mud room opening and the master hall opening', 'flat 9\' ceiling')
 leg('kit-pend', 'Island pendants', 'kitchen', 'dimmer at the mud room opening, rocker 2', '')
 leg('kit-ucl', 'Under-cabinet lights', 'kitchen', 'rocker 3 at the mud room opening', 'LED tape with a driver in the upper cabinet')
 leg('dining', 'Dining chandelier', 'dining', 'dimmer on the dining wall at the kitchen end', '')
@@ -95,7 +97,7 @@ leg('living-fan', 'Living fan box', 'living', 'rocker 2 at the patio doors; fan 
 leg('entry', 'Entry light', 'entry', 'rocker at the front door', '')
 leg('coat', 'Coat closet', 'coat', 'integral occupancy sensor, no switch', 'no wall space for a switch inside a 2 ft closet')
 leg('porch', 'Porch cans and front door lights', 'porch', 'rocker at the front door; photocell or timer optional', 'wet-rated, dark-sky')
-leg('patio-lights', 'Patio cans and door lights', 'patio', 'rocker 3 at the patio doors', 'wet-rated')
+leg('patio-lights', 'Patio cans and door lights', 'patio', 'own switch beside the bank at the patio doors (circuit 34)', 'wet-rated')
 leg('patio-fan', 'Patio fan', 'patio', 'rocker 4 at the patio doors', 'wet-rated fan')
 leg('office', 'Office cans', 'office', 'dimmer at the office doors', '')
 leg('bhall', 'Bedroom hall cans', 'hall', '3-way: living end and bedroom 3 end', '')
@@ -108,7 +110,7 @@ leg('bath1-fan', 'Bath 1 fan', 'bath1', 'rocker 2 with a 60-minute timer', '')
 leg('bath2-light', 'Bath 2 lights', 'bath2', 'rocker 1 at the bath door', 'vanity lights, tub can and the fan unit\'s light')
 leg('bath2-fan', 'Bath 2 fan', 'bath2', 'rocker 2 with a 60-minute timer', '')
 leg('garage', 'Garage lights', 'garage', '3-way: service door and mud room door', '')
-leg('garage-ext', 'Garage door and service door lights', 'outside', 'rocker 2 at the mud room door; photocell optional', 'dark-sky')
+leg('garage-ext', 'Garage door and service door lights', 'outside', 'own switch beside the garage 3-way at the mud room door (circuit 34); photocell optional', 'dark-sky')
 
 
 # ---------------------------------------------------------------- the device layout
@@ -216,7 +218,8 @@ for y in (24.2, 26.6, 32.8, 36.4):
 wall(GFCI, 'kitchen', 'front', 34.6, H_CTR, '', '12', note='front counter')
 at(GFCI, 'kitchen', 40.87, 28.2, 'left', 27, '', '12', note='island end panel, living side, below the counter edge', island=True)
 at(GFCI, 'kitchen', 40.87, 33.4, 'left', 27, '', '12', note='island, living side, below the counter edge', island=True)
-wall(R240, 'kitchen', 'left', 29.6, 6, '', '1-2', note='range receptacle behind the range, NEMA 14-50R')
+wall(R240, 'kitchen', 'left', 28.9, 6, '', '1-2', note='range receptacle behind the range, NEMA 14-50R, for a dual-fuel range')
+wall(R20, 'kitchen', 'left', 30.3, 6, '', '35', legend='120V receptacle, 20A', note='behind the range, for a gas range; the gas stub comes up beside it (P-1)')
 wall(HOOD, 'kitchen', 'left', 29.6, 72, '', '16', note='hood over the range, ducted outside')
 wall(R20, 'kitchen', 'front', 37.9, 48, '', '13', note='refrigerator, above the floor in the fridge recess')
 ceil(R20, 'kitchen', 38.68, 25.6, '', '14', note='dishwasher, junction in the island sink base', h=12, island=True)
@@ -248,6 +251,7 @@ wall(R20, 'mechanical', 'right', 47.6, 54, '', '27', legend='boiler: 120V servic
 wall(REC, 'mechanical', 'right', 51.5, 54, '', '27', legend='duplex receptacle, 15A', note='circulators and zone control panel')
 wall(R20, 'mechanical', 'right', 52.7, 54, '', '28', legend='water heater: 120V receptacle (power vent)', note='')
 wall(SW, 'mechanical', 'rear', 31.35, H_SW, '', '30', ['mech'], note='inside the double doors')
+wall(DISC, 'mechanical', 'rear', 33.1, 60, '', '9-10', legend='well pump control box + pressure switch, 240V', note='well pump; the well line comes up at the water service in this closet (P-1)')
 ceil(SURF, 'mechanical', 32.37, 46.9, '', '30', ['mech'])
 # radiant manifold stations (R-1): a receptacle at each for the actuator wiring module and its transformer
 wall(REC, 'laundry', 'rear', 22.4, 24, '', '27', legend='duplex receptacle, 15A', note='radiant manifold MF-1 actuator module (R-1)')
@@ -263,7 +267,8 @@ wall(REC, 'living', 'right', 32.2, 8, '', '21', legend='duplex receptacle, 15A',
 wall(REC, 'living', 'front', 56.0, H_REC, '', '21')
 wall(REC, 'living', 'front', 62.0, H_REC, '', '21')
 ceil(FLOOR, 'living', 52.4, 34.0, '', '21', note='floor box under the sofa (confirm the furniture layout)', h=0)
-wall(SW4, 'living', 'rear', 50.3, H_SW, '', '30', ['living-cans', 'living-fan', 'patio-lights', 'patio-fan'], note='4-gang beside the patio doors: living cans 4-way, living fan, patio lights, patio fan')
+wall(SW4, 'living', 'rear', 50.3, H_SW, '', '30', ['living-cans', 'living-fan', 'patio-fan'], note='3-gang beside the patio doors: living cans 4-way, living fan, patio fan')
+wall(SW, 'living', 'rear', 49.55, H_SW, '', '34', ['patio-lights'], note='beside the bank: patio lights (exterior lighting circuit)')
 wall(SW3, 'living', 'right', 24.25, H_SW, '', '30', ['living-cans'], note='at the bedroom hall opening')
 for x in (47.8, 54.0, 60.2):
     for y in (22.4, 37.0):
@@ -271,7 +276,8 @@ for x in (47.8, 54.0, 60.2):
 ceil(FANBOX, 'living', 54.0, 31.4, '', '30', ['living-fan'], note='room centre, below the label')
 # entry, coat closet, office
 wall(REC, 'entry', 'left', 49.6, H_REC, '', '22')
-wall(DIM, 'entry', 'right', 52.1, H_SW, '', '30', ['living-cans', 'entry', 'porch'], note='3-gang at the front door: living cans 3-way dimmer, entry light, porch lights')
+wall(DIM, 'entry', 'right', 52.1, H_SW, '', '30', ['living-cans', 'entry'], note='2-gang at the front door: living cans 3-way dimmer, entry light')
+wall(SW, 'entry', 'right', 51.4, H_SW, '', '34', ['porch'], note='beside it: porch lights (exterior lighting circuit)')
 ceil(SURF, 'entry', 47.55, 49.4, '', '30', ['entry'])
 ceil(COMBO, 'entry', 48.8, 44.6, '', '31', note='outside the office (a possible bedroom)')
 ceil(CLOSET, 'coat', 42.7, 44.3, '', '30', ['coat'])
@@ -343,32 +349,32 @@ at(GFCI, 'garage', 22.8, 69.63, 'front', 48, '', '26')
 at(GFCI, 'garage', 30.54, 59.0, 'right', 48, '', '26')
 at(GFCI, 'garage', 11.0, 34.13, 'rear', 48, '', '26')
 at(GFCI, 'garage', 25.15, 39.8, 'right', 48, '', '26', note='workbench')
-at(R240, 'garage', 30.54, 66.4, 'right', 48, '', '9-10', legend='240V receptacle, NEMA 14-50R', note='EV-ready; swap for a hardwired charger if wanted')
 ceil(REC, 'garage', 11.5, 45.63, '', '26', note='door opener 1, ceiling; GFCI-protected from the wall GFCI upstream', h=H_CEIL)
 ceil(REC, 'garage', 11.5, 58.63, '', '26', note='door opener 2, ceiling; GFCI-protected from the wall GFCI upstream', h=H_CEIL)
 at(SW3, 'garage', 5.15, 37.13, 'rear', H_SW, '', '32', ['garage'], note='inside the service door, latch side of D3')
-at(SW3, 'garage', 29.95, 42.513, 'rear', H_SW, '', '32', ['garage', 'garage-ext'], note='2-gang at the mud room door: garage lights 3-way, garage door lights')
+at(SW3, 'garage', 29.95, 42.513, 'rear', H_SW, '', '32', ['garage'], note='at the mud room door: garage lights 3-way')
+at(SW, 'garage', 30.54, 43.2, 'right', H_SW, '', '34', ['garage-ext'], note='around the corner from it, by the panel: garage door and service door lights (exterior lighting circuit)')
 for x in (6.5, 18.0, 25.5):
     for y in (45.0, 60.0):
         ceil(SURF, 'garage', x, y, '', '32', ['garage'], legend='4 ft LED shop fixture')
 # outside: meter-main, porch, patio, garage doors, mini-split disconnects
-at(METER, 'outside', 30.54 + 0.46, 66.4, 'left', 60, '', 'panel', note='on the garage wall outside, beside the EV receptacle; utility service route to confirm')
+at(METER, 'outside', 30.54 + 0.46, 66.4, 'left', 60, '', 'panel', note='on the garage wall outside; utility service route to confirm')
 for x in (36.0, 47.55, 58.0, 70.0):
-    ceil(WET, 'porch', x, 58.0, '', '30', ['porch'], h=H_CEIL)
-at(EXT, 'porch', 44.95, 53.73, 'rear', 72, '', '30', ['porch'], note='front door, left')
-at(EXT, 'porch', 50.15, 53.73, 'rear', 72, '', '30', ['porch'], note='front door, right')
+    ceil(WET, 'porch', x, 58.0, '', '34', ['porch'], h=H_CEIL)
+at(EXT, 'porch', 44.95, 53.73, 'rear', 72, '', '34', ['porch'], note='front door, left')
+at(EXT, 'porch', 50.15, 53.73, 'rear', 72, '', '34', ['porch'], note='front door, right')
 at(WP, 'porch', 39.8, 53.73, 'rear', 24, '', '26')
 at(WP, 'porch', 63.0, 53.73, 'rear', 24, '', '26')
-ceil(WET, 'patio', 48.5, 5.2, '', '30', ['patio-lights'], h=H_CEIL)
-ceil(WET, 'patio', 59.7, 5.2, '', '30', ['patio-lights'], h=H_CEIL)
+ceil(WET, 'patio', 48.5, 5.2, '', '34', ['patio-lights'], h=H_CEIL)
+ceil(WET, 'patio', 59.7, 5.2, '', '34', ['patio-lights'], h=H_CEIL)
 ceil(FANBOX, 'patio', 54.1, 9.0, '', '30', ['patio-fan'], legend='fan-rated ceiling box, wet location', h=H_CEIL)
-at(EXT, 'patio', 50.35, 16.39, 'front', 72, '', '30', ['patio-lights'], note='patio doors, left')
-at(EXT, 'patio', 57.65, 16.39, 'front', 72, '', '30', ['patio-lights'], note='patio doors, right')
+at(EXT, 'patio', 50.35, 16.39, 'front', 72, '', '34', ['patio-lights'], note='patio doors, left')
+at(EXT, 'patio', 57.65, 16.39, 'front', 72, '', '34', ['patio-lights'], note='patio doors, right')
 at(WP, 'patio', 45.2, 16.39, 'front', 24, '', '26')
 at(WP, 'patio', 63.0, 16.39, 'front', 24, '', '26')
-at(EXT, 'outside', 5.15, 36.67, 'front', 78, '', '32', ['garage-ext'], note='service door')
+at(EXT, 'outside', 5.15, 36.67, 'front', 78, '', '34', ['garage-ext'], note='service door')
 for y in (39.1, 52.1, 65.1):
-    at(EXT, 'outside', 0.0, y, 'right', 84, '', '32', ['garage-ext'], note='garage door coach light')
+    at(EXT, 'outside', 0.0, y, 'right', 84, '', '34', ['garage-ext'], note='garage door coach light')
 at(DISC, 'outside', 31.0, 3.5, 'left', 54, '', '5-6', legend='fused disconnect DS1, CU-1', note='rear alcove, on the master bedroom\'s east wall, in sight of the unit (M-1)')
 at(WP, 'outside', 31.0, 1.5, 'left', 24, '', '26', note='rear alcove; service receptacle within 25 ft of CU-1 (210.63)')
 at(DISC, 'outside', 83.44, 40.6, 'left', 54, '', '7-8', legend='fused disconnect DS2, CU-2', note='right side yard, on the Bath 2 wall beside the unit (M-1)')
@@ -715,7 +721,7 @@ def build():
 
     # ---- service load, NEC 220.82 (dwelling, optional method)
     sq = HOUSE['totals']['heated_gross_sf']
-    fixed = ['1-2', '3-4', '9-10', '13', '14', '15', '16', '26', '27', '28', '33']
+    fixed = ['1-2', '3-4', '9-10', '13', '14', '15', '16', '26', '27', '28', '33', '35']
     appl = sum(CKT[k]['va'] for k in fixed)
     general = 3 * sq + 2 * 1500 + 1500
     other = general + appl
@@ -726,12 +732,12 @@ def build():
         (None, ['General lighting and receptacles', f'3 VA x {sq:,} sf', f'{3 * sq:,} VA']),
         (None, ['Small-appliance circuits', '2 x 1,500 VA (11, 12)', '3,000 VA']),
         (None, ['Laundry circuit', '1 x 1,500 VA (18)', '1,500 VA']),
-        (None, ['Fixed appliances, nameplate', 'range, dryer, EV-ready, fridge, DW, disposal, hood, openers, boiler, water heater, media', f'{appl:,} VA']),
+        (None, ['Fixed appliances, nameplate', 'range (dual fuel) and its 120V circuit, dryer, well pump, fridge, DW, disposal, hood, openers, boiler, water heater, media', f'{appl:,} VA']),
         (None, ['All other load, demand', 'first 10 kVA at 100%, rest at 40% (220.82(B))', f'{demand:,.0f} VA']),
         (None, ['Heating / cooling', 'two mini-split outdoor units at 100% (220.82(C)); radiant boiler and water heater are gas or propane (owner, 2026-10-13)', f'{hvac:,} VA']),
         (None, ['Calculated load', f'{total:,.0f} VA / 240 V', f'{amps:,.0f} A on a 200 A service']),
     ]
-    spaces = sum(2 if '-' in k and k != '34-40' else 7 if k == '34-40' else 1 for k in CKT)
+    spaces = sum(2 if '-' in k and k != '36-40' else 5 if k == '36-40' else 1 for k in CKT)
     notes = [
         'Panel P1, 200A main breaker, 40 spaces, in the garage on the mud room wall beside D6, 60" to centre, 36" clear in front (110.26). It sits next to the mechanical room (boiler, water heater) and the kitchen, the two heaviest groups of circuits. A meter-main outside on the garage\'s porch-side wall carries the service disconnect (NEC 2023 230.85 emergency disconnect) and feeds P1 with 4-wire 2/0 Al SER (or #2/0 Al in conduit), neutral isolated in P1.',
         'Code basis: NEC 2023 (confirm the edition Powell / Park County enforces). AFCI on every 120V 15A and 20A branch circuit in the house except the bath receptacle circuits and the garage and exterior circuit (210.12); GFCI in baths, kitchen counters and island, dishwasher, disposal, laundry, garage, outdoors, and within 6 ft of any sink (210.8). GFCI protection is by GFCI receptacles (marked G) at a readily accessible first outlet, which also protect what is downstream (the washer, the door openers); only the dishwasher and disposal, whose receptacles sit in cabinets, use dual-function breakers. Tamper-resistant receptacles throughout (406.12).',
@@ -739,8 +745,8 @@ def build():
         'Mounting heights (standard): receptacles 16" to centre, switches 48", counter and laundry GFCIs 44", vanity GFCIs 40", vanity lights 84", exterior lights 72" or 84".',
         'Switch plan: every light belongs to one switch leg (table below), switched in the room it lights, at the latch side of the door you walk in through. Rooms with two ways in get 3-ways: the master hall, mud room, kitchen, bedroom hall and garage; the living cans have three control points (entry dimmer, 4-way at the patio doors, 3-way at the bedroom hall). A switch tag that appears in several legs is a multi-gang bank, one rocker per leg. On the page, picking a light or switch lights every device on its legs in blue.',
         'Circuit sheets E-1.1 onward show one circuit each with its cable run drawn from P1 through every device in nearest-neighbour order (solid for receptacle and appliance circuits, dashed for lighting). The run is a proposed order, not a required one. E-1.D shows the Cat6 home runs to the media panel.',
-        'Kitchen: two 20A small-appliance circuits (11 left counter and the dining walls, 12 island, front counter and pantry, 210.11(C)(1) and 210.52(B)), counter receptacles at 4 ft spacing (210.52(C)); range, refrigerator, dishwasher, disposal and hood each on their own circuit. The island has a receptacle in each end panel on the living side, below the counter edge. Kitchen and living ceilings are vaulted 4:12: sloped-ceiling can trims and a fan downrod sized for the slope.',
-        'Lighting circuits by area, whole switch legs only: 29 master suite, master hall, laundry, powder, mud room; 30 kitchen, dining, pantry, mech room, living, entry, coat closet, porch and patio; 31 office, bedroom wing and every smoke and CO alarm (so a tripped alarm circuit shows as dark lights). Garage and garage exterior lights on 32. Each is well under the 1,440 W continuous limit of a 15A circuit at LED design wattages.',
+        'Kitchen: two 20A small-appliance circuits (11 left counter and the dining walls, 12 island, front counter and pantry, 210.11(C)(1) and 210.52(B)), counter receptacles at 4 ft spacing (210.52(C)); range, refrigerator, dishwasher, disposal and hood each on their own circuit. The island has a receptacle in each end panel on the living side, below the counter edge. The living room ceiling is vaulted 4:12 (sloped-ceiling can trims, a fan downrod sized for the slope); the kitchen ceiling is flat at 9 ft (owner, 2026-12-27).',
+        'Lighting circuits by area, whole switch legs only: 29 master suite, master hall, laundry, powder, mud room; 30 kitchen, dining, pantry, mech room, living, entry, coat closet and the patio fan; 31 office, bedroom wing and every smoke and CO alarm (so a tripped alarm circuit shows as dark lights). Garage lights on 32. Every exterior light (porch, patio, garage doors and service door) is on its own circuit 34 (owner, 2026-12-27), switched from its own switch beside the indoor banks. Each is well under the 1,440 W continuous limit of a 15A circuit at LED design wattages.',
         'Smoke alarms in every bedroom and the office; smoke + CO combination alarms outside each sleeping area (master hall, bedroom hall, entry outside the office). All 120V, interconnected, battery backup (IRC R314, R315; CO because of the attached garage, the wood fireplace and the gas boiler).',
         'Bath exhaust fans 110 CFM with humidity sensing and an integrated LED light: the light switches with the room\'s other lights, the fan on its own rocker with a timer (14/3 from the bank). Ducted outside in rigid duct.',
         'Mini-splits: each outdoor unit has its own 2-pole circuit and a fused disconnect within sight; the indoor heads are fed from their outdoor unit through the interconnect cable, so they have no circuits of their own. CU-1 (24k, master, dining and living heads) sits in the rear alcove between the master bedroom and the covered patio, and CU-2 (24k, bedrooms 1-3) in the right side yard against the Bath 2 wall, per M-1; breakers are sized from the nominal units until the nameplates are known. A weatherproof GFCI receptacle is within 25 ft of each outdoor unit (210.63).',
@@ -748,10 +754,10 @@ def build():
         'Low voltage: Cat6 home runs to the media panel on the pantry\'s mech-room wall (master and living TV boxes, office desk, video doorbell at the front door), powered from circuit 33.',
     ]
     open_items = [
-        'Range fuel: the 48" range is drawn electric on a 50A circuit. A gas or dual-fuel range drops that to a 120V receptacle and adds a gas line.',
+        'Range: gas or dual fuel (owner, 2026-12-27). Both are wired: 50A 14-50R (1-2) for a dual-fuel oven and a 120V 20A receptacle (35) for a gas range, with the gas stub beside them. Once the range is bought, the unused one can be left off.',
         'Mini-split breakers are sized from M-1\'s nominal units (two 24k 3-port units, MCA about 20A, on 25A/#10); set them to the nameplate MCA/MOCP of the units bought.',
         'Utility service: overhead or underground, and which side of the house the meter goes on. The meter-main is drawn on the garage wall facing the porch end.',
-        'EV-ready: a 50A NEMA 14-50 receptacle is drawn in the garage. Keep, swap for a hardwired charger, or drop?',
+        'Well pump: 240V 20A for a 1 hp submersible is assumed; set the breaker and wire to the pump and the run to the well (voltage drop), and whether the control box is in the closet or a 2-wire pump with none.',
         'Mounting heights: standard heights are drawn. Zero Rd used 30" receptacles and 42" switches for accessibility; say if this house should match.',
         'Ceiling fans in the master, living, three bedrooms and the patio: keep the fan-rated boxes, or cans instead?',
         'Low voltage: TVs in the bedrooms, ceiling Wi-Fi access points, cameras, and whether the media panel should move out of the pantry.',
@@ -773,7 +779,7 @@ def build():
            (None, ['Duplex + USB-C receptacles', str(count((USB,))), 'nightstands']),
            (None, ['GFCI receptacles, 20A', str(count((GFCI,))), 'kitchen, dining, baths, laundry, pantry, garage']),
            (None, ['Weatherproof GFCI receptacles', str(count((WP,))), 'in-use covers']),
-           (None, ['Dedicated / 240V receptacles', str(count((R20, R240))), 'washer, fridge, DW, disposal, boiler, water heater, range 14-50, dryer 14-30, EV 14-50']),
+           (None, ['Dedicated / 240V receptacles', str(count((R20, R240))), 'washer, fridge, DW, disposal, boiler, water heater, range 14-50 + 120V, dryer 14-30']),
            (None, ['Floor box', str(count((FLOOR,))), 'living']),
            (None, ['Switches and dimmers', str(count(SWITCHES)), 'single-pole, 3-way, 4-way, dimmers, one occupancy sensor; gangs per the switch plan']),
            (None, ['Recessed LED cans', str(count((CAN, WET))), '4", 2700K; sloped trims in the kitchen and living, wet-rated in showers, tubs, porch and patio']),

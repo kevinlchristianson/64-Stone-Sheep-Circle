@@ -4,7 +4,7 @@ Two web apps built from the owner's plans for 64 Stone Sheep Circle ("Larson Hou
 
 | Folder | App | Who it's for |
 | --- | --- | --- |
-| `contractor/` | **Contractor App**: one page with a 3D model, the A-1 plan, S-1 framing, E-1 electrical, P-1 plumbing and M-1 HVAC sheets (every symbol tappable), printable packets, the owner's original sheets, and crew chat. Installs as a phone app. | The crews |
+| `contractor/` | **Contractor App**: the same format, layers and features as the 7824 Zero Rd contractor app. A 3D model with layers, the A-1 plan, S-1 framing, E-1 electrical, P-1 plumbing, M-1 HVAC and R-1 radiant slab sheets (every symbol tappable, schedules one pane at a time), shared open items you can resolve or comment on, printable packets, the owner's original sheets, and crew chat. Installs as a phone app. | The crews |
 | `property/` | **Property App**: construction budget and payment ledger, rooms and open questions, hour-by-hour heating and cooling on Powell, WY weather, and the contractor app inside it. Installs as a phone app. | The owner |
 
 `index.html` at the root links to both. Everything is static files, so any static host works.
@@ -19,6 +19,7 @@ Two web apps built from the owner's plans for 64 Stone Sheep Circle ("Larson Hou
 1. Cloudflare dashboard > **Workers & Pages > Create > Import a repository**: pick `64-Stone-Sheep-Circle`, branch `main`, and keep the default deploy command (`npx wrangler deploy`). It deploys as `64-stone-sheep-circle.<your-subdomain>.workers.dev`, and redeploys on every push to `main`.
 2. In the new Worker: **Settings > Domains & Routes > workers.dev > Enable Cloudflare Access**. Open the Access application it creates (**Zero Trust > Access > Applications**), set its policy to allow only your email, and copy its **Application Audience (AUD) tag**. Your **team name** is under **Zero Trust > Settings > Custom pages** (the part before `.cloudflareaccess.com`).
 3. Put both in `wrangler.jsonc` as `ACCESS_TEAM` and `ACCESS_AUD` and push. Until they're set, the property pages answer "finish the Access setup" instead of opening.
+4. If the property pages still say "finish the Access setup" after that, the live Worker is an old build: check **Settings > Builds** shows the repo connected (not "disconnected from your Git account") with production branch `main`, and that **Deployments** lists a build of the latest `main` commit.
 
 The budget then saves to the Worker's store as well as the browser, and every device signed in sees the same ledger (the newer copy wins). Opened anywhere else (GitHub Pages, from disk) it stays in that browser only.
 

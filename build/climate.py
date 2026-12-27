@@ -24,9 +24,9 @@ CLIMATE = dict(
 
 # IECC 2021 prescriptive minimums for climate zone 6, as U-values (Btu/h·sf·°F).
 ENVELOPE = dict(
-    wall_u=0.045,      # R-20 cavity + R-5 continuous, whole-wall
+    wall_u=0.036,      # R-21 cavity + ZIP R-12 continuous (owner 2026-12-27), whole-wall about R-28
     ceiling_u=0.026,   # R-49 attic
-    vault_u=0.030,     # R-38 in the vaulted kitchen/living ceiling
+    vault_u=0.030,     # R-38 in the vaulted living room ceiling
     window_u=0.30,
     window_shgc=0.40,
     door_u=0.20,

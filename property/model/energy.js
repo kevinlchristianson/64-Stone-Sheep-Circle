@@ -9,7 +9,7 @@
 
 export const DEFAULTS = {
   front: 180,            // azimuth the front porch faces (deg from north); the plans give a north arrow but no lot
-  wallR: 22, ceilingR: 49, vaultR: 38, windowU: 0.28, shgc: 0.40, doorU: 0.20,
+  wallR: 28, ceilingR: 49, vaultR: 38, windowU: 0.28, shgc: 0.40, doorU: 0.20,
   slabF: 0.54,           // slab-edge F-factor, BTU/h·ft·°F (R-10 edge insulation)
   ach50: 3.0, nFactor: 16, // blower-door target and the LBL divisor for a one-story house
   ventCfm: 0,            // 0 = ASHRAE 62.2 rate for the house

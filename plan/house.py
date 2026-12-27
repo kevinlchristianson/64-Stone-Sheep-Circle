@@ -34,8 +34,8 @@ META = {
     'scale': '1/4" = 1\'-0"',
     'stories': 1,
     'ceiling_ft': 9.0,
-    'vault': {'rooms': ['kitchen', 'living'], 'pitch': '4:12',
-              'note': 'A-2: vaulted ceiling 4:12 over kitchen and living; all other interior ceilings 9\''},
+    'vault': {'rooms': ['living'], 'pitch': '4:12',
+              'note': '4:12 vault over the living room only (owner, 2026-12-27; A-2 drew kitchen and living); kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9\''},
     'patio_vault': {'pitch': '6:12', 'note': 'A-2: 6:12 vaulted patio ceiling'},
     'roof': {
         'main_pitch': '6:12', 'gable_pitch': '8:12', 'porch_pitch': '2:12',

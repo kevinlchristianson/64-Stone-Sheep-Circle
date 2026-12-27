@@ -1,14 +1,16 @@
 """Roof framing: a truss layout read from the owner's A-2, for pricing, the 3D model and the truss designer.
 
-A-2 gives the pitches (6:12 main hips, 4:12 vault over kitchen and living, 6:12 vaulted patio ceiling, 2:12 porch
+A-2 gives the pitches (6:12 main hips, 4:12 vault, 6:12 vaulted patio ceiling, 2:12 porch
 shed, 8:12 front gables) and the hip and ridge lines, but no truss layout. This lays one out the usual way:
 
-  A  main roof over the great room and the bedroom wing: trusses span front to rear at 24" o.c., ridge on the
-     A-2 ridge line (Y 29.4), hip end over the bedroom wing (stepped hip trusses), scissor trusses with a 4:12
-     bottom chord over the kitchen and living vault, tall-end trusses where the rear wall steps in at the patio.
+  A  main roof over the kitchen, dining, great room, office and the bedroom wing: trusses span north-south (front to
+     rear) at 24" o.c., ridge on the A-2 ridge line (Y 29.4), hip end over the bedroom wing (stepped hip trusses),
+     scissor trusses with a 4:12 bottom chord over the living room only (owner, 2026-12-27; every other ceiling is
+     flat), tall-end trusses where the rear wall steps in at the patio.
   G1 a two-ply girder truss on the line between the master wing and the kitchen (X 30.75): the master wing and
      garage trusses hang from it, so the wall under it stays a non-bearing partition.
-  B  master wing and C its rear bump-out, D the garage: trusses span side to side (X), hip ends per A-2.
+  B  master wing and C its rear bump-out, D the garage: trusses span east-west (side to side, X), hip ends per A-2
+     (owner, 2026-12-27: east-west over the garage and master wing, north-south over the rest).
   PR the patio: 2x10 rafters on a ridge beam and side beams, the 6:12 ceiling on the rafters.
   PO the porch: 2x8 rafters at 2:12 from the front wall to a beam on the posts.
 
@@ -65,7 +67,7 @@ def bearing(area, s):
 
 
 def vault_at(s, a):
-    """The 4:12 vault over kitchen and living: bottom chord rise above the plate at plan (s, a) for main trusses."""
+    """The 4:12 vault (the living room only): bottom chord rise above the plate at plan (s, a) for main trusses."""
     for rid in HOUSE['meta']['vault']['rooms']:
         r = next(r for r in HOUSE['rooms'] if r['id'] == rid)
         xs = [p[0] for p in r['poly']]; ys = [p[1] for p in r['poly']]

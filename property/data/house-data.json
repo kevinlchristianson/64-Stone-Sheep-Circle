@@ -1,5 +1,5 @@
 {
- "version": "v34",
+ "version": "v35",
  "meta": {
   "address": "64 Stone Sheep Circle",
   "plan_name": "Larson House",
@@ -17,11 +17,10 @@
   "ceiling_ft": 9.0,
   "vault": {
    "rooms": [
-    "kitchen",
     "living"
    ],
    "pitch": "4:12",
-   "note": "A-2: vaulted ceiling 4:12 over kitchen and living; all other interior ceilings 9'"
+   "note": "4:12 vault over the living room only (owner, 2026-12-27; A-2 drew kitchen and living); kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9'"
   },
   "patio_vault": {
    "pitch": "6:12",
@@ -80,11 +79,11 @@
   "walls": 1825.6,
   "windows": 230.0,
   "doors": 92.0,
-  "ceiling": 2066.6,
-  "vault": 943.3,
+  "ceiling": 2437.1,
+  "vault": 552.8,
   "slab_ft": 236.4,
   "garage_wall": 272.5,
-  "volume": 28891.9
+  "volume": 27965.7
  },
  "rooms": [
   {
@@ -478,9 +477,9 @@
   },
   {
    "name": "Kitchen",
-   "heat": 2280,
-   "cool": 2370,
-   "cfm": 110
+   "heat": 1822,
+   "cool": 2236,
+   "cfm": 103
   },
   {
    "name": "Pantry",
@@ -579,7 +578,7 @@
    "int_lf": 375,
    "studs": 1003,
    "wall_board": 7721,
-   "ceiling_board": 3010,
+   "ceiling_board": 2990,
    "runs": 57,
    "trusses": 67
   },
@@ -603,8 +602,8 @@
    "exit_invert": 2.55
   },
   "m1": {
-   "heat": 38928,
-   "cool": 20441,
+   "heat": 38470,
+   "cool": 20306,
    "tons": 4.0,
    "units": 2,
    "heads": 6,
@@ -613,8 +612,8 @@
   "r1": {
    "loops": 43,
    "tube_ft": 7109,
-   "heat": 51679,
-   "house_heat": 41144,
+   "heat": 51189,
+   "house_heat": 40654,
    "gpm": 10.9,
    "supply_f": 110.0,
    "manifolds": 7,

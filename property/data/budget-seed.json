@@ -232,7 +232,7 @@
    "id": "b26",
    "group": "Insulation",
    "name": "Walls, ceilings and air sealing",
-   "qty": 4836,
+   "qty": 4816,
    "unit": "sq ft",
    "price": 3.2,
    "basis": "to the energy page's R-values"
@@ -241,7 +241,7 @@
    "id": "b27",
    "group": "Interior",
    "name": "Drywall, hang and finish",
-   "qty": 10731,
+   "qty": 10711,
    "unit": "sq ft",
    "price": 3.6,
    "basis": "wall and ceiling board (S-1)"

@@ -14,7 +14,7 @@ from setlib import HOUSE, ROOMS, Sheet, ft_in, centroid, bbox, room_at, px, py
 from climate import CLIMATE, ENVELOPE
 
 H = HOUSE['meta']['ceiling_ft']
-VAULT = {'kitchen', 'living'}
+VAULT = set(HOUSE['meta']['vault']['rooms'])   # the living room only (owner, 2026-12-27)
 HEATED = [r for r in HOUSE['rooms'] if r['kind'] not in ('garage', 'outdoor')]
 
 
@@ -137,7 +137,7 @@ WHY = {
 # Line-set routes as 3D points (x, y, height) from the back of the outdoor unit to the back of the head.
 # CU-1: a line-hide along the base of the dining wall to a sleeve in the full-height stud bay between window W6
 # and the patio corner, up inside that bay to the dining attic, then on the ceiling framing. The living set rides
-# the low edge of the kitchen/living vault (the scissor bottom chord is only ~6" up at Y 17.5) into the Bedroom 1
+# the low edge of the living room vault (the scissor bottom chord is only ~6" up at Y 17.5) into the Bedroom 1
 # and hall attics and drops in the living room's right wall.
 # CU-2: the Bedroom 2 and 3 heads are on exterior walls, so their sets stay outside in a line-hide (the Bedroom 3
 # set turns the closet's two corners); only Bedroom 1 goes through a sleeve and the attic.
@@ -365,7 +365,7 @@ def build():
         'No ducts. The radiant slab (R-1) heats every room; the mini-splits cool the rooms with heads and give fast, second-source heat there. Rooms without a head (office, laundry, mud room, powder, halls) take air from the next room through their doors.',
         'Sizing: each head carries the cooling load of the rooms it serves plus 15 % for latent and margin, with 6k the smallest head; the living head is held at 9k for the vault, the open kitchen and cooking. Each outdoor unit is the smallest common cold-climate multi-zone with enough ports, with the heads at no more than 130 % of its rating.',
         'Outdoor units sit on a concrete pad against an exterior wall, raised 12" on a stand for snow, backs 30" off the wall so they are outside the eave drip line and can be serviced; snow guards on the roof above each. CU-1 is in the rear alcove between the master bedroom and the patio; CU-2 is on the Bath 2 wall of the bedroom wing. Line sets were routed for the shortest run from there.',
-        'Line sets to heads on exterior walls stay outside: from the unit in a painted line-hide along the wall at about 8\' (just above the window heads) and straight through the wall into the back of the head (IU-5, IU-6). The others go through a sealed sleeve about 18" up, rise inside a full-height stud bay to the attic, run on the ceiling framing under the insulation and drop inside the wall behind the head. The living set rides the low edge of the kitchen/living vault at Y 17\'-6", where the scissor trusses\' bottom chord is only about 6" above the plate, then the Bedroom 1 and hall attics; nothing crosses the middle of the vault.',
+        'Line sets to heads on exterior walls stay outside: from the unit in a painted line-hide along the wall at about 8\' (just above the window heads) and straight through the wall into the back of the head (IU-5, IU-6). The others go through a sealed sleeve about 18" up, rise inside a full-height stud bay to the attic, run on the ceiling framing under the insulation and drop inside the wall behind the head. The living set rides the low edge of the living room vault at Y 17\'-6", where the scissor trusses\' bottom chord is only about 6" above the plate, then the Bedroom 1 and hall attics; nothing crosses the middle of the vault.',
         'Heads mount high on the wall, top 6" below the ceiling, on a wall that lets them throw across the room. Exterior-wall heads drain condensate by gravity straight out the wall to a splash block (with the line set where there is one); interior-wall heads (IU-2, IU-3) get a mini condensate pump behind the head that discharges outside with the line set.',
         'Pressure test, evacuate and pull a micron vacuum per the maker. Every sleeve is sealed and flashed; line-hide painted to the siding.',
         'Each outdoor unit has a dedicated 240 V circuit and a fused disconnect on the wall within sight (DS1 on the master bedroom\'s alcove wall, DS2 beside CU-2 on the Bath 2 wall), sized to the nameplate MCA/MOCP once the units are picked (E-1). The heads are powered from their outdoor unit through the 14/4 interconnect run with the line set.',

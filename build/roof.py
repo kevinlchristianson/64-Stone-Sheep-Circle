@@ -8,8 +8,8 @@ shed, 8:12 front gables) and the hip and ridge lines, but no truss layout. This 
      flat); tall-end trusses where the rear wall steps in at the patio; hipped at the master wing's east wall (X 5.08),
      so the east eave steps with the walls (no covered walk).
   W  the garage: a 6:12 hip toward the street, trusses east-west, its ridge tying into the main roof's north slope
-     with two valleys; girder G2 across the garage (Y 53.73) carries the main trusses' north ends. E the 8:12 accent gable
-     on the garage's front bump-out; the garage's 5' east strip beside the master wing is
+     with two valleys; girder G2 across the garage (Y 53.73) carries the main trusses' north ends. E the garage's front
+     bump-out (hip); the garage's 5' east strip beside the master wing is
      hip jacks off the garage hip, set by the truss maker; C the master bedroom bump-out (hip). The 8:12 office and entry porch accent gables over-frame the main roof.
   PR the patio: 2x10 rafters on a ridge beam and side beams, the 6:12 ceiling on the rafters.
   PO the porch: 2x8 rafters at 2:12 from the front wall to a beam on the posts.
@@ -34,7 +34,7 @@ RIDGE_Y = 29.4        # A-2's main ridge line
 # length, hipped at both ends; its trusses span north-south. The garage's projection toward the street is a 6:12 hip
 # (trusses east-west, ridge north-south) tying into the main roof's north slope with two valleys; girder G2 across the
 # garage carries the main trusses' north ends there. The master bedroom bump-out and the garage front bump-out are small
-# hips; the garage bump-out gets an 8:12 accent gable like the porch. No covered walk (owner, 2026-12-27): the main roof
+# hips (owner, 2026-12-27: no accent gable on the garage bump-out). No covered walk (owner, 2026-12-27): the main roof
 # hips at the master wing's east wall (X 5.08) and the east eave steps out with the garage wall (X 0).
 WING_P = P
 WING_RIDGE = 15.375   # garage hip ridge, X: centre of its 30'-9" span
@@ -45,7 +45,7 @@ G2_Y = 53.733         # girder G2 across the garage, on the line of the front wa
 AREAS = [
     dict(key='A', name='Main roof (full length)', span='y', s=(5.33, 83.44), e=(5.08, 53.733), hip=(5.08, 83.44)),
     dict(key='W', name='Garage hip', span='x', s=(G2_Y, 67.593), e=(0.0, 30.75), hip=(None, 67.593), pitch=WING_P, girder=True),
-    dict(key='E', name='Garage bump-out accent gable (8:12)', span='x', s=(67.593, 70.093), e=(14.96, 30.75), hip=(None, None), pitch=8 / 12),
+    dict(key='E', name='Garage front bump-out (hip)', span='x', s=(67.593, 70.093), e=(14.96, 30.75), hip=(None, 70.093), pitch=WING_P),
     dict(key='C', name='Master bedroom bump-out', span='x', s=(0.0, 5.08), e=(16.0, 31.0), hip=(0.0, None)),
 ]
 
@@ -58,8 +58,8 @@ PARTS = [
          hips=[('lo', 5.08), ('hi', 83.44)]),
     dict(name='Garage hip', rect=(-OH, 36.673 - OH, 30.75 + OH, 67.593 + OH), axis='y', r=WING_RIDGE, H=CEIL + WING_H, p=WING_P,
          hips=[('lo', 36.673), ('hi', 67.593)]),
-    dict(name='Garage bump-out accent gable', rect=(14.96 - OH, 56.0, 30.75 + OH, 70.093 + OH), axis='y', r=(14.96 + 30.75) / 2, H=TOPP + (8 / 12) * (30.75 - 14.96) / 2, p=8 / 12,
-         hips=[], gables=[('hi', 70.093, 'siding')], timber=True),
+    dict(name='Garage front bump-out', rect=(14.96 - OH, 60.0, 30.75 + OH, 70.093 + OH), axis='y', r=(14.96 + 30.75) / 2, H=TOPP + WING_P * (30.75 - 14.96) / 2, p=WING_P,
+         hips=[('hi', 70.093)]),
     dict(name='Office accent gable', rect=(51.373 - OH, 40.0, 64.167 + OH, 53.733 + OH), axis='y', r=(51.373 + 64.167) / 2, H=TOPP + (8 / 12) * (64.167 - 51.373) / 2, p=8 / 12,
          hips=[], gables=[('hi', 53.733, 'siding')], timber=True),
     dict(name='Entry porch gable', rect=(42.54 - 0.75, 45.0, 52.54 + 0.75, 62.04 + 1.0), axis='y', r=47.54, H=CEIL + (8 / 12) * 5.0, p=8 / 12,

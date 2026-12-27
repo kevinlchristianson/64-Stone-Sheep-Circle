@@ -105,7 +105,7 @@ WINDOWS = [
     dict(id='W2', room='master_bed', wall='rear', x=(27.0, 29.5), y=0.0, **W25),
     dict(id='W3', room='master_bath', wall='rear', x=(8.747, 13.247), y=5.08, w=4.5, h=3.0, head=8.0, sashes=[2.25, 2.25]),
     dict(id='W4', room='dining', wall='rear', x=(32.1, 34.6), y=5.08, **W25),
-    dict(id='W5', room='dining', wall='rear', x=(35.94, 38.44), y=5.08, **W25),
+    # W5 (the middle dining window) removed so the wall keeps a 5'-2" braced panel (owner, 2026-12-27)
     dict(id='W6', room='dining', wall='rear', x=(39.747, 42.247), y=5.08, **W25),
     dict(id='W7', room='dining', wall='patio', x=43.707, y=(6.633, 9.133), **W25),
     dict(id='W8', room='dining', wall='patio', x=43.707, y=(11.62, 14.12), **W25),
@@ -119,8 +119,8 @@ WINDOWS = [
     dict(id='W16', room='office', wall='front', x=(56.813, 60.813), y=53.273, **W40),
     dict(id='W17', room='bed3', wall='front', x=(69.413, 73.413), y=53.273, **W40),
     dict(id='W18', room='garage', wall='front', x=(9.293, 11.793), y=67.133, **W25),
-    dict(id='W19', room='garage', wall='front', x=(18.7, 21.2), y=69.633, **W25),
-    dict(id='W20', room='garage', wall='front', x=(24.753, 27.253), y=69.633, **W25),
+    dict(id='W19', room='garage', wall='front', x=(20.0, 22.5), y=69.633, **W25),   # W19-W20 paired at the centre: 4'+ braced panels each side (owner, 2026-12-27)
+    dict(id='W20', room='garage', wall='front', x=(23.45, 25.95), y=69.633, **W25),
 ]
 
 # Doors and cased openings. 'at' is the wall line, 'span' the opening along
@@ -221,8 +221,7 @@ WALLS = [
     ('E', 5.833, 5.08, 8.747, 5.54),
     ('E', 13.247, 5.08, 16.0, 5.54),
     ('E', 31.0, 5.08, 32.1, 5.54),
-    ('E', 34.6, 5.08, 35.94, 5.54),
-    ('E', 38.44, 5.08, 39.747, 5.54),
+    ('E', 34.6, 5.08, 39.747, 5.54),
     ('E', 42.247, 5.08, 44.167, 5.54),
     ('E', 64.0, 5.08, 65.96, 5.54),
     ('E', 68.46, 5.08, 73.58, 5.54),
@@ -312,9 +311,9 @@ WALLS = [
     ('E', 0.46, 67.133, 9.293, 67.593),
     ('E', 11.793, 67.133, 14.96, 67.593),
     ('E', 14.96, 67.133, 15.413, 70.093),
-    ('E', 15.413, 69.633, 18.7, 70.093),
-    ('E', 21.2, 69.633, 24.753, 70.093),
-    ('E', 27.253, 69.633, 30.54, 70.093),
+    ('E', 15.413, 69.633, 20.0, 70.093),
+    ('E', 22.5, 69.633, 23.45, 70.093),
+    ('E', 25.95, 69.633, 30.54, 70.093),
 ]
 
 # Staggered-stud sound walls around the laundry (owner, 2026-10-13): 2x6 plates with 2x4 studs alternating faces.

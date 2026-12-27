@@ -115,10 +115,10 @@
    "id": "b13",
    "group": "Exterior",
    "name": "Windows",
-   "qty": 20,
+   "qty": 19,
    "unit": "each",
    "price": 1100,
-   "basis": "17 house + 3 garage windows (A-1)"
+   "basis": "16 house + 3 garage windows (A-1)"
   },
   {
    "id": "b14",
@@ -142,10 +142,10 @@
    "id": "b16",
    "group": "Exterior",
    "name": "Board-and-batten siding and trim",
-   "qty": 3122,
+   "qty": 3134,
    "unit": "sq ft",
    "price": 9,
-   "basis": "about 3,122 sq ft of wall"
+   "basis": "about 3,134 sq ft of wall"
   },
   {
    "id": "b17",
@@ -232,7 +232,7 @@
    "id": "b26",
    "group": "Insulation",
    "name": "Walls, ceilings and air sealing",
-   "qty": 4816,
+   "qty": 4828,
    "unit": "sq ft",
    "price": 3.2,
    "basis": "to the energy page's R-values"
@@ -241,7 +241,7 @@
    "id": "b27",
    "group": "Interior",
    "name": "Drywall, hang and finish",
-   "qty": 10711,
+   "qty": 10724,
    "unit": "sq ft",
    "price": 3.6,
    "basis": "wall and ceiling board (S-1)"

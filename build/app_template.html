@@ -356,8 +356,8 @@ tbody tr:last-child td { border-bottom: 0; }
           <label class="toggle"><input type="checkbox" id="ly-elec" checked><span class="sw" style="background:#d08a00"></span> Electrical devices and lights (E-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-plumb" checked><span class="sw" style="background:#2c6aa0"></span> Plumbing: drains and PEX supply under the slab, vents up the walls and across the attic, stacks through the roof, floor drains (P-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-hvac" checked><span class="sw" style="background:#e3a05a"></span> HVAC: mini-split heads, outdoor units and line sets (M-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., north-south the full length of the house, east-west over the garage, scissors over the living room vault, girder G2 (S-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: 6:12 main ridge the full length of the house, the garage gable tied in</label>
+          <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., north-south the full length of the house, east-west over the garage hip, scissors over the living room vault, girder G2 (S-1)</label>
+          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: 6:12 hips, main ridge the full length, 8:12 porch accent gables</label>
           <label class="toggle"><input type="checkbox" id="ly-radiant" checked><span class="sw" style="background:#c62828"></span> Radiant floor heat: PEX loops in the slab, manifolds and the boiler (R-1); red zone 1, orange 2, blue 3, green garage. Turn the plan drawing off to see the slab</label>
           <label class="toggle"><input type="checkbox" id="ly-furn" checked><span class="sw" style="background:#dfe8df"></span> Fixtures, cabinets and appliances (A-5)</label>
           <label class="toggle"><input type="checkbox" id="ly-floor" checked><span class="sw" style="background:#ffffff"></span> Plan drawing on the floor and the slab (A-1); turn it off to see everything under the slab</label>
@@ -976,7 +976,7 @@ for (const o of H.doors) {
 for (const [x, y] of H.posts) box(x - 0.33, y - 0.33, x + 0.33, y + 0.33, 0, CEIL, MAT.post, { kind: 'post', name: 'Porch / patio post', text: 'Timber post (A-1, A-3)' }, G.ext);
 for (const [x, y] of H.posts) if (y > 60) box(x - 0.75, y - 0.75, x + 0.75, y + 0.75, 0, 2.75, MAT.stone, { kind: 'post', name: 'Porch post base', text: 'Stone base under the timber post (owner photo, 2026-12-27)' }, G.ext);
 { // stone veneer on the garage's front gable wall, around its windows
-  const SD = { kind: 'wall', name: 'Garage front stone veneer', text: 'Stone veneer on the front garage gable wall (A-3; owner photo, 2026-12-27)' };
+  const SD = { kind: 'wall', name: 'Garage front stone veneer', text: 'Stone veneer on the front garage wall (A-3; owner photo, 2026-12-27)' };
   const wins = H.windows.filter(w => w.axis === 'y' && Math.abs(w.at - 70.093) < 0.3).map(w => [w.span[0], w.span[1], w.sill, w.head]).sort((p, q) => p[0] - q[0]);
   let xa = 14.96;
   for (const [a, b, sl, hd] of wins) { box(xa, 70.093, a, 70.27, 0, CEIL + 1.0, MAT.stone, SD, G.ext); box(a, 70.093, b, 70.27, 0, sl, MAT.stone, SD, G.ext); box(a, 70.093, b, 70.27, hd, CEIL + 1.0, MAT.stone, SD, G.ext); xa = b; }
@@ -994,8 +994,8 @@ for (const f of H.fixtures) {
   box(x - w / 2, y - d / 2, x + w / 2, y + d / 2, 0, h, material, data, G.furn);
 }
 
-// ---------------------------------------------------------------- roof massing (S-1 roof parts): the full-length main roof, the garage cross gable and a
-// few front gables; where parts overlap the higher surface shows, which makes the valleys
+// ---------------------------------------------------------------- roof massing (S-1 roof parts): the full-length main roof, the garage hip and two
+// accent gables; where parts overlap the higher surface shows, which makes the valleys
 layer('roof', function roof() {
   const OH = 1.5, top = CEIL + 1.0, ST = DATA.struct3d || {};
   const PARTS = ST.roof || [], TOPP = ST.top || top;
@@ -1050,7 +1050,7 @@ layer('roof', function roof() {
     }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(tris.flat(), 3)); g.computeVertexNormals();
     const m = new THREE.Mesh(g, MAT.roof); m.castShadow = true;
-    m.userData = { kind: 'roof', name: 'Roof · ' + pt.name, text: `Standing-seam metal, ${Math.round(pt.p * 12)}:12. The 6:12 main ridge runs the full length of the house over the middle; the garage cross gable ties into it with valleys (S-1). Massing: the truss designer sets the real geometry.` };
+    m.userData = { kind: 'roof', name: 'Roof · ' + pt.name, text: `Standing-seam metal, ${Math.round(pt.p * 12)}:12. The 6:12 main ridge runs the full length of the house over the middle, hipped at both ends; the garage hip ties into it with valleys (S-1). Massing: the truss designer sets the real geometry.` };
     pickables.push(m); G.roof.add(m);
   }
   const a = M(31.0 - OH, 53.7), b = M(77.9 + OH, 62.24 + OH), rise = (b.z - a.z) * 2 / 12;

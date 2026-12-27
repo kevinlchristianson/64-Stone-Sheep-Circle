@@ -105,7 +105,7 @@ def _seg_dist(p, a, b):
 
 
 def roof_over(p):
-    import roof   # the roof surface (S-1): 6:12 main ridge the full length, garage cross gable
+    import roof   # the roof surface (S-1): 6:12 main ridge the full length, garage hip
     h = roof.roof_height(*p)
     if h is not None: return h
     d = min(_seg_dist(p, OUTLINE[i - 1], OUTLINE[i]) for i in range(len(OUTLINE)))

@@ -1,5 +1,5 @@
 {
- "version": "v35",
+ "version": "v36",
  "meta": {
   "address": "64 Stone Sheep Circle",
   "plan_name": "Larson House",
@@ -629,7 +629,7 @@
    "Powder room sink, fireplace chimney route, bedroom 3 egress window."
   ],
   "S-1": [
-   "Shear with ZIP R-12: walls 6, 7, 9, 11, 13, 20 (Covered Patio, Dining, Garage, Living, Master Bath) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16\" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.",
+   "Shear with ZIP R-12: walls 6, 11, 13 (Covered Patio, Garage, Living, Master Bath) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16\" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.",
    "Manifold cabinet depth: a 2x4 wall gives 3-1/2\". Recessed cabinets for manifolds with zone actuators usually need 3-3/4\" to 4-3/4\"; pick the manifold and cabinet first. If it needs more, fur that stretch of wall to 2x6 (wall 22 behind the kitchen base cabinets hides it; on wall 26 it bumps 2\" into the living room).",
    "MF-K: E-1 R17 (mud room, 16\") is in the leader bay under the cabinet; E-1 R20 (kitchen, 44\") is inside the rough opening; cabinets and vanity top blocking (Wall cabinets and counter, left wall) crosses the recess: stop it at the kings.",
    "MF-3: E-1 R42 (bedroom hall, 24\") is in the leader bay under the cabinet; E-1 R48 (living, 16\") is in the leader bay under the cabinet; E-1 S17 (living, 48\") is inside the rough opening or its header (clear at 53\" and up); E-1 S21 (bedroom hall, 48\") is inside the rough opening or its header (clear at 53\" and up); the fireplace insert is 1'-6 1/2\" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual).",

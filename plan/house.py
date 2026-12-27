@@ -206,11 +206,9 @@ GARAGE_OUTLINE = [(0.0, 36.673), (5.373, 36.673), (5.373, 34.133), (16.08, 34.13
                   (25.147, 42.507), (30.54, 42.507), (30.54, 53.733), (31.0, 53.733), (31.0, 70.093), (14.96, 70.093),
                   (14.96, 67.593), (0.0, 67.593)]
 
-# Roof posts at the patio corners and along the porch (A-1), and under the covered walk east of the master wing.
+# Roof posts at the patio corners and along the porch (A-1).
 POSTS = [(43.79, 0.21), (64.21, 0.21), (43.79, 4.86), (64.21, 4.86),
-         (31.25, 62.04), (42.54, 62.04), (52.54, 62.04), (65.13, 62.04), (77.71, 62.04),
-         # covered walk on the master wing's east side, under the wing roof (owner, 2026-12-27; build/roof.py WALK_POSTS)
-         (0.25, 5.33), (0.25, 15.8), (0.25, 26.3)]
+         (31.25, 62.04), (42.54, 62.04), (52.54, 62.04), (65.13, 62.04), (77.71, 62.04)]
 
 # Wall rectangles from the A-1 drawing: kind (E exterior, I interior), x0, y0, x1, y1.
 WALLS = [

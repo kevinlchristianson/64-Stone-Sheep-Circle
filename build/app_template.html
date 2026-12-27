@@ -357,7 +357,7 @@ tbody tr:last-child td { border-bottom: 0; }
           <label class="toggle"><input type="checkbox" id="ly-plumb" checked><span class="sw" style="background:#2c6aa0"></span> Plumbing: drains and PEX supply under the slab, vents up the walls and across the attic, stacks through the roof, floor drains (P-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-hvac" checked><span class="sw" style="background:#e3a05a"></span> HVAC: mini-split heads, outdoor units and line sets (M-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., north-south the full length of the house, east-west over the garage hip, scissors over the living room vault, girder G2 (S-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: 6:12 hips, main ridge the full length, 8:12 porch accent gables</label>
+          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: 6:12 hips, main ridge the full length, 8:12 accent gables</label>
           <label class="toggle"><input type="checkbox" id="ly-radiant" checked><span class="sw" style="background:#c62828"></span> Radiant floor heat: PEX loops in the slab, manifolds and the boiler (R-1); red zone 1, orange 2, blue 3, green garage. Turn the plan drawing off to see the slab</label>
           <label class="toggle"><input type="checkbox" id="ly-furn" checked><span class="sw" style="background:#dfe8df"></span> Fixtures, cabinets and appliances (A-5)</label>
           <label class="toggle"><input type="checkbox" id="ly-floor" checked><span class="sw" style="background:#ffffff"></span> Plan drawing on the floor and the slab (A-1); turn it off to see everything under the slab</label>
@@ -994,7 +994,7 @@ for (const f of H.fixtures) {
   box(x - w / 2, y - d / 2, x + w / 2, y + d / 2, 0, h, material, data, G.furn);
 }
 
-// ---------------------------------------------------------------- roof massing (S-1 roof parts): the full-length main roof, the garage hip and two
+// ---------------------------------------------------------------- roof massing (S-1 roof parts): the full-length main roof, the garage hip and three
 // accent gables; where parts overlap the higher surface shows, which makes the valleys
 layer('roof', function roof() {
   const OH = 1.5, top = CEIL + 1.0, ST = DATA.struct3d || {};

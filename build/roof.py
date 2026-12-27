@@ -20,7 +20,7 @@ from setlib import HOUSE, ft_in
 
 CEIL = HOUSE['meta']['ceiling_ft']
 P = 6 / 12            # main pitch
-HEEL = 1.0            # 12" raised (energy) heel: full R-49 attic insulation out to the wall line
+HEEL = 14 / 12        # 14" raised (energy) heel (owner, 2026-12-27): full R-49 attic insulation out past the wall line
 OH = 1.5              # eave overhang, A-2
 OC = 2.0              # 24" o.c.
 TOP, BOT, WEB = 5.5 / 12, 3.5 / 12, 3.5 / 12
@@ -180,7 +180,7 @@ def build():
         span = t['b'][1] - t['b'][0]
         where = f"{'X' if t['axis'] == 'y' else 'Y'} {t['s']:.2f} from the datum"
         t['text'] = (f"Roof truss {t['mark']} ({names[t['area']]}): {kinds[t['kind']]}{', tall end at the patio' if t['tall'] else ''}, {where}. "
-                     f"Span {ft_in(span)} bearing to bearing, 6:12, 12\" energy heel, 1'-6\" overhang, 24\" o.c.; peak {ft_in(CEIL + t['peak'])} above the slab. "
+                     f"Span {ft_in(span)} bearing to bearing, 6:12, {round(HEEL * 12)}\" energy heel, 1'-6\" overhang, 24\" o.c.; peak {ft_in(CEIL + t['peak'])} above the slab. "
                      "Draft layout from A-2: the truss maker designs the real truss.")
     for t in raf:
         t['text'] = ('Patio rafter: 2x10 at 24" o.c., 6:12, from the side beam to the ridge beam; the vaulted patio ceiling is on the rafters (A-2).' if t['area'] == 'PR'

@@ -31,7 +31,7 @@ MANIFOLD = (32.85, 46.4)
 COLD_DROP, HOT_DROP = (32.7, 46.4), (33.0, 46.4)   # where the PEX leaves the manifold down into the slab: between R-1's feed pairs (x 32.4 and 33.25)
 SERVICE = (31.2, 46.4)                             # the 1" service rises here, west of R-1's feed pairs
 WATER_HEATER = (32.4, 51.0)
-EXIT = (25.0, 0.0)    # where every drain leaves the house: the rear wall line, 25' from the datum (Kevin, 2026-10-13); sewer or septic beyond
+EXIT = (25.0, 0.0)    # where every drain leaves the house: the rear wall line, 25' from the datum (Kevin, 2026-10-13); to the septic tank beyond (owner, 2026-12-27)
 
 STACKS = [
     dict(id='ST1', name='Master bath', at=(10.0, 16.8), fixtures=['MB-WC', 'MB-TUB', 'MB-LAV1', 'MB-LAV2', 'MB-SHR', 'MB-FD'], pipe='DM'),
@@ -49,7 +49,7 @@ PIPES = [
     dict(id='DT', name='East trunk: kitchen, bath 1, bath 2', size='3"', pts=[(80.5, 7.13), (80.5, TRUNK_Y), (25.0, TRUNK_Y)], into='BD'),
     dict(id='D2', name='Bath 2 branch', size='3"', pts=[(71.3, 38.2), (78.5, 38.2), (78.5, TRUNK_Y)], into='DT'),
     dict(id='DM', name='Master bath branch', size='3"', pts=[(7.9, 21.08), (7.9, 12.0), (25.0, 12.0)], into='BD'),
-    dict(id='DF', name='Floor drain line, garage and mechanical', size='2"', pts=[(14.96, 52.14), (25.0, 52.14), (25.0, TRUNK_Y)], into='BD'),
+    dict(id='DF', name='Floor drain line, garage and mechanical (tied to the main, through a sand/oil interceptor)', size='2"', pts=[(14.96, 52.14), (25.0, 52.14), (25.0, TRUNK_Y)], into='BD'),
 ]
 PIPE = {d['id']: d for d in PIPES}
 PIPE_OF = {'master_bath': 'DM', 'laundry': 'BD', 'powder': 'BD', 'kitchen': 'DT', 'bath1': 'DT', 'bath2': 'D2', 'mechanical': 'DF', 'garage': 'DF'}
@@ -91,7 +91,7 @@ def manhattan(a, b, first='x'):
 # ---------------------------------------------------------------- vents and the 3D model (Zero Rd's buildPlumbing, for a slab)
 CEIL = HOUSE['meta']['ceiling_ft']
 VENT_H = CEIL + 0.75                           # vent runs in the attic, over the ceiling
-# house and garage outline (outside of the walls), for how high the roof is over a point: 6:12 from a 12" heel, 1'-6" eaves
+# house and garage outline (outside of the walls), for how high the roof is over a point: 6:12 from the 14" heel (roof.HEEL), 1'-6" eaves
 OUTLINE = [(16.0, 0.0), (31.0, 0.0), (31.0, 5.08), (44.167, 5.08), (44.167, 16.387), (64.0, 16.387), (64.0, 5.08), (83.44, 5.08), (83.44, 45.733), (77.913, 45.733),
            (77.913, 53.733), (31.0, 53.733), (31.0, 70.093), (14.96, 70.093), (14.96, 67.593), (0.0, 67.593), (0.0, 36.673), (5.373, 36.673), (5.373, 5.08), (16.0, 5.08)]
 SIZE_R = {'4"': 0.17, '3"': 0.13, '2"': 0.09, '1-1/2"': 0.07}
@@ -106,7 +106,7 @@ def _seg_dist(p, a, b):
 
 def roof_over(p):
     d = min(_seg_dist(p, OUTLINE[i - 1], OUTLINE[i]) for i in range(len(OUTLINE)))
-    return CEIL + 1.0 + 0.5 * (d + 1.5)
+    return CEIL + 14 / 12 + 0.5 * (d + 1.5)
 
 
 def wall_point(p):
@@ -378,7 +378,7 @@ def build():
         sh.path(d['pts'] if d['id'] != 'BD' else d['pts'][:-1] + [(25.0, -1.8)], DRAIN, {'4"': 3.4, '3"': 2.4, '2"': 1.8}[d['size']], '6,3' if d['id'] == 'DF' else None)
         sh.close_group()
         drain_lf[d['size']] += plen(d['pts'])
-        into = 'leaves the house at 25,0 for the sewer or septic' if not d['into'] else f"drains into {d['into']} ({PIPE[d['into']]['name']})"
+        into = 'leaves the house at 25,0 for the septic tank' if not d['into'] else f"drains into {d['into']} ({PIPE[d['into']]['name']})"
         picks[d['id']] = dict(tag=d['id'], sub=d['name'], fields=[('Pipe', f"{d['size']} PVC DWV under the slab, {plen(d['pts']):.0f} ft"), ('Load', f"{dfu_into(d['id'])} DFU"),
                                                                 ('Slope', f"{'1/8' if d['size'] in ('4\"', '3\"') else '1/4'}\" per ft toward the exit"),
                                                                 ('Invert', f"{depth(d['z'][0])} below the floor at its head, {depth(d['z'][-1])} where it {'leaves' if not d['into'] else 'joins ' + d['into']}"), ('Runs to', into)])
@@ -436,8 +436,8 @@ def build():
                   ('Stack', f"{s['id']} {s['name']}" if s else 'own vent (no stack nearby)')]
         v = next((v for v in VENTS if v['ref'] == f['id']), None)
         if v: fields.append(('Vent', f"{v['size']} up the {'exterior' if v['ext'] else 'interior'} wall behind it" + (f", across the attic to {v['to']}" if v['to'] else ', through the roof on its own') + (' (loop vent in the island first, then under the slab to the wall)' if v.get('loop') else ' (under the slab to the wall first)' if v.get('under') else '')))
-        if f['id'] == 'GA-FD': fields.append(('Code', 'A garage floor drain to the sanitary sewer needs an oil/sand interceptor in most jurisdictions; or drain to daylight'))
-        if f['id'] == 'PR-LAV': fields.append(('Note', 'Not drawn on A-5; assumed so the powder room has a sink'))
+        if f['id'] == 'GA-FD': fields.append(('Drains to', 'Tied to the main and on to the septic (owner, 2026-12-27): trapped, then a sand/oil interceptor in the garage floor before the 2" line joins the building drain. Wyoming DEQ Ch. 25 §10(e) requires interceptors for oil, grease and sand ahead of a small wastewater system'))
+        if f['id'] == 'PR-LAV': fields.append(('Note', 'Powder room sink (owner, 2026-12-27); A-5 doesn\'t draw it. Wall-hung or pedestal lav on the laundry wet wall, beside the GFCI'))
         picks[f['id']] = dict(tag=f['id'], sub=rm, fields=fields)
         fix_rows.append((f['id'], [f['id'], f['name'], rm, trap, str(dfu), sup if f['kind'] != 'drain' else '—', (g['id'] if g and not g.get('direct') else 'MAN' if g else '—'), s['id'] if s else 'own vent']))
     picks['K-SINK']['fields'].insert(0, ('Group', 'Kitchen island: no group manifold, the pair runs straight from MAN'))
@@ -450,8 +450,8 @@ def build():
     for id, at, name, color in [('MAN', MANIFOLD, 'Main manifold and shutoff (water service enters here)', COLD), ('WH', WATER_HEATER, 'Water heater, 50 gal (heat-pump or gas, confirm)', HOT)]:
         x, y = at
         sh.open_group(id, name, hit=(x, y, 0.9)); sh.rect(x - 0.6, y - 0.6, x + 0.6, y + 0.6, '#fff', color, 1.6); sh.text(x, y, id, 5.5, color, '700'); sh.close_group()
-    picks['MAN'] = dict(tag='MAN', sub='Mechanical closet', fields=[('Item', f"Main manifold with the main shutoff (and a PRV if street pressure is over 80 psi): {len(SUP) + len(HOSE)} cold and {len(SUP)} hot outlets, one pair to each fixture group, plus the hose bibbs"),
-                                                                  ('Service', '1" water service, entry location not on the site plan'), ('Load', f'{wsfu_c + wsfu_h:.1f} WSFU total')])
+    picks['MAN'] = dict(tag='MAN', sub='Mechanical closet', fields=[('Item', f"Main manifold with the main shutoff, after the well equipment: {len(SUP) + len(HOSE)} cold and {len(SUP)} hot outlets, one pair to each fixture group, plus the hose bibbs"),
+                                                                  ('Service', '1" well line (owner, 2026-12-27) up through the slab in this closet, below the 4\' frost line outside: pitless adapter at the well, then in the closet a union, check valve, shutoff, sediment filter, pressure switch and gauge, and the pressure tank (about 20 gal drawdown) before the manifold; the pump control box is on the closet wall (E-1 circuit 9-10)'), ('Load', f'{wsfu_c + wsfu_h:.1f} WSFU total')])
     picks['WH'] = dict(tag='WH', sub='Mechanical closet', fields=[('Item', '50 gal water heater on a drain pan to the floor drain; expansion tank; T&P to the floor drain'),
                                                                ('Sizing', 'two tubs and two showers: 50 gal heat-pump (≥ 65 gal first-hour) or gas; a heat-pump unit needs ~700 cu ft of air or ducting, which this 3\' x 8\' closet lacks — see open items')])
     for id, at, text in CLEANOUTS:
@@ -459,31 +459,32 @@ def build():
         sh.open_group(id, text, hit=(x, y, 0.7)); sh.circle(x, y, 0.3, '#fff', DRAIN, 1.4); sh.close_group()
         sh.text(x + 0.9, y + 0.9, id, 5.5, DRAIN, '700', anchor='start') if id != 'CO1' else sh.text(x - 0.8, y, id, 5.5, DRAIN, '700', anchor='end')
         picks[id] = dict(tag=id, sub='Cleanout', fields=[('Item', text)] + ([('Exit invert', f"{depth(NET['exit_invert'])} below the finished floor at the rear wall (25,0)")] if id == 'CO1' else []))
-    sh.text(26.6, -0.75, f'4" drain out at 25,0, invert {depth(NET["exit_invert"])}, to sewer / septic', 5.5, DRAIN, '600', anchor='start')
+    sh.text(26.6, -0.75, f'4" drain out at 25,0, invert {depth(NET["exit_invert"])}, to septic', 5.5, DRAIN, '600', anchor='start')
 
     hot_far = max(SUP, key=lambda g: g['wait_s'])
     supply_gpm = round(0.5 * (wsfu_c + wsfu_h) ** 0.75 + 4, 1)  # rough Hunter curve fit for small counts
     notes = [
         'Slab on grade assumed (A-5 shows floor drains in the garage and mechanical closet). All drains and supply runs are under the slab or in walls; no water lines in the attic.',
         f'One drain tree, every line falling to where the building drain leaves the house at 25,0 (the rear wall line) at an invert of {depth(NET["exit_invert"])} below the finished floor: a 4" building drain straight out the rear at X 25, '
-        f'a 3" east trunk at Y {TRUNK_Y:g} for the kitchen and both east baths, a 3" master bath branch at Y 12, and a 2" line from the garage and mechanical floor drains. {dfu_total} DFU in all.',
+        f'a 3" east trunk at Y {TRUNK_Y:g} for the kitchen and both east baths, a 3" master bath branch at Y 12, and a 2" line from the garage and mechanical floor drains, tied to the main through a sand/oil interceptor at the garage drain. {dfu_total} DFU in all. Everything goes to the septic tank (owner, 2026-12-27).',
         'Slopes are the IPC minimums (1/8" per ft at 3" and 4", 1/4" per ft below 3"), worked back from the exit; the shallowest invert is ' + depth(top_inv) + ' under the slab.',
         f'Under the slab, top down: 4" of concrete; R-1\'s 5" nub boards with the radiant loops on them ({depth(BOARD_BOTTOM)} to their underside); R-1\'s 1" feed pairs right under the boards; then P-1 in the base course, each in its own band so nothing crosses at the same depth: '
         f'cold PEX about {depth(COLD_H)} down, hot PEX about {depth(HOT_H)} down, and every drain below both (crowns no higher than {depth(DRAIN_TOP)}). Vent legs under the slab leave their drain at its own depth. '
         'Rough in, test and backfill the plumbing before the vapor barrier and boards go down; sleeve each line where it comes up through the boards and slab.',
-        f'Supply: 1" service to a main manifold in the mechanical closet, then one cold and hot pair to each fixture group, in one piece under the slab (no fittings under the slab), to a small manifold in the vanity or wet wall; '
+        'Water source is a private well (owner, 2026-12-27). The 1" well line comes in below the frost line and up through the slab in the mechanical closet: check valve, shutoff, sediment filter, pressure switch and gauge, then the pressure tank and the main manifold. The closet is 3\' x 8\' with the boiler, water heater and MF-2 in it, so a compact or in-line tank goes there, or a full-size tank stands in the garage just outside the closet doors. Treatment (softener, UV) waits on a water test.',
+        f'Supply: 1" well line to a main manifold in the mechanical closet, then one cold and hot pair to each fixture group, in one piece under the slab (no fittings under the slab), to a small manifold in the vanity or wet wall; '
         f'short 1/2" lines from there to each fixture. {pex_lf["3/4\""] + pex_lf["1/2\""]:.0f} ft of PEX in all. {wsfu_c:.1f} cold + {wsfu_h:.1f} hot WSFU. Hot runs under the slab get R-3 closed-cell insulation (IECC R403.5.3), since they sit below the radiant boards. Pressure-balanced or thermostatic valves at the tubs and showers.',
         f"Hot water takes longest at {hot_far['name'].lower()} (about {hot_far['wait_s']:.0f} s at a lavatory); see open items for a recirculation pump.",
         'Every trap is vented: up the wall behind the fixture and across the attic to its group\'s 3" stack, which goes through the roof. Wet walls framed 2x6 (see S-1). ADA toilets as drawn: 17-19" bowl height, grab-bar blocking.',
         'Water heater in the mechanical closet with a pan and the T&P and pan drain to the closet floor drain.',
     ]
     open_items = [
-        f'Confirm the drain leaves at 25,0 (assumed): city sewer or septic, and the invert there. The house needs about {depth(NET["exit_invert"])} of cover at the wall plus the fall to the main or tank.',
-        'Water source (city or well) and where it enters; the main manifold is drawn in the mechanical closet.',
+        f'Septic (owner, 2026-12-27): confirm the drain leaves at 25,0 (assumed) and the tank\'s inlet invert. The house drain is {depth(NET["exit_invert"])} down at the wall, plus 1/8" per ft to the tank; the Park County small wastewater permit sets the tank and field.',
+        'Well: pump size and depth, the pressure tank size and whether it fits in the closet or goes in the garage, and a water test for treatment.',
         f"A demand recirculation pump (button or motion sensor at each bath) on the hot side would cut the wait at the far baths to a few seconds; it needs a 1/2\" return or the cold line as the return.",
         'Water heater fuel and type. A heat-pump water heater needs about 700 cu ft of air or a ducted kit; the 3\' x 8\' mechanical closet is too small without one. A gas unit needs venting and combustion air.',
-        'Powder room sink is not drawn on A-5 (one is shown here, assumed).',
-        'Garage floor drain: sanitary with an interceptor, or to daylight (lot grading).',
+        'Garage floor drain interceptor: pick the unit (a floor-set sand/oil interceptor at the drain, or a trapped drain to an outside tank) with the septic designer; it needs pumping like the septic tank.',
+        'Gas: a 1/2" gas stub at the range (gas or dual fuel, owner 2026-12-27), with the boiler and water heater lines; the gas fitter sizes the piping from the meter or propane tank.',
         'Kitchen island vent method (loop vent vs. AAV) depends on the local code.',
         'Fixture models: A-5 tags the drains K-9135 and K-9136; tub, toilet, faucet and valve models still to pick.',
     ]
@@ -498,7 +499,7 @@ def build():
         dict(key='stacks', title='Stacks and vents', cols=['Stack', 'Group', 'Fixtures', 'DFU', 'Vent'],
              rows=[(s['id'], [s['id'], s['name'], str(len(s['fixtures'])), str(sum(TABLE[FIX[f]['kind']][1] for f in s['fixtures'])), '3" VTR' if s['id'] != ISLAND else 'loop vent / AAV']) for s in STACKS]),
         dict(key='bom', title='Bill of materials', lede='Rough-order quantities from the routing above, for pricing. The plumber takes off the final list.', cols=['Item', 'Qty', 'Notes'], rows=[
-            (None, ['4" PVC DWV', f"{drain_lf['4\"'] * 1.15:.0f} ft", 'building drain, including 10 ft outside the rear wall (more to the sewer/septic)']),
+            (None, ['4" PVC DWV', f"{drain_lf['4\"'] * 1.15:.0f} ft", 'building drain, including 10 ft outside the rear wall (more to the septic tank)']),
             (None, ['3" PVC DWV', f"{drain_lf['3\"'] * 1.15:.0f} ft", 'trunk, branches, stack bases and toilet arms, + 15 %; plus ~60 ft for the four 3" vent stacks']),
             (None, ['2" PVC DWV', f"{drain_lf['2\"'] * 1.15 + 40:.0f} ft", 'floor drains, washer, + vents']),
             (None, ['1-1/2" PVC DWV', f"{drain_lf['1-1/2\"'] * 1.15 + 60:.0f} ft", 'lavs, tubs, kitchen sink, + vents']),
@@ -564,7 +565,7 @@ def model3d(NET, SUP, VENTS, wsfu):
         if v['attic']: tube('vent', r, flat(v['attic'], VENT_H), f['id'], name, text + ', across the attic over the ceiling')
     # supply: 1" service up into the closet, the main manifold and the water heater, the PEX in its bands under R-1's boards and feeds
     mx, my = MANIFOLD
-    tube('cold', PR['1"'], [(*SERVICE, -4.5), (*SERVICE, 3.4), (mx - 0.15, SERVICE[1], 3.4)], 'MAN', 'Water service, 1"', '1" service up through the slab to the main shutoff and the manifold; it comes in below the frost line (about 4\' in Powell), entry point TBD')
+    tube('cold', PR['1"'], [(*SERVICE, -4.5), (*SERVICE, 3.4), (mx - 0.15, SERVICE[1], 3.4)], 'MAN', 'Well line, 1"', '1" service up through the slab to the main shutoff and the manifold; the well line comes in below the frost line (about 4\' in Powell) and up in this closet (owner, 2026-12-27): check valve, filter, pressure switch and tank before the manifold')
     out.append(dict(shape='box', m='cold', box=[mx - 0.15, my - 1.1, mx + 0.15, my + 1.1, 3.0, 4.2], ref='MAN', name='MAN · main manifold', text=f'Main manifold and shutoff, {wsfu:.1f} WSFU; one cold and hot pair to each fixture group, plus the hose bibbs'))
     wx, wy = WATER_HEATER
     out.append(dict(shape='cyl', m='hot', at=[wx, wy], r=0.95, h=[0.0, 5.0], ref='WH', name='WH · water heater, 50 gal', text='On a pan; T&P and pan drain to the closet floor drain; feeds the hot side of the manifold'))

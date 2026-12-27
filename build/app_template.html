@@ -949,7 +949,7 @@ const EXT_MATS = { out: MAT.siding, in: MAT.wall }, INT_MATS = { in: MAT.wall };
 const wallBand = w => w.x1 - w.x0 >= w.y1 - w.y0 ? { axis: 'y', at: w.y0, t: w.y1 - w.y0, s0: w.x0, s1: w.x1 } : { axis: 'x', at: w.x0, t: w.x1 - w.x0, s0: w.y0, s1: w.y1 };
 for (const w of H.walls) {
   const b = wallBand(w), ext = w.kind === 'E', side = ext ? outSide(b.axis, b.at, b.t, b.s0, b.s1) : 0;
-  const data = ext ? { kind: 'wall', name: 'Exterior wall', text: `2x6 at 16" o.c., R-21 batts, sheathing and ${H.meta.siding || 'board-and-batten siding'} outside, 1/2" drywall inside; ${ftIn(b.s1 - b.s0)} segment` }
+  const data = ext ? { kind: 'wall', name: 'Exterior wall', text: `2x6 at 16" o.c., R-21 batts, ${H.meta.sheathing || 'sheathing'} and ${H.meta.siding || 'board-and-batten siding'} outside, 1/2" drywall inside; ${ftIn(b.s1 - b.s0)} segment` }
                    : { kind: 'wall', name: 'Interior wall', text: `2x4 partition, 1/2" drywall both faces; ${ftIn(b.s1 - b.s0)} segment` };
   for (const m of band(b.axis, b.at, b.t, b.s0, b.s1, 0, CEIL, side, data, ext ? G.ext : G.walls, ext ? EXT_MATS : INT_MATS)) if (m) m.userData.finish = ext && m.material === MAT.siding ? 'siding' : 'wall';
 }

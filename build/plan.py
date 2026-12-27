@@ -25,7 +25,7 @@ def build():
                   ('Fixtures', ', '.join(f['name'] for f in fx) or '—')]
         if r['id'] == 'living': fields.append(('Note', 'A-1 prints 17\'-4" wide; the walls measure about 20\'-5" and the printed 512 sq ft matches the wider figure.'))
         if r['id'] == 'bed3': fields.append(('Note', 'One window (W17, 4\'x4\'); check its sill for egress (≤ 44").'))
-        if r['id'] == 'powder': fields.append(('Note', 'A-5 draws a toilet only; a sink is assumed on P-1.'))
+        if r['id'] == 'powder': fields.append(('Note', 'A-5 draws a toilet only; the owner wants a sink here (2026-12-27), shown on P-1.'))
         picks[r['id']] = dict(tag=r['name'], sub=r['kind'].title(), fields=fields)
         rows.append((r['id'], [r['name'], r['label'] or '—', str(r['label_sf'] or '—'), f"{r['area_sf']:.0f}", ceiling, str(len(wins)), ', '.join(d['id'] for d in doors) or '—']))
     # overall dimension strings, as A-1 prints them

@@ -1,5 +1,5 @@
 {
- "version": "v32",
+ "version": "v34",
  "meta": {
   "address": "64 Stone Sheep Circle",
   "plan_name": "Larson House",
@@ -35,6 +35,7 @@
    "note": "Hips and gables per A-2; 8:12 on the front entry gable and the gable over the office/entry, 2:12 shed over the front porch."
   },
   "siding": "vertical board-and-batten (tan), stone veneer on the front garage gable, cedar-tone posts and gable bracket at the entry",
+  "sheathing": "ZIP System R-12 (7/16\" ZIP panel + 2\" polyiso, taped seams; owner 2026-12-27)",
   "ext_wall_ft": 0.46,
   "int_wall_ft": 0.293,
   "overall": {
@@ -65,7 +66,7 @@
   "iecc_zone": "6B"
  },
  "envelope_defaults": {
-  "wall_u": 0.045,
+  "wall_u": 0.036,
   "ceiling_u": 0.026,
   "vault_u": 0.03,
   "window_u": 0.3,
@@ -76,13 +77,13 @@
   "ach_nat": 0.25
  },
  "envelope": {
-  "walls": 1831.6,
-  "windows": 224.0,
-  "doors": 96.0,
+  "walls": 1825.6,
+  "windows": 230.0,
+  "doors": 92.0,
   "ceiling": 2066.6,
   "vault": 943.3,
   "slab_ft": 236.4,
-  "garage_wall": 268.5,
+  "garage_wall": 272.5,
   "volume": 28891.9
  },
  "rooms": [
@@ -408,42 +409,42 @@
    "id": "W15",
    "room": "pantry",
    "side": "front",
-   "sf": 16.0,
+   "sf": 18.0,
    "shaded": false
   },
   {
    "id": "W16",
    "room": "office",
    "side": "front",
-   "sf": 16.0,
+   "sf": 18.0,
    "shaded": false
   },
   {
    "id": "W17",
    "room": "bed3",
    "side": "front",
-   "sf": 16.0,
+   "sf": 18.0,
    "shaded": false
   }
  ],
  "loads": [
   {
    "name": "Master Bed",
-   "heat": 2785,
-   "cool": 1725,
-   "cfm": 80
+   "heat": 2710,
+   "cool": 1706,
+   "cfm": 79
   },
   {
    "name": "Master Bath",
-   "heat": 3455,
-   "cool": 960,
-   "cfm": 44
+   "heat": 3274,
+   "cool": 914,
+   "cfm": 42
   },
   {
    "name": "Master Closet",
-   "heat": 1363,
-   "cool": 271,
-   "cfm": 13
+   "heat": 1267,
+   "cool": 247,
+   "cfm": 11
   },
   {
    "name": "Master Hall",
@@ -453,8 +454,8 @@
   },
   {
    "name": "Laundry",
-   "heat": 904,
-   "cool": 587,
+   "heat": 864,
+   "cool": 577,
    "cfm": 27
   },
   {
@@ -465,15 +466,15 @@
   },
   {
    "name": "Mud Room",
-   "heat": 1236,
-   "cool": 356,
-   "cfm": 16
+   "heat": 1139,
+   "cool": 331,
+   "cfm": 15
   },
   {
    "name": "Dining",
-   "heat": 3771,
-   "cool": 3031,
-   "cfm": 140
+   "heat": 3663,
+   "cool": 3003,
+   "cfm": 139
   },
   {
    "name": "Kitchen",
@@ -483,27 +484,27 @@
   },
   {
    "name": "Pantry",
-   "heat": 1441,
-   "cool": 694,
-   "cfm": 32
+   "heat": 1433,
+   "cool": 743,
+   "cfm": 34
   },
   {
    "name": "Mechanical",
-   "heat": 493,
-   "cool": 99,
-   "cfm": 5
+   "heat": 446,
+   "cool": 87,
+   "cfm": 4
   },
   {
    "name": "Living",
-   "heat": 5927,
-   "cool": 3095,
-   "cfm": 143
+   "heat": 5845,
+   "cool": 3074,
+   "cfm": 142
   },
   {
    "name": "Entry",
-   "heat": 1223,
-   "cool": 256,
-   "cfm": 12
+   "heat": 1194,
+   "cool": 248,
+   "cfm": 11
   },
   {
    "name": "Coat Closet",
@@ -513,9 +514,9 @@
   },
   {
    "name": "Office",
-   "heat": 1977,
-   "cool": 1571,
-   "cfm": 73
+   "heat": 1947,
+   "cool": 1614,
+   "cfm": 75
   },
   {
    "name": "Bedroom Hall",
@@ -525,9 +526,9 @@
   },
   {
    "name": "Bedroom 1",
-   "heat": 3424,
-   "cool": 1729,
-   "cfm": 80
+   "heat": 3267,
+   "cool": 1689,
+   "cfm": 78
   },
   {
    "name": "Bedroom 1 Closet",
@@ -537,39 +538,39 @@
   },
   {
    "name": "Bath 1",
-   "heat": 1443,
-   "cool": 211,
-   "cfm": 10
+   "heat": 1342,
+   "cool": 185,
+   "cfm": 9
   },
   {
    "name": "Closet (Bedroom 2)",
-   "heat": 521,
-   "cool": 84,
-   "cfm": 4
+   "heat": 487,
+   "cool": 75,
+   "cfm": 3
   },
   {
    "name": "Bedroom 2",
-   "heat": 2363,
-   "cool": 1615,
-   "cfm": 75
+   "heat": 2298,
+   "cool": 1599,
+   "cfm": 74
   },
   {
    "name": "Bath 2",
-   "heat": 817,
-   "cool": 170,
-   "cfm": 8
+   "heat": 781,
+   "cool": 160,
+   "cfm": 7
   },
   {
    "name": "Bedroom 3",
-   "heat": 3163,
-   "cool": 1436,
-   "cfm": 66
+   "heat": 3047,
+   "cool": 1457,
+   "cfm": 67
   },
   {
    "name": "Closet (Bedroom 3)",
-   "heat": 916,
-   "cool": 127,
-   "cfm": 6
+   "heat": 849,
+   "cool": 110,
+   "cfm": 5
   }
  ],
  "trades": {
@@ -577,19 +578,19 @@
    "ext_lf": 328,
    "int_lf": 375,
    "studs": 1003,
-   "wall_board": 7580,
+   "wall_board": 7721,
    "ceiling_board": 3010,
    "runs": 57,
    "trusses": 67
   },
   "e1": {
-   "devices": 228,
-   "circuits": 28,
+   "devices": 232,
+   "circuits": 30,
    "spaces": 40,
-   "amps": 143,
+   "amps": 132,
    "receptacles": 94,
    "lights": 91,
-   "switches": 27
+   "switches": 30
   },
   "p1": {
    "fixtures": 21,
@@ -602,8 +603,8 @@
    "exit_invert": 2.55
   },
   "m1": {
-   "heat": 40299,
-   "cool": 20637,
+   "heat": 38928,
+   "cool": 20441,
    "tons": 4.0,
    "units": 2,
    "heads": 6,
@@ -612,9 +613,9 @@
   "r1": {
    "loops": 43,
    "tube_ft": 7109,
-   "heat": 53627,
-   "house_heat": 42561,
-   "gpm": 11.2,
+   "heat": 51679,
+   "house_heat": 41144,
+   "gpm": 10.9,
    "supply_f": 110.0,
    "manifolds": 7,
    "boards": 274
@@ -628,37 +629,38 @@
    "Powder room sink, fireplace chimney route, bedroom 3 egress window."
   ],
   "S-1": [
+   "Shear with ZIP R-12: walls 6, 7, 9, 11, 13, 20 (Covered Patio, Dining, Garage, Living, Master Bath) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16\" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.",
    "Manifold cabinet depth: a 2x4 wall gives 3-1/2\". Recessed cabinets for manifolds with zone actuators usually need 3-3/4\" to 4-3/4\"; pick the manifold and cabinet first. If it needs more, fur that stretch of wall to 2x6 (wall 22 behind the kitchen base cabinets hides it; on wall 26 it bumps 2\" into the living room).",
    "MF-K: E-1 R17 (mud room, 16\") is in the leader bay under the cabinet; E-1 R20 (kitchen, 44\") is inside the rough opening; cabinets and vanity top blocking (Wall cabinets and counter, left wall) crosses the recess: stop it at the kings.",
-   "MF-3: E-1 R41 (bedroom hall, 24\") is in the leader bay under the cabinet; E-1 R47 (living, 16\") is in the leader bay under the cabinet; E-1 S16 (living, 48\") is inside the rough opening or its header (clear at 53\" and up); E-1 S19 (bedroom hall, 48\") is inside the rough opening or its header (clear at 53\" and up); the fireplace insert is 1'-6 1/2\" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual).",
-   "MF-4: E-1 R48 (living, 16\") is in the leader bay under the cabinet.",
-   "MF-5: E-1 R34 (pantry, 44\") is inside the rough opening; E-1 R55 (entry, 16\") is in the leader bay under the cabinet.",
+   "MF-3: E-1 R42 (bedroom hall, 24\") is in the leader bay under the cabinet; E-1 R48 (living, 16\") is in the leader bay under the cabinet; E-1 S17 (living, 48\") is inside the rough opening or its header (clear at 53\" and up); E-1 S21 (bedroom hall, 48\") is inside the rough opening or its header (clear at 53\" and up); the fireplace insert is 1'-6 1/2\" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual).",
+   "MF-4: E-1 R49 (living, 16\") is in the leader bay under the cabinet.",
+   "MF-5: E-1 R35 (pantry, 44\") is inside the rough opening; E-1 R56 (entry, 16\") is in the leader bay under the cabinet.",
    "Datum: confirm the 0,0 layout corner with the surveyor's pins before the forms go in.",
    "Window sizes and heights are scaled from the elevations; confirm the window schedule with the supplier before framing.",
-   "Bedroom 3's only window (W17, 4'x4') scales with a 4'-0\" sill: above the 44\" egress limit. Lower it or use a casement sized for egress.",
-   "Interior door heights are not on the plans (8'-0\" assumed to match the exterior doors on the elevations).",
+   "Window clear openings are estimated (sash less 5-1/2\" each way); get each egress unit's published clear opening from the window maker before ordering.",
+   "Seismic Design Category for the lot: ZIP R-12 bracing per ESR-3373 is limited to SDC A to C. Confirm Powell's SDC and design wind speed with the building department; if it is D0 or wind design is required, the engineer designs the shear walls (ER-0482).",
    "Roof trusses: the layout here is a draft from A-2. The truss maker designs the trusses, the hip and valley sets, the G1 girder and its end posts, and the over-framed 8:12 gables at the entry and office.",
-   "Heel: 12\" energy heel assumed (full R-49 to the wall line); it sets the eave height on the elevations.",
+   "Heel: 14\" energy heel (owner, 2026-12-27): full R-49 out past the wall line; it raises the eaves 2\" over the 12\" heel first drawn, so the fascia, soffit and the elevations go up with it. Block the heel with vented baffles at every truss bay.",
    "Fireplace insert: chimney chase framing through the vaulted living ceiling and roof; clearances per the insert's manual.",
    "Living room label on A-1 says 17'-4\" wide; the walls measure about 20'-5\". Framing follows the walls.",
    "Foundation (slab assumed: the garage and mechanical floor drains, the radiant slab), thickened footings under G1's end posts and the patio and porch posts, anchor schedule."
   ],
   "E-1": [
-   "Range fuel: the 48\" range is drawn electric on a 50A circuit. A gas or dual-fuel range drops that to a 120V receptacle and adds a gas line.",
+   "Range: gas or dual fuel (owner, 2026-12-27). Both are wired: 50A 14-50R (1-2) for a dual-fuel oven and a 120V 20A receptacle (35) for a gas range, with the gas stub beside them. Once the range is bought, the unused one can be left off.",
    "Mini-split breakers are sized from M-1's nominal units (two 24k 3-port units, MCA about 20A, on 25A/#10); set them to the nameplate MCA/MOCP of the units bought.",
    "Utility service: overhead or underground, and which side of the house the meter goes on. The meter-main is drawn on the garage wall facing the porch end.",
-   "EV-ready: a 50A NEMA 14-50 receptacle is drawn in the garage. Keep, swap for a hardwired charger, or drop?",
+   "Well pump: 240V 20A for a 1 hp submersible is assumed; set the breaker and wire to the pump and the run to the well (voltage drop), and whether the control box is in the closet or a 2-wire pump with none.",
    "Mounting heights: standard heights are drawn. Zero Rd used 30\" receptacles and 42\" switches for accessibility; say if this house should match.",
    "Ceiling fans in the master, living, three bedrooms and the patio: keep the fan-rated boxes, or cans instead?",
    "Low voltage: TVs in the bedrooms, ceiling Wi-Fi access points, cameras, and whether the media panel should move out of the pantry."
   ],
   "P-1": [
-   "Confirm the drain leaves at 25,0 (assumed): city sewer or septic, and the invert there. The house needs about 2'-6 1/2\" of cover at the wall plus the fall to the main or tank.",
-   "Water source (city or well) and where it enters; the main manifold is drawn in the mechanical closet.",
+   "Septic (owner, 2026-12-27): confirm the drain leaves at 25,0 (assumed) and the tank's inlet invert. The house drain is 2'-6 1/2\" down at the wall, plus 1/8\" per ft to the tank; the Park County small wastewater permit sets the tank and field.",
+   "Well: pump size and depth, the pressure tank size and whether it fits in the closet or goes in the garage, and a water test for treatment.",
    "A demand recirculation pump (button or motion sensor at each bath) on the hot side would cut the wait at the far baths to a few seconds; it needs a 1/2\" return or the cold line as the return.",
    "Water heater fuel and type. A heat-pump water heater needs about 700 cu ft of air or a ducted kit; the 3' x 8' mechanical closet is too small without one. A gas unit needs venting and combustion air.",
-   "Powder room sink is not drawn on A-5 (one is shown here, assumed).",
-   "Garage floor drain: sanitary with an interceptor, or to daylight (lot grading).",
+   "Garage floor drain interceptor: pick the unit (a floor-set sand/oil interceptor at the drain, or a trapped drain to an outside tank) with the septic designer; it needs pumping like the septic tank.",
+   "Gas: a 1/2\" gas stub at the range (gas or dual fuel, owner 2026-12-27), with the boiler and water heater lines; the gas fitter sizes the piping from the meter or propane tank.",
    "Kitchen island vent method (loop vent vs. AAV) depends on the local code.",
    "Fixture models: A-5 tags the drains K-9135 and K-9136; tub, toilet, faucet and valve models still to pick."
   ],
@@ -672,7 +674,6 @@
    "Ventilation: continuous bath fans (drawn) or paired through-wall ERVs (about 133 CFM continuous under the IRC)."
   ],
   "R-1": [
-   "L32 (Bedroom 3, Closet (Bedroom 3)): the floor carries all but about 345 Btu/h of the room at -11\u00b0F with 110\u00b0F water. Add a small electric towel warmer, or run the boiler hotter on the coldest days.",
    "Not tubed: the coat closet (about 6 sq ft), the bedroom 1 bypass closet (about 17 sq ft) the 3' x 10' notch at the garage's north wall beside the master closet (about 31 sq ft) and an 18\" strip along the laundry's east wall under the washer and dryer (about 11 sq ft). The first three are too small for a loop of their own at the lengths on their manifold, and none can be added to a neighbouring loop without crossing another; the laundry loop is already 178' and a wider field would take it past 200'. All four sit inside heated floor and borrow from it.",
    "Boiler model: HS-1 is a condensing boiler on natural gas or propane (decided 2026-10-13). Pick a combi or a boiler with an indirect tank if it should also make the domestic hot water and replace P-1's 50 gal heater; propane needs the boiler's LP conversion kit.",
    "Garage: kept at 50\u00b0F on its own manifold, pump and thermostat. Decide whether it runs a glycol mix behind a plate heat exchanger, which protects it if the house loses power in a cold snap with the doors open.",

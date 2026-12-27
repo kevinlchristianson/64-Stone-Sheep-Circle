@@ -105,6 +105,9 @@ def _seg_dist(p, a, b):
 
 
 def roof_over(p):
+    import roof   # the roof surface (S-1): wing roof at 10:12, great room 6:12
+    h = roof.roof_height(*p)
+    if h is not None: return h
     d = min(_seg_dist(p, OUTLINE[i - 1], OUTLINE[i]) for i in range(len(OUTLINE)))
     return CEIL + 14 / 12 + 0.5 * (d + 1.5)
 

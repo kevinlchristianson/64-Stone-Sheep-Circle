@@ -15,7 +15,7 @@ def build():
         pts = ' '.join(f'{60 + x * 11:.1f},{60 + y * 11:.1f}' for x, y in r['poly'])
         sh.add(f'<g id="a1-{r["id"]}" class="sym room" data-id="{r["id"]}"><title>{r["name"]}</title><polygon points="{pts}" fill="#fff" fill-opacity="0" pointer-events="all"/></g>', 'disc')
         sh.items.append((r['id'], r['name']))
-        ceiling = '4:12 vault (A-2)' if r['id'] in meta['vault']['rooms'] else '6:12 vaulted patio ceiling (A-2)' if r['id'] == 'patio' else f"{meta['ceiling_ft']:g}'-0\" flat" if r['kind'] != 'outdoor' else 'porch ceiling'
+        ceiling = meta['vault']['pitch'] + ' vault (owner, 2026-12-27)' if r['id'] in meta['vault']['rooms'] else '6:12 vaulted patio ceiling (A-2)' if r['id'] == 'patio' else f"{meta['ceiling_ft']:g}'-0\" flat" if r['kind'] != 'outdoor' else 'porch ceiling'
         doors = [d for d in HOUSE['doors'] if r['id'] in d['between'] and d['kind'] != 'glass']
         wins = [w for w in HOUSE['windows'] if w['room'] == r['id']]
         fx = [f for f in HOUSE['fixtures'] if f['room'] == r['id'] and f['kind'] not in ('cabinet',)]
@@ -36,11 +36,11 @@ def build():
     sh.text(-4.6, 52.0, "70'-1 1/16\"", 7.5, '#3f3b35', '600', rot=-90, layer='base-lab')
     t = HOUSE['totals']
     sh.title_block([f"About {t['heated_gross_sf']:,} sq ft heated (outside faces), garage {t['garage_gross_sf']:,} sq ft, porch {t['porch_sf']} sq ft, patio {t['patio_sf']} sq ft.",
-                    '9\' flat ceilings; 4:12 vault over the living room only (owner, 2026-12-27); 6:12 vaulted patio.', 'Roof: metal, 6:12 hips, 8:12 gables, 2:12 porch (A-2).',
+                    '9\' flat ceilings; 6:12 vault over the living room only (owner, 2026-12-27); 6:12 vaulted patio.', 'Roof: metal, 6:12 hips, 8:12 gables, 2:12 porch (A-2).',
                     'Board-and-batten siding, stone on the front garage gable.'])
     notes = [
         f"One story, {t['heated_gross_sf']:,} sq ft heated to the outside faces ({t['conditioned_room_sf']:,} sq ft of rooms between finished faces); two-car garage {t['garage_gross_sf']:,} sq ft; covered front porch {t['porch_sf']} sq ft; covered rear patio {t['patio_sf']} sq ft.",
-        'Walls: 2x6 exterior, 2x4 interior, as drawn. Ceilings 9\' flat except the 4:12 vault over the living room (owner, 2026-12-27; A-2 also vaulted the kitchen) and the 6:12 vaulted patio ceiling (A-2).',
+        'Walls: 2x6 exterior, 2x4 interior, as drawn. Ceilings 9\' flat except the 6:12 vault over the living room (owner, 2026-12-27; A-2 also vaulted the kitchen) and the 6:12 vaulted patio ceiling (A-2).',
         'Roof: dark standing-seam metal; 6:12 main hips, 8:12 front gables, 2:12 shed over the front porch. Siding: tan vertical board-and-batten, stone veneer on the front garage gable, cedar-tone posts and an entry gable bracket (A-3).',
         'The room sizes printed on A-1 are kept in the schedule beside the measured areas; the plan\'s areas run a little larger than the measured ones, consistent with measuring to wall centers.',
         'Datum for every sheet in this app: X in feet from the outside of the garage-door wall, Y in feet from the outside of the master bedroom\'s rear wall.',

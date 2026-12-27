@@ -34,8 +34,8 @@ META = {
     'scale': '1/4" = 1\'-0"',
     'stories': 1,
     'ceiling_ft': 9.0,
-    'vault': {'rooms': ['living'], 'pitch': '4:12',
-              'note': '4:12 vault over the living room only (owner, 2026-12-27; A-2 drew kitchen and living); kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9\''},
+    'vault': {'rooms': ['living'], 'pitch': '6:12', 'rise_per_ft': 0.5,
+              'note': '6:12 vault over the living room only (owner, 2026-12-27; A-2 drew a 4:12 vault over kitchen and living); kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9\''},
     'patio_vault': {'pitch': '6:12', 'note': 'A-2: 6:12 vaulted patio ceiling'},
     'roof': {
         'main_pitch': '6:12', 'gable_pitch': '8:12', 'porch_pitch': '2:12',
@@ -206,9 +206,11 @@ GARAGE_OUTLINE = [(0.0, 36.673), (5.373, 36.673), (5.373, 34.133), (16.08, 34.13
                   (25.147, 42.507), (30.54, 42.507), (30.54, 53.733), (31.0, 53.733), (31.0, 70.093), (14.96, 70.093),
                   (14.96, 67.593), (0.0, 67.593)]
 
-# Roof posts at the patio corners and along the porch (A-1).
+# Roof posts at the patio corners and along the porch (A-1), and under the covered walk east of the master wing.
 POSTS = [(43.79, 0.21), (64.21, 0.21), (43.79, 4.86), (64.21, 4.86),
-         (31.25, 62.04), (42.54, 62.04), (52.54, 62.04), (65.13, 62.04), (77.71, 62.04)]
+         (31.25, 62.04), (42.54, 62.04), (52.54, 62.04), (65.13, 62.04), (77.71, 62.04),
+         # covered walk on the master wing's east side, under the wing roof (owner, 2026-12-27; build/roof.py WALK_POSTS)
+         (0.25, 5.33), (0.25, 15.8), (0.25, 26.3)]
 
 # Wall rectangles from the A-1 drawing: kind (E exterior, I interior), x0, y0, x1, y1.
 WALLS = [

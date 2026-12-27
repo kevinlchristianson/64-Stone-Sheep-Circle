@@ -9,7 +9,7 @@ Redrawn from the owner's A-1 and A-5 (Larson House, 6/11/26). Pick a room for it
 ### Notes
 
 1. One story, 3,185 sq ft heated to the outside faces (2,962 sq ft of rooms between finished faces); two-car garage 982 sq ft; covered front porch 399 sq ft; covered rear patio 325 sq ft.
-2. Walls: 2x6 exterior, 2x4 interior, as drawn. Ceilings 9' flat except the 6:12 vault over the living room (owner, 2026-12-27; A-2 also vaulted the kitchen) and the 6:12 vaulted patio ceiling (A-2).
+2. Walls: 2x6 exterior, 2x4 interior, as drawn. Ceilings 9' flat except the 4:12 vault over the living room (owner, 2026-12-27; A-2 also vaulted the kitchen) and the 6:12 vaulted patio ceiling (A-2).
 3. Roof: dark standing-seam metal; 6:12 main hips, 8:12 front gables, 2:12 shed over the front porch. Siding: tan vertical board-and-batten, stone veneer on the front garage gable, cedar-tone posts and an entry gable bracket (A-3).
 4. The room sizes printed on A-1 are kept in the schedule beside the measured areas; the plan's areas run a little larger than the measured ones, consistent with measuring to wall centers.
 5. Datum for every sheet in this app: X in feet from the outside of the garage-door wall, Y in feet from the outside of the master bedroom's rear wall.
@@ -36,7 +36,7 @@ Redrawn from the owner's A-1 and A-5 (Larson House, 6/11/26). Pick a room for it
 | Kitchen | 13' x 28'-9" | 376 | 370 | 9'-0" flat | 0 | D14, O1, O2 |
 | Pantry | 9'-5" x 8' | 81 | 77 | 9'-0" flat | 1 | D14 |
 | Mechanical | 3' x 8' | 30 | 25 | 9'-0" flat | 0 | D7 |
-| Living | 17'-4" x 25'-7" | 512 | 524 | 6:12 vault (owner, 2026-12-27) | 2 | D2, O3 |
+| Living | 17'-4" x 25'-7" | 512 | 524 | 4:12 vault (owner, 2026-12-27) | 2 | D2, O3 |
 | Entry | 7' x 10'-7" | 80 | 76 | 9'-0" flat | 0 | D1, D15, D16 |
 | Coat Closet | — | — | 6 | 9'-0" flat | 0 | D15 |
 | Office | 12'-9" x 10'-5" | 143 | 134 | 9'-0" flat | 1 | D16 |
@@ -62,11 +62,11 @@ Wall types, rough openings, headers, blocking and the roof truss layout. Walls n
 1. Datum 0,0 (blue target, top left of the drawing): where the outside face of the garage-door wall (X = 0) meets the line of the outside face of the master bedroom's rear wall (Y = 0). It is the rear-left corner of the layout string lines, not a wall corner: set it from those two lines. The grid is 5'-0" each way from it; X runs to the right (toward the bedroom wing), Y toward the front (the porch). Every sheet uses it.
 2. Walls: 2x6 exterior, 2x4 interior (owner, 2026-10-13), drawn at stud depth (5-1/2" and 3-1/2"). Plumbing walls are 2x4 like the rest; where a 3" drain or vent goes through a plate, strap it (IRC R602.6.1).
 3. Laundry sound walls (green, owner 2026-10-13): 2x6 plates with 2x4 studs alternating faces at 12" o.c. (24" o.c. on each face), R-15 batt woven between, no stud touching both faces. They grow 2" into the laundry, so the master bedroom, master closet, mud room, master hall and powder room keep their A-1 sizes; the laundry is 2" smaller each way. D11 needs a 2x6 pocket frame.
-4. Plate height 9'-1 1/8" (PT plate, 104-5/8" precut studs, double top plate) for 9'-0" ceilings. The living room vault (the only one, owner 2026-12-27) is in the trusses (6:12 scissor bottom chords under the flat-topped great-room trusses); no wall runs past the plate.
+4. Plate height 9'-1 1/8" (PT plate, 104-5/8" precut studs, double top plate) for 9'-0" ceilings. The living room vault (the only one, owner 2026-12-27) is in the trusses (4:12 scissor bottom chords under the 6:12 great-room trusses); no wall runs past the plate.
 5. Sheathing (owner, 2026-12-27): ZIP System R-12 on every exterior wall, house and garage: a 7/16" ZIP OSB panel bonded to 2" polyiso (R-12), 2-1/2" thick, installed foam to the studs with 0.131" x 4" nails at 3" on the panel edges and 12" in the field (ESR-3373), every seam and the rough openings taped with ZIP tape (no housewrap). The wall grows 2" outward: walls are still laid out to the stud face, siding goes on 1x4 furring over the panels, windows and doors need 2-1/2" extension jambs or plywood bucks, and the porch ledger and patio beam bolts get longer.
 6. Shear check for ZIP R-12 (ESR-3373, Huber): as prescriptive bracing it is equal to Method WSP (intermittent wood structural panels), NOT continuous sheathing, so only full-height panels of 4' or more with no opening count, each braced panel needs 1/2" drywall on the inside, and nothing cuts through a braced panel. As an engineered shear wall it is rated 215 plf (wind or seismic, studs at 24" max, DF-L, aspect ratio 2:1 max). It is limited to Seismic Design Categories A to C (ER-0482 covers high seismic) and to areas where IRC wind design isn't required. The braced wall panel table checks every exterior wall.
 7. Headers: with 8' heads there is 7-5/8" between the rough opening and the top plates, so exterior headers are 7-1/4" deep: 2-2x8 up to a 4' opening, LVL above that (the two 9' garage doors and the 8' patio French doors: engineer to confirm, or raise the plate). Interior walls carry no roof: a flat 2x4 header with cripples (IRC R602.7.4). Interior doors are 6'-8" (owner, 2026-12-27), so their headers sit at about 6'-10 1/2" with cripples above.
-8. Roof: trusses at 24" o.c. bearing on the exterior walls (roof framing schedule). Truss direction (owner, 2026-12-27): east-west over the garage and master wing, north-south over the rest of the house (kitchen, dining, living, office, bedroom wing) on the A-2 ridge line. The garage and master wing are ONE roof (owner, 2026-12-27): 6:12 trusses with one continuous north-south ridge at X 15'-4 1/2", about 17'-10" above the slab, hipped at the master end and the garage front. Every pitch is 6:12 (porches aside), and at 6:12 the 48'-8" great-room span would peak 4'-6" above the wing ridge, so the great-room trusses are flat-topped at the wing ridge height: 6:12 up from both eaves, then a low-slope deck (tapered top chords, 1/2":12 to each side; low-slope standing seam or membrane) about 18' wide from the wing ridge to the bedroom-wing hip. Its 6:12 slopes tie into the wing's west slope with two valleys, over-framed (valley sets) on the wing trusses. Over the master wing the trusses run past the east wall to a beam on three posts at X 0'-3", a 5'-4" covered walk from the master bath's rear corner to the garage service door, so the master wing and garage share one eave line. Scissor trusses (4:12 bottom chord) over the living room only; every other room has a flat 9' ceiling. A 2-ply girder truss (G1) on the master-wing/kitchen line carries the master wing and garage trusses, so the wall under it is a partition. Hang every partition top plate with slip clips (no nails into the bottom chords) so truss uplift doesn't crack the ceilings.
+8. Roof: trusses at 24" o.c. bearing on the exterior walls (roof framing schedule). Truss direction (owner, 2026-12-27): east-west over the garage and master wing, north-south over the rest of the house (kitchen, dining, living, office, bedroom wing) on the A-2 ridge line. The roof peaks over the middle of the house (owner, 2026-12-27): the 6:12 main ridge runs the full length on the A-2 ridge line (Y 29'-5"), about 22' above the slab, from a gable at the garage side (X 0) to the hip over the bedroom wing; over the master wing the trusses run past the east wall to a beam on posts (covered walk), so the east gable is one wall line. The garage is a 6:12 cross gable facing the street (ridge at X 15'-4 1/2", about 17'-10" above the slab), its ridge dying into the main roof's north slope with two valleys; 2-ply girder G2 across the garage on the front wall line (Y 53'-9") carries the main trusses' north ends there. Every pitch is 6:12 (porches aside). Scissor trusses (4:12 bottom chord) over the living room only; every other room has a flat 9' ceiling, and every interior wall is a partition. Hang every partition top plate with slip clips (no nails into the bottom chords) so truss uplift doesn't crack the ceilings.
 9. Windows (owner, 2026-12-27): every window is a casement. Only the bedroom windows (bedrooms 1-3 and the master) need to be egress size (owner, 2026-12-27); they get egress hinges: one sash at least 20" clear wide, 24" clear tall and 5.7 sf clear, sill no higher than 44" (IRC R310). Bedroom 3's 4'-0" front window (W17) becomes a 2'-6" egress casement mulled to a 1'-6" casement, 4'-6" tall with a 3'-6" sill; the pantry and office windows (W15, W16) match it so the front elevation stays even, without needing egress.
 10. Door rough openings: leaf + 2" wide, + 2-1/2" tall; pockets 2 x leaf + 1". Window rough openings: unit + 1/2" each way (confirm with the window maker).
 11. Garage separation: 5/8" Type X on the garage side of the walls to the house and on the garage ceiling; D6 is a 20-minute self-closing door.
@@ -85,13 +85,13 @@ Wall types, rough openings, headers, blocking and the roof truss layout. Walls n
 - Window sizes and heights are scaled from the elevations; confirm the window schedule with the supplier before framing.
 - Window clear openings are estimated (sash less 5-1/2" each way); get each egress unit's published clear opening from the window maker before ordering.
 - Seismic Design Category for the lot: ZIP R-12 bracing per ESR-3373 is limited to SDC A to C. Confirm Powell's SDC and design wind speed with the building department; if it is D0 or wind design is required, the engineer designs the shear walls (ER-0482).
-- Flat-topped great room (owner, 2026-12-27): the low-slope deck on top (about 18' x 53') needs a low-slope roof (standing seam rated for 1/2":12, or a membrane) and the truss maker's snow-drift check against the wing. The 6:12 living room vault scissors need their bottom chord confirmed. Pick the covered walk's floor (concrete flatwork), ceiling and lights.
-- Front gables (owner photo, 2026-12-27): the wing ends in a gable at the garage front (board-and-batten, timber truss bracket), the garage front bump-out has its own lower stone gable, the office has a 6:12 front gable over-framed on the main trusses, and the entry has an 8:12 porch gable on the porch beam (porch pitch). Every gable gets a cedar-tone timber truss bracket and the porch posts sit on stone bases. Detail the gable-end trusses and outlookers with the truss maker.
-- Roof trusses: the layout here is a draft from A-2. The truss maker designs the trusses, the hip and valley sets, the G1 girder and its end posts, and the over-framed 8:12 gables at the entry and office.
+- Main roof (owner, 2026-12-27): the 4:12 living room vault is the most a 6:12 scissor allows; the truss maker confirms it. Detail the east gable over the covered walk (beam, posts, outlookers) and pick the walk's floor (concrete flatwork), ceiling and lights. Snow drift into the garage valleys per the truss maker.
+- Front gables (owner photo, 2026-12-27): the garage cross gable faces the street (board-and-batten, timber truss bracket), the garage front bump-out has its own lower stone gable, the office has a 6:12 front gable over-framed on the main trusses, and the entry has an 8:12 porch gable on the porch beam (porch pitch). Every gable gets a cedar-tone timber truss bracket and the porch posts sit on stone bases. Detail the gable-end trusses and outlookers with the truss maker.
+- Roof trusses: the layout here is a draft from A-2. The truss maker designs the trusses, the hip and valley sets, the G2 girder and its end posts, and the over-framed 8:12 gables at the entry and office.
 - Heel: 14" energy heel (owner, 2026-12-27): full R-49 out past the wall line; it raises the eaves 2" over the 12" heel first drawn, so the fascia, soffit and the elevations go up with it. Block the heel with vented baffles at every truss bay.
 - Fireplace insert: chimney chase framing through the vaulted living ceiling and roof; clearances per the insert's manual.
 - Living room label on A-1 says 17'-4" wide; the walls measure about 20'-5". Framing follows the walls.
-- Foundation (slab assumed: the garage and mechanical floor drains, the radiant slab), thickened footings under G1's end posts and the patio and porch posts, anchor schedule.
+- Foundation (slab assumed: the garage and mechanical floor drains, the radiant slab), thickened footings under G2's end posts and the patio and porch posts, anchor schedule.
 
 ### Wall schedule
 
@@ -245,15 +245,15 @@ Draft truss layout from A-2 (see the 3D model's roof trusses layer). Stations ar
 
 | Mark | Roof | Type | Span | Pitch | Peak above slab | Count | Where |
 |---|---|---|---|---|---|---|---|
-| G1 | Main roof (great room, bedroom wing) | 2-ply girder, carries the master wing and garage trusses | 48'-8" | 6:12, flat top | 17'-10" | 1 | X 30.8 to 30.8 |
-| A1 | Main roof (great room, bedroom wing) | flat-top: 6:12 from each eave up to the deck, tapered top chords 1/2":12 across it | 48'-8" | 6:12 | 17'-10" | 8 | X 32.8 to 66.8 |
-| A2 | Main roof (great room, bedroom wing) | scissor, 6:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 6:12, flat top | 17'-10" | 10 | X 44.8 to 62.8 |
-| A3 | Main roof (great room, bedroom wing) | hip set, stepped flat tops | 48'-8" | 6:12 | 13'-6" to 17'-6" | 5 | X 68.8 to 76.8 |
-| A4 | Main roof (great room, bedroom wing) | hip set, stepped flat tops, tall end | 40'-8" | 6:12 | 10'-6" to 12'-6" | 3 | X 78.8 to 82.8 |
-| A5 | Main roof (great room, bedroom wing) | hip set, stepped flat tops | 40'-8" | 6:12 | 10'-2 1/2" | 1 | X 83.4 to 83.4 |
-| W1 | Garage and master wing | hip set, stepped flat tops | 30'-6" | 6:12 | 10'-2 1/2" to 17'-2 1/2" | 8 | Y 5.1 to 19.1 |
-| W2 | Garage and master wing | common | 30'-6" | 6:12 | 17'-10" | 8 | Y 21.1 to 35.1 |
-| W3 | Garage and master wing | common | 30'-9" | 6:12 | 17'-10" | 17 | Y 37.1 to 67.5 |
+| A1 | Main roof (full length) | common | 48'-8" | 6:12 | 22'-4" | 22 | X 0.3 to 42.3 |
+| A2 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 22'-4" | 8 | X 44.3 to 58.3 |
+| A3 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 21'-9" | 1 | X 60.3 to 60.3 |
+| A4 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 20'-9" | 1 | X 62.3 to 62.3 |
+| A5 | Main roof (full length) | hip set, stepped flat tops | 48'-8" | 6:12 | 13'-9" to 19'-9" | 7 | X 64.3 to 76.3 |
+| A6 | Main roof (full length) | hip set, stepped flat tops, tall end | 40'-8" | 6:12 | 10'-9" to 12'-9" | 3 | X 78.3 to 82.3 |
+| A7 | Main roof (full length) | hip set, stepped flat tops | 40'-8" | 6:12 | 10'-2 1/2" | 1 | X 83.4 to 83.4 |
+| G2 | Garage cross gable | 2-ply girder G2 across the garage, carries the main trusses' north ends | 30'-9" | 6:12 | 17'-10" | 1 | Y 53.7 to 53.7 |
+| W1 | Garage cross gable | common | 30'-9" | 6:12 | 17'-10" | 7 | Y 55.7 to 67.5 |
 | E1 | Garage front gable (stone) | common | 15'-9 1/2" | 6:12 | 14'-1 1/2" | 3 | Y 67.7 to 70.0 |
 | C1 | Master bedroom bump-out | hip set, stepped flat tops | 15'-0" | 6:12 | 10'-2 1/2" to 12'-8" | 4 | Y 0.1 to 5.0 |
 | PR | Patio | 2x10 rafters on ridge and side beams | 20'-5" | 6:12 | 14'-1 1/2" | 20 | Y 0.2 to 16.3, a pair per station |
@@ -306,10 +306,10 @@ Rough-order quantities from the wall data, for pricing. The framer takes off the
 | Plates | 2x6: 1,109 lf · 2x4: 998 lf | one bottom, two top | buy 16' lengths: 77 x 2x6, 69 x 2x4 (10% waste) |
 | Wall sheathing | 100 sheets ZIP System R-12 4x8 | exterior walls incl. garage, rim to top plate, 10% waste | no housewrap: tape every seam with ZIP tape; 0.131" x 4" nails; 1x4 furring over it for the siding |
 | Blocking | 80 lf of bands | 19 bands (blocking schedule) | 2x6 to 2x10 offcuts |
-| Roof trusses | 68 trusses | roof framing schedule below | priced by the truss maker from their layout |
+| Roof trusses | 58 trusses | roof framing schedule below | priced by the truss maker from their layout |
 | Patio and porch rafters | 45 rafters | 2x10 patio, 2x8 porch, at 24" o.c. | plus beams, ledger and hangers |
 | Drywall, walls | 7,721 sf · 177 sheets 1/2" 4x12 | house walls, both faces of partitions, less openings |  |
-| Drywall, ceilings | 3,024 sf · 70 sheets 5/8" ceiling board 4x12 | flat 2,437 sf + living room vault 586 sf (6:12) | trusses at 24" o.c.: 5/8" board |
+| Drywall, ceilings | 2,990 sf · 69 sheets 5/8" ceiling board 4x12 | flat 2,437 sf + living room vault 553 sf (4:12) | trusses at 24" o.c.: 5/8" board |
 | Drywall, garage | 1,272 sf · 30 sheets 5/8" Type X 4x12 | walls to the house and the ceiling | tape and seal for the house separation |
 | Tile backer | 272 sf cement board | two showers to 8', tub surround to 6' | pedestal tub needs none |
 | Studs, total | 1,003 pcs | kings, jacks and corners included | add 10% for blocking and waste |
@@ -326,7 +326,7 @@ Devices, switch legs and circuits for panel P1, drawn on the walls they go in.
 4. Mounting heights (standard): receptacles 16" to centre, switches 48", counter and laundry GFCIs 44", vanity GFCIs 40", vanity lights 84", exterior lights 72" or 84".
 5. Switch plan: every light belongs to one switch leg (table below), switched in the room it lights, at the latch side of the door you walk in through. Rooms with two ways in get 3-ways: the master hall, mud room, kitchen, bedroom hall and garage; the living cans have three control points (entry dimmer, 4-way at the patio doors, 3-way at the bedroom hall). A switch tag that appears in several legs is a multi-gang bank, one rocker per leg. On the page, picking a light or switch lights every device on its legs in blue.
 6. Circuit sheets E-1.1 onward show one circuit each with its cable run drawn from P1 through every device in nearest-neighbour order (solid for receptacle and appliance circuits, dashed for lighting). The run is a proposed order, not a required one. E-1.D shows the Cat6 home runs to the media panel.
-7. Kitchen: two 20A small-appliance circuits (11 left counter and the dining walls, 12 island, front counter and pantry, 210.11(C)(1) and 210.52(B)), counter receptacles at 4 ft spacing (210.52(C)); range, refrigerator, dishwasher, disposal and hood each on their own circuit. The island has a receptacle in each end panel on the living side, below the counter edge. The living room ceiling is vaulted 6:12 (sloped-ceiling can trims, a fan downrod sized for the slope); the kitchen ceiling is flat at 9 ft (owner, 2026-12-27).
+7. Kitchen: two 20A small-appliance circuits (11 left counter and the dining walls, 12 island, front counter and pantry, 210.11(C)(1) and 210.52(B)), counter receptacles at 4 ft spacing (210.52(C)); range, refrigerator, dishwasher, disposal and hood each on their own circuit. The island has a receptacle in each end panel on the living side, below the counter edge. The living room ceiling is vaulted 4:12 (sloped-ceiling can trims, a fan downrod sized for the slope); the kitchen ceiling is flat at 9 ft (owner, 2026-12-27).
 8. Lighting circuits by area, whole switch legs only: 29 master suite, master hall, laundry, powder, mud room; 30 kitchen, dining, pantry, mech room, living, entry, coat closet and the patio fan; 31 office, bedroom wing and every smoke and CO alarm (so a tripped alarm circuit shows as dark lights). Garage lights on 32. Every exterior light (porch, patio, garage doors and service door) is on its own circuit 34 (owner, 2026-12-27), switched from its own switch beside the indoor banks. Each is well under the 1,440 W continuous limit of a 15A circuit at LED design wattages.
 9. Smoke alarms in every bedroom and the office; smoke + CO combination alarms outside each sleeping area (master hall, bedroom hall, entry outside the office). All 120V, interconnected, battery backup (IRC R314, R315; CO because of the attached garage, the wood fireplace and the gas boiler).
 10. Bath exhaust fans 110 CFM with humidity sensing and an integrated LED light: the light switches with the room's other lights, the fan on its own rocker with a timer (14/3 from the bank). Ducted outside in rigid duct.
@@ -403,8 +403,8 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | dining | Dining chandelier | Dining | S12 dimmer | L39 | dimmer on the dining wall at the kitchen end |  |
 | pantry | Pantry | Pantry | S13 switch | L40, L41 | switch inside the pantry opening |  |
 | mech | Mechanical room | Mechanical | S14 switch | L42 | switch inside the door |  |
-| living-cans | Living cans | Living | S15 4-way switch; S17 3-way switch; S18 dimmer | L43, L44, L45, L46, L47, L48 | 3 places: dimmer at the entry, 4-way at the patio doors, 3-way at the bedroom hall | sloped-ceiling trims under the 6:12 vault |
-| living-fan | Living fan box | Living | S15 4-way switch | L49 | rocker 2 at the patio doors; fan speed on the fan remote | downrod sized for the 6:12 vault |
+| living-cans | Living cans | Living | S15 4-way switch; S17 3-way switch; S18 dimmer | L43, L44, L45, L46, L47, L48 | 3 places: dimmer at the entry, 4-way at the patio doors, 3-way at the bedroom hall | sloped-ceiling trims under the 4:12 vault |
+| living-fan | Living fan box | Living | S15 4-way switch | L49 | rocker 2 at the patio doors; fan speed on the fan remote | downrod sized for the 4:12 vault |
 | entry | Entry light | Entry | S18 dimmer | L50 | rocker at the front door |  |
 | coat | Coat closet | Coat Closet | — | L51 | integral occupancy sensor, no switch | no wall space for a switch inside a 2 ft closet |
 | porch | Porch cans and front door lights | Front Porch | S19 switch | L78, L79, L80, L81, L82, L83 | rocker at the front door; photocell or timer optional | wet-rated, dark-sky |
@@ -848,7 +848,7 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 |---|---|---|---|---|---|---|---|---|
 | IU-1 | Master Bed | CU-1 | 6k | on the rear wall, centred 7'-1/2" from the left wall; top at 8'-6" (6" below the ceiling) | 3,336 | 1/4" x 3/8" · 41 ft | gravity | Master Bed, Master Bath, Master Closet, Master Hall |
 | IU-2 | Dining | CU-1 | 6k | on the left wall, centred 7'-1/2" from the rear wall; top at 8'-6" (6" below the ceiling) | 3,453 | 1/4" x 3/8" · 34 ft | pump | Dining |
-| IU-3 | Living | CU-1 | 9k | on the right wall, centred 20'-2" from the rear wall; top at 8'-6" (6" below the ceiling) | 7,316 | 1/4" x 3/8" · 69 ft | pump | Living, Kitchen, Entry, Pantry |
+| IU-3 | Living | CU-1 | 9k | on the right wall, centred 20'-2" from the rear wall; top at 8'-6" (6" below the ceiling) | 7,234 | 1/4" x 3/8" · 69 ft | pump | Living, Kitchen, Entry, Pantry |
 | IU-4 | Bedroom 1 | CU-2 | 6k | on the rear wall, centred 6'-6 1/2" from the left wall; top at 8'-6" (6" below the ceiling) | 2,187 | 1/4" x 3/8" · 57 ft | gravity | Bedroom 1, Bedroom 1 Closet, Bath 1 |
 | IU-5 | Bedroom 2 | CU-2 | 6k | on the right wall, centred 6'-3 1/2" from the rear wall; top at 8'-6" (6" below the ceiling) | 2,109 | 1/4" x 3/8" · 19 ft | gravity | Bedroom 2, Closet (Bedroom 2), Bath 2 |
 | IU-6 | Bedroom 3 | CU-2 | 6k | on the right wall, centred 4'-3" from the closet wall; top at 8'-6" (6" below the ceiling) | 1,802 | 1/4" x 3/8" · 27 ft | gravity | Bedroom 3, Closet (Bedroom 3) |
@@ -857,7 +857,7 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 
 | Tag | Location | Size | Heads connected | Cool block Btu/h | Heat at 5°F / design | Line sets |
 |---|---|---|---|---|---|---|
-| CU-1 | Rear alcove, against the dining room's rear wall | 24k, 3 ports | 21k (88 %) | 12,695 | 24,000 / 18,000 | 145 ft, longest 69 |
+| CU-1 | Rear alcove, against the dining room's rear wall | 24k, 3 ports | 21k (88 %) | 12,621 | 24,000 / 18,000 | 145 ft, longest 69 |
 | CU-2 | Right side yard, on the Bath 2 wall | 24k, 3 ports | 18k (75 %) | 5,488 | 24,000 / 18,000 | 102 ft, longest 57 |
 
 ### Line sets
@@ -886,7 +886,7 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 | Kitchen | 370 | 1,822 | 2,236 | IU-3 |
 | Pantry | 77 | 1,433 | 743 | IU-3 |
 | Mechanical | 25 | 446 | 87 | — (spill from next room) |
-| Living | 524 | 6,041 | 3,135 | IU-3 |
+| Living | 524 | 5,780 | 3,064 | IU-3 |
 | Entry | 76 | 1,194 | 248 | IU-3 |
 | Coat Closet | 6 | 30 | 9 | — (spill from next room) |
 | Office | 134 | 1,947 | 1,614 | — (spill from next room) |
@@ -904,8 +904,8 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 
 | Item | Size | Basis |
 |---|---|---|
-| Heating load | 38,666 Btu/h | 70°F inside, -11.4°F outside; carried by the radiant slab (R-1) |
-| Cooling load | 20,367 Btu/h sensible | 75°F inside, 87.8°F outside |
+| Heating load | 38,405 Btu/h | 70°F inside, -11.4°F outside; carried by the radiant slab (R-1) |
+| Cooling load | 20,296 Btu/h sensible | 75°F inside, 87.8°F outside |
 | Outdoor units | CU-1 24k + CU-2 24k | cold-climate multi-zone, sized on cooling and the head count |
 | Mini-split heat | 36,000 Btu/h at -11°F | backup to the slab in the rooms with heads |
 | Indoor heads | 6 | high-wall, 6" below the ceiling |
@@ -943,7 +943,7 @@ PEX loops on 3" nub boards under the slab: 200' loops, nothing crossing, seven m
 5. Manifolds, seven stations, each with a 3" port position per tube end in one row along its wall (the schedule gives every loop's two port numbers, counted from the low end of the row): MF-1 (laundry, on the north wall west of the dryer, 7 loops) serves Master Bed, Master Bath, Master Closet, Laundry; MF-2 (mud room, on the south wall (garage wall), west end, 2 loops) serves Master Hall, Powder, Mud Room; MF-G (garage, on the mud room wall (two 7-loop manifolds side by side), 11 loops) serves Mechanical, Garage; MF-K (mud room, east wall (kitchen wall), south of the powder room, 6 loops) serves Kitchen, Pantry; MF-5 (pantry, on the east wall (entry wall), 5 loops) serves Kitchen, Living, Entry, Office; MF-3 (bedroom hall, west wall north of the fireplace, 7 loops) serves Living, Bedroom 1, Bath 1, Closet (Bedroom 2), Bedroom 2; MF-4 (bedroom hall, west wall south of the fireplace, 5 loops) serves Living, Bath 2, Bedroom 3, Closet (Bedroom 3). HS-1 in the mechanical closet feeds all seven on six 1" insulated pairs under the boards, 192' each way in all; MF-2 and MF-G share one pair rising in the garage wall.
 6. The leaders rise straight up out of the slab at their port positions into the cabinet (sleeve each rise in 12" of pipe insulation where it leaves the concrete) and bundle up to the manifold; they may be gathered sideways in the last 12" below the cabinet. Cabinets are recessed in the kitchen and entry walls (MF-K, MF-5) and the hall wall (MF-3, MF-4) and surface-mounted on the laundry's sound wall (MF-1) and both faces of the garage wall (MF-2, MF-G).
 7. Zoning is by thermostat: four zones (master suite, great room and utility, bedroom wing and office, garage) on 24 V actuators at each loop's manifold port, so a room can get its own thermostat later by rewiring, without new tube.
-8. Flow: 11.0 gpm with every loop calling, each loop set on its flow meter at a 10°F drop. Design heat 51,399 Btu/h, of which 10,534 is the garage at 50°F; 7% is added for heat lost down through the R-18 boards and out the slab edge. Rooms with no field of their own are heated by the leader bundles running through them: Dining (228' of leaders for 3,663 Btu/h), Bedroom Hall (115' of leaders for 422 Btu/h), Bedroom 1 Closet (2' of leaders for 86 Btu/h). Nothing heats the Coat Closet (30 Btu/h); they borrow from the rooms around them.
+8. Flow: 10.9 gpm with every loop calling, each loop set on its flow meter at a 10°F drop. Design heat 51,119 Btu/h, of which 10,534 is the garage at 50°F; 7% is added for heat lost down through the R-18 boards and out the slab edge. Rooms with no field of their own are heated by the leader bundles running through them: Dining (228' of leaders for 3,663 Btu/h), Bedroom Hall (115' of leaders for 422 Btu/h), Bedroom 1 Closet (2' of leaders for 86 Btu/h). Nothing heats the Coat Closet (30 Btu/h); they borrow from the rooms around them.
 9. Water: 110°F supply at -11°F outside, reset lower as it warms, so a condensing boiler stays condensing. Floor surfaces stay at or under 97°F.
 10. Pump: the hardest loop is L27 at 1.8 ft in the tube; add about 3 ft for the feed pair, manifold and actuator. A constant-ΔP ECM circulator at about 5 ft covers the house; the garage has its own.
 11. Under the boards: 10-mil vapor barrier over the compacted base, lapped and taped; R-10 (2") rigid foam at the slab edge. The 4" slab goes over the pucks with the tube tops about 1" below the surface of the boards; no mesh ties are needed, the pucks hold the tube. Pressure test every loop at 100 psi water or 60 psi air for 24 hours before the pour and keep it under pressure through the pour. Photograph every room with a tape in frame before concrete.
@@ -980,16 +980,16 @@ Ports are the supply and return positions counted from the low end of the manifo
 | L12 | 2 | Kitchen | MF-K | 10/9 | 156' | 15' | 187' | 486 | 0.20 gpm | 0.4 ft | 72°F |
 | L13 | 2 | Kitchen | MF-K | 8/7 | 156' | 6' | 169' | 440 | 0.20 gpm | 0.4 ft | 72°F |
 | L14 | 2 | Kitchen | MF-K | 6/5 | 156' | 12' | 181' | 471 | 0.20 gpm | 0.4 ft | 72°F |
-| L15 | 2 | Kitchen | MF-5 | 2/1 | 144' | 9' | 164' | 717 | 0.20 gpm | 0.4 ft | 76°F |
+| L15 | 2 | Kitchen | MF-5 | 2/1 | 144' | 9' | 164' | 702 | 0.20 gpm | 0.4 ft | 76°F |
 | L16 | 2 | Pantry | MF-K | 12/11 | 107' | 26' | 161' | 1,517 | 0.30 gpm | 0.8 ft | 81°F |
 | L17 | 2 | Entry, Office | MF-5 | 13/12 | 173' | 7' | 189' | 1,706 | 0.34 gpm | 1.1 ft | 79°F |
 | L18 | 3 | Office | MF-5 | 16/17 | 122' | 17' | 156' | 1,378 | 0.28 gpm | 0.6 ft | 79°F |
-| L19 | 2 | Living | MF-5 | 3/4 | 148' | 9' | 167' | 1,135 | 0.23 gpm | 0.5 ft | 79°F |
-| L20 | 2 | Living | MF-5 | 5/6 | 148' | 13' | 174' | 1,188 | 0.24 gpm | 0.6 ft | 79°F |
-| L21 | 2 | Living | MF-3 | 4/3 | 140' | 11' | 163' | 1,047 | 0.21 gpm | 0.4 ft | 76°F |
-| L22 | 2 | Living | MF-3 | 1/2 | 152' | 3' | 159' | 1,034 | 0.21 gpm | 0.4 ft | 76°F |
-| L23 | 2 | Living | MF-4 | 1/2 | 140' | 7' | 156' | 1,011 | 0.20 gpm | 0.4 ft | 76°F |
-| L24 | 2 | Living | MF-4 | 11/12 | 152' | 3' | 159' | 1,034 | 0.21 gpm | 0.4 ft | 76°F |
+| L19 | 2 | Living | MF-5 | 3/4 | 148' | 9' | 167' | 1,092 | 0.22 gpm | 0.5 ft | 79°F |
+| L20 | 2 | Living | MF-5 | 5/6 | 148' | 13' | 174' | 1,143 | 0.23 gpm | 0.5 ft | 79°F |
+| L21 | 2 | Living | MF-3 | 4/3 | 140' | 11' | 163' | 1,003 | 0.20 gpm | 0.4 ft | 76°F |
+| L22 | 2 | Living | MF-3 | 1/2 | 152' | 3' | 159' | 990 | 0.20 gpm | 0.4 ft | 76°F |
+| L23 | 2 | Living | MF-4 | 1/2 | 140' | 7' | 156' | 967 | 0.20 gpm | 0.4 ft | 76°F |
+| L24 | 2 | Living | MF-4 | 11/12 | 152' | 3' | 159' | 990 | 0.20 gpm | 0.4 ft | 76°F |
 | L25 | 3 | Bedroom 1 | MF-3 | 8/7 | 146' | 22' | 191' | 1,980 | 0.40 gpm | 1.5 ft | 80°F |
 | L26 | 3 | Bedroom 1 | MF-3 | 6/5 | 146' | 15' | 178' | 1,762 | 0.35 gpm | 1.1 ft | 80°F |
 | L27 | 3 | Closet (Bedroom 2), Bath 1 | MF-3 | 13/14 | 110' | 32' | 175' | 2,301 | 0.46 gpm | 1.8 ft | 86°F |
@@ -1010,7 +1010,7 @@ Ports are the supply and return positions counted from the low end of the manifo
 | L42 | G | Garage | MF-G | 30/29 | 136' | 17' | 172' | 944 | 0.20 gpm | 0.4 ft | 55°F |
 | L43 | G | Garage, Garage | MF-G | 27/26 | 106' | 29' | 165' | 905 | 0.20 gpm | 0.4 ft | 55°F |
 | Zone 1 | 1 | Master suite | MF-1 |  | 6 loops |  | 880' | 7,289 | 1.5 gpm |  |  |
-| Zone 2 | 2 | Great room and utility | MF-1, MF-2, MF-3, MF-4, MF-5, MF-K |  | 17 loops |  | 2,845' | 18,789 | 4.2 gpm |  |  |
+| Zone 2 | 2 | Great room and utility | MF-1, MF-2, MF-3, MF-4, MF-5, MF-K |  | 17 loops |  | 2,845' | 18,509 | 4.2 gpm |  |  |
 | Zone 3 | 3 | Bedroom wing and office | MF-3, MF-4, MF-5 |  | 9 loops |  | 1,503' | 14,786 | 3.0 gpm |  |  |
 | Zone G | G | Garage (held at 50°F) | MF-G |  | 11 loops |  | 1,882' | 10,534 | 2.2 gpm |  |  |
 

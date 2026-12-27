@@ -70,7 +70,7 @@ def room_load(r):
     area = r['area_sf']
     vault = r['id'] in VAULT
     ceil = area * (math.hypot(1, HOUSE['meta']['vault']['rise_per_ft']) if vault else 1)
-    vol = area * (H + (3.2 if vault else 0))   # 3.2 ft: average rise of the 6:12 living room vault
+    vol = area * (H + (2.1 if vault else 0))   # 2.1 ft: average rise of the 4:12 living room vault
     UA = dict(walls=wall * E['wall_u'], windows=glass * E['window_u'], doors=door * E['door_u'],
               ceiling=ceil * (E['vault_u'] if vault else E['ceiling_u']), slab=slab * E['slab_f'], garage=garage_wall * E['wall_u'] * 0.5)
     ua = sum(UA.values())

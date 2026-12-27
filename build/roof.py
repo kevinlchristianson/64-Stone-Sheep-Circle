@@ -1,20 +1,16 @@
 """Roof framing: a truss layout read from the owner's A-2, for pricing, the 3D model and the truss designer.
 
-A-2 gives the pitches (6:12 main hips, a 4:12 vault (now 6:12 over the living room), 6:12 vaulted patio ceiling, 2:12 porch
+A-2 gives the pitches (6:12 main hips, a 4:12 vault, 6:12 vaulted patio ceiling, 2:12 porch
 shed, 8:12 front gables) and the hip and ridge lines, but no truss layout. This lays one out the usual way:
 
-  A  main roof over the kitchen, dining, great room, office and the bedroom wing: trusses span north-south (front to
-     rear) at 24" o.c., ridge on the A-2 ridge line (Y 29.4), hip end over the bedroom wing (stepped hip trusses),
-     flat-topped at the wing ridge height with a low-slope deck (owner, 2026-12-27: every pitch 6:12, one continuous
-     wing ridge), scissor trusses with a 6:12 bottom chord over the living room only (every other ceiling is flat),
-     tall-end trusses where the rear wall steps in at the patio.
-  G1 a two-ply girder truss on the line between the master wing and the kitchen (X 30.75): the wing trusses hang from
-     it, so the wall under it stays a non-bearing partition. The great-room roof over-frames onto the wing trusses
-     (valley sets) out to where its slopes meet the wing's west slope.
-  W  the garage and master wing, one roof (owner, 2026-12-27): trusses span east-west at 6:12 with ONE continuous ridge
-     north-south from the master wing to the garage front, hip at each end; the great-room roof ties into its west slope
-     with two valleys. Over the master wing the trusses run out past the east wall to a beam on posts (a covered walk),
-     so the garage and master wing share one eave line. E the garage's front bump-out, C the master bedroom bump-out.
+  A  main roof, the full length of the house (owner, 2026-12-27: every pitch 6:12, the peak over the middle): trusses
+     span north-south at 24" o.c., ridge on the A-2 ridge line (Y 29.4) from a gable on the garage side (X 0) to the hip
+     over the bedroom wing; scissor trusses with a 4:12 bottom chord over the living room only (every other ceiling is
+     flat); tall-end trusses where the rear wall steps in at the patio. Over the master wing the trusses run past the east
+     wall to a beam on posts (a covered walk), so the east gable is one wall line at X 0.
+  W  the garage: a 6:12 cross gable facing the street, trusses east-west, its ridge tying into the main roof's north slope
+     with two valleys; girder G2 across the garage (Y 53.73) carries the main trusses' north ends. E the stone gable on the
+     garage's front bump-out; C the master bedroom bump-out (hip). Office and entry porch gables over-frame the main roof.
   PR the patio: 2x10 rafters on a ridge beam and side beams, the 6:12 ceiling on the rafters.
   PO the porch: 2x8 rafters at 2:12 from the front wall to a beam on the posts.
 
@@ -30,43 +26,45 @@ HEEL = 14 / 12        # 14" raised (energy) heel (owner, 2026-12-27): full R-49 
 OH = 1.5              # eave overhang, A-2
 OC = 2.0              # 24" o.c.
 TOP, BOT, WEB = 5.5 / 12, 3.5 / 12, 3.5 / 12
-VAULT = HOUSE['meta']['vault']['rise_per_ft']   # 6:12 living room vault (owner, 2026-12-27)
+VAULT = HOUSE['meta']['vault']['rise_per_ft']   # 4:12 living room vault
 RIDGE_Y = 29.4        # A-2's main ridge line
 
-# The garage and master wing are one roof (owner, 2026-12-27): one continuous ridge running north-south from the master
-# wing to the garage front, trusses spanning east-west, and the great-room roof (trusses north-south, ridge east-west)
-# tying into its west slope with two valleys. Every pitch is 6:12, and at 6:12 the 48' great-room span would peak 4'-6"
-# above the 31' wing, so the great-room trusses are flat-topped at the wing ridge height: 6:12 slopes up from both eaves,
-# then a low-slope deck (1/2":12 to each side, tapered top chords) from the wing ridge to the bedroom-wing hip.
-WING_P = P            # wing pitch
-WING_RIDGE = 15.375   # the wing ridge line, X: centre of the garage's 30'-9" span (east wall X 0 to girder G1, X 30.75)
-WING_H = HEEL + WING_P * WING_RIDGE   # wing ridge above the plate
-MAIN_H = WING_H        # the great-room trusses' flat top, level with the wing ridge
-WALK = (5.08, 36.673)  # covered walk on the master wing's east side, Y range: the wing roof runs out to X 0 on a beam and posts
+# Owner, 2026-12-27: every pitch 6:12 (porches aside) and the roof peaks over the middle of the house. The great-room
+# ridge (east-west on A-2's ridge line, Y 29.4) runs the full length of the house, over the master wing too, to a gable on
+# the garage side (X 0); its trusses span north-south. The garage is a 6:12 cross gable facing the street (trusses
+# east-west, ridge north-south), its ridge tying into the main roof's north slope; girder G2 across the garage carries the
+# main trusses' north ends there. The master bedroom bump-out is a small hip. Over the master wing the main trusses run
+# out past the east wall to a beam on posts (a covered walk), so the east gable end is one straight wall line at X 0.
+WING_P = P
+WING_RIDGE = 15.375   # garage cross-gable ridge, X: centre of its 30'-9" span
+WING_H = HEEL + WING_P * WING_RIDGE   # garage ridge above the plate
+MAIN_H = HEEL + P * (RIDGE_Y - 5.08)  # great-room ridge above the plate
+G2_Y = 53.733         # girder G2 across the garage, on the line of the front wall
+WALK = (5.08, 36.673)  # covered walk on the master wing's east side, Y range
 WALK_POSTS = [(0.25, 5.33), (0.25, 15.8), (0.25, 26.3)]   # beam ends on the garage corner at Y 36.67
 
 AREAS = [
-    dict(key='A', name='Main roof (great room, bedroom wing)', span='y', s=(30.75, 83.44), e=(5.08, 53.733), hip=(None, 83.44), girder=True, flat=MAIN_H),
-    dict(key='W', name='Garage and master wing', span='x', s=(5.08, 67.593), e=(0.0, 30.75), hip=(5.08, None), pitch=WING_P, walk=WALK),   # gable end at the garage front
+    dict(key='A', name='Main roof (full length)', span='y', s=(0.25, 83.44), e=(5.08, 53.733), hip=(None, 83.44), full_below=5.4),
+    dict(key='W', name='Garage cross gable', span='x', s=(G2_Y, 67.593), e=(0.0, 30.75), hip=(None, None), pitch=WING_P, girder=True),
     dict(key='E', name='Garage front gable (stone)', span='x', s=(67.593, 70.093), e=(14.96, 30.75), hip=(None, None), pitch=WING_P),
     dict(key='C', name='Master bedroom bump-out', span='x', s=(0.0, 5.08), e=(16.0, 31.0), hip=(0.0, None)),
 ]
 
 # The roof surface for the 3D model and for vent heights: each part is a rectangle (eaves included) with its ridge along
-# one axis at height H above the slab, 'hip' ends that slope down from the end wall lines, and cut sides that run into the
-# neighbouring part. Where parts overlap the higher surface shows, which makes the valleys.
+# one axis at height H above the slab, 'hip' ends that slope down from the end wall lines, gable ends, and cut sides that
+# run into the neighbouring part. Where parts overlap the higher surface shows, which makes the valleys.
 TOPP = CEIL + HEEL
 PARTS = [
-    dict(name='Garage and master wing', rect=(-OH, 5.08 - OH, 30.75 + OH, 67.593 + OH), axis='y', r=WING_RIDGE, H=CEIL + WING_H, p=WING_P,
-         hips=[('lo', 5.08)], gables=[('hi', 67.593, 'siding')], timber=True),
+    dict(name='Main roof', rect=(-OH, 5.08 - OH, 83.44 + OH, 53.733 + OH), axis='x', r=RIDGE_Y, H=CEIL + MAIN_H, p=P,
+         hips=[('hi', 83.44)], xgables=[('lo', 0.0, 'siding')], timber=True),
+    dict(name='Garage cross gable', rect=(-OH, 36.0, 30.75 + OH, 67.593 + OH), axis='y', r=WING_RIDGE, H=CEIL + WING_H, p=WING_P,
+         hips=[], gables=[('hi', 67.593, 'siding')], timber=True),
     dict(name='Garage front gable (stone)', rect=(14.96 - OH, 60.0, 31.0 + OH, 70.093 + OH), axis='y', r=(14.96 + 30.75) / 2, H=TOPP + WING_P * (30.75 - 14.96) / 2, p=WING_P,
          hips=[], gables=[('hi', 70.093, 'stone')], timber=True),
     dict(name='Office front gable', rect=(51.373 - OH, 40.0, 64.167 + OH, 53.733 + OH), axis='y', r=(51.373 + 64.167) / 2, H=TOPP + P * (64.167 - 51.373) / 2, p=P,
          hips=[], gables=[('hi', 53.733, 'siding')], timber=True),
     dict(name='Entry porch gable', rect=(42.54 - 0.75, 45.0, 52.54 + 0.75, 62.04 + 1.0), axis='y', r=47.54, H=CEIL + (8 / 12) * 5.0, p=8 / 12,
          hips=[], gables=[('hi', 62.04, 'open')], timber=True, base=CEIL),
-    dict(name='Great room and bedroom wing', rect=(WING_RIDGE, 5.08 - OH, 83.44 + OH, 53.733 + OH), axis='x', r=RIDGE_Y, H=CEIL + HEEL + P * (RIDGE_Y - 5.08), p=P,
-         hips=[('hi', 83.44)], cap=CEIL + MAIN_H),
     dict(name='Master bedroom bump-out', rect=(16.0 - OH, -OH, 31.0 + OH, 12.0), axis='y', r=23.5, H=TOPP + P * 7.5, p=P, hips=[('lo', 0.0)]),
     dict(name='Covered patio', rect=(43.79 - OH, -OH, 64.21 + OH, 20.0), axis='y', r=54.0, H=CEIL + P * 10.21, p=P, hips=[], gables=[('lo', 0.0, 'open')], base=CEIL),
 ]
@@ -118,7 +116,7 @@ def bearing(area, s):
 
 
 def vault_at(s, a):
-    """The living room vault (6:12): bottom chord rise above the plate at plan (s, a) for main trusses."""
+    """The living room vault (4:12): bottom chord rise above the plate at plan (s, a) for main trusses."""
     for rid in HOUSE['meta']['vault']['rooms']:
         r = next(r for r in HOUSE['rooms'] if r['id'] == rid)
         xs = [p[0] for p in r['poly']]; ys = [p[1] for p in r['poly']]
@@ -134,11 +132,11 @@ def truss(area, s, girder=False):
     if not b: return None
     b0, b1 = b
     if area.get('walk') and area['walk'][0] - 0.01 <= s <= area['walk'][1]: b0 = e0 + 0.25   # bears on the covered-walk beam
+    if area.get('full_below') and s < area['full_below']: b0, b1 = e0, e1                     # the gable end over the covered walk, on the walk beam
     cap = math.inf
     h0, h1 = area['hip']
     if h0 is not None: cap = min(cap, HEEL + pp_ * max(0.0, s - h0))
     if h1 is not None: cap = min(cap, HEEL + pp_ * max(0.0, h1 - s))
-    cap = min(cap, area.get('flat', math.inf))   # flat-topped great-room trusses
     top = lambda a: min(HEEL + pp_ * min(a - e0, e1 - a), cap)
     # the top chord, from the tail of one overhang to the other (no overhang where the bearing is inside the eave line)
     t0 = b0 - OH if b0 - e0 < 0.3 else b0
@@ -149,7 +147,7 @@ def truss(area, s, girder=False):
     m = []
     for a, c in zip(pts, pts[1:]):
         if c - a > 0.05: m.append((a, CEIL + top(a), c, CEIL + top(c), TOP))
-    # bottom chord: flat at the plate, or a 6:12 scissor in the vault
+    # bottom chord: flat at the plate, or a 4:12 scissor in the vault
     vault = area['key'] == 'A' and not girder and vault_at(s, (b0 + b1) / 2)[1]
     bot = (lambda a: min(vault_at(s, a)[0], top(a) - 1.5)) if vault else (lambda a: 0.0)
     bpts = [b0, b1]
@@ -172,8 +170,7 @@ def truss(area, s, girder=False):
             else: m.append((a, CEIL + top(a) - 0.1, c, CEIL + lo_c, WEB))
         if top(ridge) - bot(ridge) > 1 and b0 < ridge < b1: m.append((ridge, CEIL + bot(ridge), ridge, CEIL + top(ridge), WEB))
     peak = max(top(a) for a in pts)
-    flat_top = area.get('flat') is not None and cap >= area['flat'] - 0.01
-    kind = 'girder' if girder else 'scissor' if vault else 'flat' if flat_top else 'hip' if cap < HEEL + pp_ * (ridge - e0) - 0.05 else 'common'
+    kind = 'girder' if girder else 'scissor' if vault else 'hip' if cap < HEEL + pp_ * (ridge - e0) - 0.05 else 'common'
     tall = (b0 - e0 > 0.3 and top(b0) - HEEL > 0.3) or (e1 - b1 > 0.3 and top(b1) - HEEL > 0.3)
     return dict(axis=area['span'], s=round(s, 3), b=(round(b0, 3), round(b1, 3)), kind=kind, tall=tall, peak=peak,
                 members=[[round(v, 3) for v in mm] for mm in m])
@@ -230,14 +227,14 @@ def build():
         sig = (t['area'], t['kind'], t['tall'], round(t['b'][1] - t['b'][0], 1), None if t['kind'] == 'hip' else round(t['peak'], 1))
         if sig not in sig_mark:
             n = sum(1 for k in sig_mark if k[0] == t['area'] and k[1] != 'girder') + 1
-            sig_mark[sig] = 'G1' if t['kind'] == 'girder' else f"{t['area']}{n}"
+            sig_mark[sig] = 'G2' if t['kind'] == 'girder' else f"{t['area']}{n}"
         t['mark'] = sig_mark[sig]
         counts[t['mark']] = counts.get(t['mark'], 0) + 1
         marks.setdefault(t['mark'], t)
     for t in raf: t['mark'] = t['area']
     names = {a['key']: a['name'] for a in AREAS}
     pitch_txt = lambda t: f"{round(t['pitch'] * 12)}:12"
-    kinds = {'common': 'common', 'scissor': f"scissor, {HOUSE['meta']['vault']['pitch']} bottom chord (vault)", 'hip': 'hip set, stepped flat tops', 'flat': 'flat-top: 6:12 from each eave up to the deck, tapered top chords 1/2":12 across it', 'girder': '2-ply girder, carries the master wing and garage trusses'}
+    kinds = {'common': 'common', 'scissor': f"scissor, {HOUSE['meta']['vault']['pitch']} bottom chord (vault)", 'hip': 'hip set, stepped flat tops', 'flat': 'flat-top: 6:12 from each eave up to the deck, tapered top chords 1/2":12 across it', 'girder': '2-ply girder G2 across the garage, carries the main trusses\' north ends'}
     for t in trusses:
         span = t['b'][1] - t['b'][0]
         where = f"{'X' if t['axis'] == 'y' else 'Y'} {t['s']:.2f} from the datum"
@@ -254,7 +251,7 @@ def build():
     for mk, t in marks.items():
         span = t['b'][1] - t['b'][0]
         ss = [u['s'] for u in trusses if u['mark'] == mk]
-        rows.append((None, [mk, names[t['area']], kinds[t['kind']] + (', tall end' if t['tall'] else ''), ft_in(span), pitch_txt(t) + (' / ' + HOUSE['meta']['vault']['pitch'] if t['kind'] == 'scissor' else '') + (', flat top' if t['kind'] in ('scissor', 'girder') and t['peak'] >= MAIN_H - 0.01 else ''),
+        rows.append((None, [mk, names[t['area']], kinds[t['kind']] + (', tall end' if t['tall'] else ''), ft_in(span), pitch_txt(t) + (' / ' + HOUSE['meta']['vault']['pitch'] if t['kind'] == 'scissor' else '') + '',
                             peak_range(mk), str(counts[mk]), f"{'X' if t['axis'] == 'y' else 'Y'} {min(ss):.1f} to {max(ss):.1f}"]))
     npr = sum(1 for t in raf if t['area'] == 'PR'); npo = len(raf) - npr
     rows.append((None, ['PR', 'Patio', '2x10 rafters on ridge and side beams', ft_in(64.21 - 43.79), '6:12', ft_in(CEIL + P * 10.21), str(2 * npr), 'Y 0.2 to 16.3, a pair per station']))

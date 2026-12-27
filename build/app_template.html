@@ -356,8 +356,8 @@ tbody tr:last-child td { border-bottom: 0; }
           <label class="toggle"><input type="checkbox" id="ly-elec" checked><span class="sw" style="background:#d08a00"></span> Electrical devices and lights (E-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-plumb" checked><span class="sw" style="background:#2c6aa0"></span> Plumbing: drains and PEX supply under the slab, vents up the walls and across the attic, stacks through the roof, floor drains (P-1)</label>
           <label class="toggle"><input type="checkbox" id="ly-hvac" checked><span class="sw" style="background:#e3a05a"></span> HVAC: mini-split heads, outdoor units and line sets (M-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., flat-topped over the great room, north-south over the main house, east-west over the garage and master wing, scissors over the living room vault, girder G1 (S-1)</label>
-          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: one wing roof over the garage and master wing, the great room tied in</label>
+          <label class="toggle"><input type="checkbox" id="ly-trusses"><span class="sw" style="background:#a98a5c"></span> Roof trusses: 6:12 at 24" o.c., north-south the full length of the house, east-west over the garage, scissors over the living room vault, girder G2 (S-1)</label>
+          <label class="toggle"><input type="checkbox" id="ly-roof"><span class="sw" style="background:#3b3d40"></span> Roof: 6:12 main ridge the full length of the house, the garage gable tied in</label>
           <label class="toggle"><input type="checkbox" id="ly-radiant" checked><span class="sw" style="background:#c62828"></span> Radiant floor heat: PEX loops in the slab, manifolds and the boiler (R-1); red zone 1, orange 2, blue 3, green garage. Turn the plan drawing off to see the slab</label>
           <label class="toggle"><input type="checkbox" id="ly-furn" checked><span class="sw" style="background:#dfe8df"></span> Fixtures, cabinets and appliances (A-5)</label>
           <label class="toggle"><input type="checkbox" id="ly-floor" checked><span class="sw" style="background:#ffffff"></span> Plan drawing on the floor and the slab (A-1); turn it off to see everything under the slab</label>
@@ -994,8 +994,8 @@ for (const f of H.fixtures) {
   box(x - w / 2, y - d / 2, x + w / 2, y + d / 2, 0, h, material, data, G.furn);
 }
 
-// ---------------------------------------------------------------- roof massing (S-1 roof parts): one wing roof over the garage and master wing with a
-// continuous north-south ridge, the great-room roof tying into it; where parts overlap the higher surface shows, which makes the valleys
+// ---------------------------------------------------------------- roof massing (S-1 roof parts): the full-length main roof, the garage cross gable and a
+// few front gables; where parts overlap the higher surface shows, which makes the valleys
 layer('roof', function roof() {
   const OH = 1.5, top = CEIL + 1.0, ST = DATA.struct3d || {};
   const PARTS = ST.roof || [], TOPP = ST.top || top;
@@ -1024,30 +1024,33 @@ layer('roof', function roof() {
       const mid = partH(pt, (xs[i] + xs[i + 1]) / 2, (ys[j] + ys[j + 1]) / 2);   // split along the diagonal that follows a hip or valley
       if (Math.abs((Z[j][i] + Z[j + 1][i + 1]) / 2 - mid) <= Math.abs((Z[j][i + 1] + Z[j + 1][i]) / 2 - mid)) tris.push(a, b, c, a, c, d); else tris.push(a, b, d, b, c, d);
     }
-    for (const [end, at, fin] of (pt.gables || [])) {   // gable walls (ridge along Y): siding or stone up to the roof, an open timber gable on the porch and patio
-      const xa = x0 + (pt.p ? OH : 0), xb = x1 - OH, eL = partH(pt, xa, at), eR = partH(pt, xb, at), pk = partH(pt, pt.r, at), lo = pt.base || CEIL;
-      const face = [P3(xa, at, lo), P3(xb, at, lo), P3(xb, at, eR), P3(xa, at, lo), P3(xb, at, eR), P3(pt.r, at, pk), P3(xa, at, lo), P3(pt.r, at, pk), P3(xa, at, eL)];
+    const gl = [...(pt.gables || []).map(g => [...g, 'y']), ...(pt.xgables || []).map(g => [...g, 'x'])];
+    for (const [end, at, fin, ax] of gl) {   // gable walls: siding or stone up to the roof, an open timber gable on the porch and patio
+      const Q = (u, h) => ax === 'y' ? P3(u, at, h) : P3(at, u, h), H2 = (u) => ax === 'y' ? partH(pt, u, at) : partH(pt, at, u);
+      const ua = (ax === 'y' ? x0 : y0) + OH, ub = (ax === 'y' ? x1 : y1) - OH, eL = H2(ua), eR = H2(ub), pk = H2(pt.r), lo = pt.base || CEIL;
+      const face = [Q(ua, lo), Q(ub, lo), Q(ub, eR), Q(ua, lo), Q(ub, eR), Q(pt.r, pk), Q(ua, lo), Q(pt.r, pk), Q(ua, eL)];
       if (fin !== 'open') {
         const gf = new THREE.BufferGeometry(); gf.setAttribute('position', new THREE.Float32BufferAttribute(face.flat(), 3)); gf.computeVertexNormals();
         const mf = new THREE.Mesh(gf, fin === 'stone' ? MAT.stone : MAT.siding); mf.userData = { kind: 'roof', name: 'Gable · ' + pt.name, text: fin === 'stone' ? 'Stone veneer gable with a timber truss bracket (owner photo, 2026-12-27)' : 'Board-and-batten gable with a timber truss bracket (owner photo, 2026-12-27)' };
         pickables.push(mf); G.roof.add(mf);
       }
       if (pt.timber) {   // decorative timber truss in the gable: a collar, a king post and two struts, just proud of the face
-        const off = end === 'hi' ? 0.35 : -0.35, w = 0.3, half = (xb - xa) / 2, cy = at + off, cz = lo + (pk - lo) * 0.38;
-        const tb = (ax, az, bx, bz) => {   // a timber from (ax, az) to (bx, bz) in the gable plane
-          const a3 = M(ax, cy), b3 = M(bx, cy), len = Math.hypot(b3.x - a3.x, bz - az, b3.z - a3.z);
+        const off = end === 'hi' ? 0.35 : -0.35, w = 0.3, half = (ub - ua) / 2, cz = lo + (pk - lo) * 0.38;
+        const at2 = at + off, R3 = (u, h) => ax === 'y' ? P3(u, at2, h) : P3(at2, u, h);
+        const tb = (au, az, bu, bz) => {
+          const a3 = R3(au, az), b3 = R3(bu, bz), len = Math.hypot(b3[0] - a3[0], b3[1] - a3[1], b3[2] - a3[2]);
           const mesh = new THREE.Mesh(new THREE.BoxGeometry(len, w, w), MAT.post);
-          mesh.position.set((a3.x + b3.x) / 2, (az + bz) / 2, (a3.z + b3.z) / 2);
-          mesh.lookAt(b3.x, bz, b3.z); mesh.rotateY(Math.PI / 2);
+          mesh.position.set((a3[0] + b3[0]) / 2, (a3[1] + b3[1]) / 2, (a3[2] + b3[2]) / 2);
+          mesh.lookAt(b3[0], b3[1], b3[2]); mesh.rotateY(Math.PI / 2);
           mesh.userData = { kind: 'roof', name: 'Timber truss · ' + pt.name, text: 'Decorative timber gable truss, cedar-tone (owner photo, 2026-12-27)' }; pickables.push(mesh); G.roof.add(mesh);
         };
-        const xL = pt.r - half * 0.62, xR = pt.r + half * 0.62, zL = partH(pt, xL, at) - 0.25, zR = partH(pt, xR, at) - 0.25;
-        tb(xL, cz, xR, cz); tb(pt.r, cz, pt.r, pk - 0.3); tb(pt.r, cz, xL + (pt.r - xL) * 0.35, zL - (zL - cz) * 0.0 + (pk - zL) * 0.35); tb(pt.r, cz, xR - (xR - pt.r) * 0.35, zR + (pk - zR) * 0.35);
+        const uL = pt.r - half * 0.62, uR = pt.r + half * 0.62, zL = H2(uL) - 0.25, zR = H2(uR) - 0.25;
+        tb(uL, cz, uR, cz); tb(pt.r, cz, pt.r, pk - 0.3); tb(pt.r, cz, uL + (pt.r - uL) * 0.35, zL + (pk - zL) * 0.35); tb(pt.r, cz, uR - (uR - pt.r) * 0.35, zR + (pk - zR) * 0.35);
       }
     }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(tris.flat(), 3)); g.computeVertexNormals();
     const m = new THREE.Mesh(g, MAT.roof); m.castShadow = true;
-    m.userData = { kind: 'roof', name: 'Roof · ' + pt.name, text: `Standing-seam metal, ${Math.round(pt.p * 12)}:12${pt.cap ? ', flat-topped at the wing ridge with a low-slope deck (1/2":12) on top' : ''}. One continuous north-south ridge over the garage and master wing; the great-room roof ties into it with valleys (S-1). Massing: the truss designer sets the real geometry.` };
+    m.userData = { kind: 'roof', name: 'Roof · ' + pt.name, text: `Standing-seam metal, ${Math.round(pt.p * 12)}:12. The 6:12 main ridge runs the full length of the house over the middle; the garage cross gable ties into it with valleys (S-1). Massing: the truss designer sets the real geometry.` };
     pickables.push(m); G.roof.add(m);
   }
   const a = M(31.0 - OH, 53.7), b = M(77.9 + OH, 62.24 + OH), rise = (b.z - a.z) * 2 / 12;

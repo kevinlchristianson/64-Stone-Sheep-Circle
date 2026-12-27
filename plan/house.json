@@ -18,9 +18,9 @@
    "rooms": [
     "living"
    ],
-   "pitch": "6:12",
-   "rise_per_ft": 0.5,
-   "note": "6:12 vault over the living room only (owner, 2026-12-27; A-2 drew a 4:12 vault over kitchen and living); kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9'"
+   "pitch": "4:12",
+   "rise_per_ft": 0.3333333333333333,
+   "note": "4:12 vault over the living room only (owner, 2026-12-27; A-2 drew it over kitchen and living); the most a 6:12 scissor truss allows; kitchen, dining, pantry, office, bedrooms, baths and every other interior ceiling flat at 9'"
   },
   "patio_vault": {
    "pitch": "6:12",

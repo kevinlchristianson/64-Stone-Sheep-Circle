@@ -119,7 +119,7 @@ WINDOWS = [
     dict(id='W16', room='office', wall='front', x=(56.813, 60.813), y=53.273, **W40),
     dict(id='W17', room='bed3', wall='front', x=(69.413, 73.413), y=53.273, **W40),
     dict(id='W18', room='garage', wall='front', x=(9.293, 11.793), y=67.133, **W25),
-    dict(id='W19', room='garage', wall='front', x=(20.0, 22.5), y=69.633, **W25),   # W19-W20 paired under the 8:12 accent gable: 4'+ braced panels each side (owner, 2026-12-27)
+    dict(id='W19', room='garage', wall='front', x=(20.0, 22.5), y=69.633, **W25),   # W19-W20 paired at the centre: 4'+ braced panels each side (owner, 2026-12-27)
     dict(id='W20', room='garage', wall='front', x=(23.45, 25.95), y=69.633, **W25),
 ]
 

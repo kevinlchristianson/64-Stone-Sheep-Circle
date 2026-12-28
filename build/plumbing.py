@@ -34,8 +34,8 @@ WATER_HEATER = (32.4, 51.0)
 EXIT = (25.0, 0.0)    # where every drain leaves the house: the rear wall line, 25' from the datum (Kevin, 2026-10-13); to the septic tank beyond (owner, 2026-12-27)
 
 STACKS = [
-    dict(id='ST1', name='Master bath', at=(10.0, 16.8), fixtures=['MB-WC', 'MB-TUB', 'MB-LAV1', 'MB-LAV2', 'MB-SHR', 'MB-FD'], pipe='DM'),
-    dict(id='ST2', name='Laundry and powder', at=(24.5, 25.0), fixtures=['LA-WASH', 'PR-WC', 'PR-LAV'], pipe='BD'),
+    dict(id='ST1', name='Master bath', at=(4.627, 16.8), fixtures=['MB-WC', 'MB-TUB', 'MB-LAV1', 'MB-LAV2', 'MB-SHR', 'MB-FD'], pipe='DM'),
+    dict(id='ST2', name='Laundry and powder', at=(24.5, 25.0), fixtures=['LA-WASH', 'LA-SINK', 'PR-WC', 'PR-LAV'], pipe='BD'),
     dict(id='ST3', name='Kitchen island (island vent)', at=(38.68, 28.6), fixtures=['K-SINK', 'K-DW'], pipe='DT'),
     dict(id='ST4', name='Bath 1', at=(79.7, 12.3), fixtures=['B1-WC', 'B1-LAV', 'B1-SHR', 'B1-FD'], pipe='DT'),
     dict(id='ST5', name='Bath 2', at=(78.6, 37.0), fixtures=['B2-WC', 'B2-LAV1', 'B2-LAV2', 'B2-TUB'], pipe='D2'),
@@ -48,7 +48,7 @@ PIPES = [
     dict(id='BD', name='4" building drain', size='4"', pts=[(25.0, TRUNK_Y), (25.0, 0.0), (25.0, -10.0)], into=None),
     dict(id='DT', name='East trunk: kitchen, bath 1, bath 2', size='3"', pts=[(80.5, 7.13), (80.5, TRUNK_Y), (25.0, TRUNK_Y)], into='BD'),
     dict(id='D2', name='Bath 2 branch', size='3"', pts=[(71.3, 38.2), (78.5, 38.2), (78.5, TRUNK_Y)], into='DT'),
-    dict(id='DM', name='Master bath branch', size='3"', pts=[(7.9, 21.08), (7.9, 12.0), (25.0, 12.0)], into='BD'),
+    dict(id='DM', name='Master bath branch', size='3"', pts=[(2.527, 21.08), (2.527, 12.0), (25.0, 12.0)], into='BD'),
     dict(id='DF', name='Floor drain line, garage and mechanical (tied to the main, through a sand/oil interceptor)', size='2"', pts=[(14.96, 52.14), (25.0, 52.14), (25.0, TRUNK_Y)], into='BD'),
 ]
 PIPE = {d['id']: d for d in PIPES}
@@ -68,8 +68,8 @@ CLEANOUTS = [('CO1', (25.0, -1.5), '4" two-way cleanout outside the rear wall, a
 # Water: a 3/4" or 1/2" cold and hot pair from the closet manifold to each fixture group, in one piece under the slab (no joints
 # under the slab), to a small manifold in that group's vanity or wet wall, then short 1/2" lines to the fixtures.
 GROUPS = [
-    dict(id='PM-1', name='Master bath', at=(15.08, 9.63), where='in the double vanity base', fixtures=['MB-WC', 'MB-TUB', 'MB-LAV1', 'MB-LAV2', 'MB-SHR'], cold='3/4"', hot='3/4"'),
-    dict(id='PM-2', name='Laundry and powder', at=(24.81, 24.2), where='in the laundry / powder wet wall, behind an access panel on the laundry side', fixtures=['LA-WASH', 'PR-WC', 'PR-LAV'], cold='3/4"', hot='1/2"'),
+    dict(id='PM-1', name='Master bath', at=(9.707, 9.63), where='in the double vanity base', fixtures=['MB-WC', 'MB-TUB', 'MB-LAV1', 'MB-LAV2', 'MB-SHR'], cold='3/4"', hot='3/4"'),
+    dict(id='PM-2', name='Laundry and powder', at=(24.81, 24.2), where='in the laundry / powder wet wall, behind an access panel on the laundry side', fixtures=['LA-WASH', 'LA-SINK', 'PR-WC', 'PR-LAV'], cold='3/4"', hot='1/2"'),
     dict(id='K-SINK', name='Kitchen island', at=(38.68, 27.6), where='straight to the sink stops; the dishwasher tees off the hot stop under the sink', fixtures=['K-SINK', 'K-DW'], cold='1/2"', hot='1/2"', direct=True),
     dict(id='PM-3', name='Bath 1', at=(77.73, 11.0), where='in the bath 1 / bedroom 1 wall, behind an access panel in the bedroom 1 closet side', fixtures=['B1-LAV', 'B1-WC', 'B1-SHR'], cold='3/4"', hot='1/2"'),
     dict(id='PM-4', name='Bath 2', at=(72.87, 38.98), where='in the double vanity base', fixtures=['B2-LAV1', 'B2-LAV2', 'B2-WC', 'B2-TUB'], cold='3/4"', hot='1/2"'),
@@ -93,7 +93,7 @@ CEIL = HOUSE['meta']['ceiling_ft']
 VENT_H = CEIL + 0.75                           # vent runs in the attic, over the ceiling
 # house and garage outline (outside of the walls), for how high the roof is over a point: 6:12 from the 14" heel (roof.HEEL), 1'-6" eaves
 OUTLINE = [(16.0, 0.0), (31.0, 0.0), (31.0, 5.08), (44.167, 5.08), (44.167, 16.387), (64.0, 16.387), (64.0, 5.08), (83.44, 5.08), (83.44, 45.733), (77.913, 45.733),
-           (77.913, 53.733), (31.0, 53.733), (31.0, 70.093), (14.96, 70.093), (14.96, 67.593), (0.0, 67.593), (0.0, 36.673), (5.373, 36.673), (5.373, 5.08), (16.0, 5.08)]
+           (77.913, 53.733), (31.0, 53.733), (31.0, 70.093), (14.96, 70.093), (14.96, 67.593), (0.0, 67.593), (0.0, 5.08), (16.0, 5.08)]
 SIZE_R = {'4"': 0.17, '3"': 0.13, '2"': 0.09, '1-1/2"': 0.07}
 
 

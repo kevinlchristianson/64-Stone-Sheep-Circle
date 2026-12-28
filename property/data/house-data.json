@@ -45,10 +45,10 @@
   }
  },
  "totals": {
-  "heated_gross_sf": 3185,
-  "garage_gross_sf": 982,
-  "conditioned_room_sf": 2962,
-  "garage_sf": 942,
+  "heated_gross_sf": 3341,
+  "garage_gross_sf": 996,
+  "conditioned_room_sf": 3112,
+  "garage_sf": 958,
   "patio_sf": 325,
   "porch_sf": 399
  },
@@ -77,14 +77,14 @@
   "ach_nat": 0.25
  },
  "envelope": {
-  "walls": 1838.1,
+  "walls": 1828.2,
   "windows": 217.5,
   "doors": 92.0,
-  "ceiling": 2437.1,
+  "ceiling": 2587.9,
   "vault": 552.9,
-  "slab_ft": 236.4,
-  "garage_wall": 272.5,
-  "volume": 27755.9
+  "slab_ft": 235.3,
+  "garage_wall": 300.3,
+  "volume": 29113.1
  },
  "rooms": [
   {
@@ -107,9 +107,17 @@
    "id": "master_closet",
    "name": "Master Closet",
    "kind": "closet",
-   "label": "10'-2\" x 9'-4\"",
-   "label_sf": 107,
-   "area_sf": 96.1
+   "label": "10'-4\" x 9'-4\"",
+   "label_sf": 97,
+   "area_sf": 96.9
+  },
+  {
+   "id": "master_entry",
+   "name": "Master Entry",
+   "kind": "hall",
+   "label": "5' x 12'",
+   "label_sf": 61,
+   "area_sf": 61.0
   },
   {
    "id": "master_hall",
@@ -123,9 +131,9 @@
    "id": "laundry",
    "name": "Laundry",
    "kind": "laundry",
-   "label": "8'-4\" x 12'-1\"",
-   "label_sf": 100,
-   "area_sf": 87.1
+   "label": "13'-4\" x 11'-10\"",
+   "label_sf": 158,
+   "area_sf": 157.2
   },
   {
    "id": "powder",
@@ -139,9 +147,9 @@
    "id": "mud",
    "name": "Mud Room",
    "kind": "hall",
-   "label": "14'-1\" x 6'-6\"",
-   "label_sf": 145,
-   "area_sf": 133.4
+   "label": "14'-1\" x 6'-6\" + 5' x 3'-7\" lockers",
+   "label_sf": 164,
+   "area_sf": 152.3
   },
   {
    "id": "dining",
@@ -283,9 +291,9 @@
    "id": "garage",
    "name": "Garage",
    "kind": "garage",
-   "label": "30' x 32'-11\"",
-   "label_sf": 978,
-   "area_sf": 942.0
+   "label": "30' x 33'",
+   "label_sf": 994,
+   "area_sf": 958.1
   },
   {
    "id": "patio",
@@ -305,7 +313,7 @@
   }
  ],
  "windows": 19,
- "doors": 28,
+ "doors": 29,
  "glazing": [
   {
    "id": "W1",
@@ -435,9 +443,15 @@
   },
   {
    "name": "Master Closet",
-   "heat": 1267,
-   "cool": 247,
-   "cfm": 11
+   "heat": 1273,
+   "cool": 249,
+   "cfm": 12
+  },
+  {
+   "name": "Master Entry",
+   "heat": 657,
+   "cool": 129,
+   "cfm": 6
   },
   {
    "name": "Master Hall",
@@ -447,9 +461,9 @@
   },
   {
    "name": "Laundry",
-   "heat": 864,
-   "cool": 577,
-   "cfm": 27
+   "heat": 773,
+   "cool": 644,
+   "cfm": 30
   },
   {
    "name": "Powder",
@@ -459,9 +473,9 @@
   },
   {
    "name": "Mud Room",
-   "heat": 1139,
-   "cool": 331,
-   "cfm": 15
+   "heat": 1272,
+   "cool": 370,
+   "cfm": 17
   },
   {
    "name": "Dining",
@@ -569,49 +583,49 @@
  "trades": {
   "s1": {
    "ext_lf": 328,
-   "int_lf": 375,
-   "studs": 999,
-   "wall_board": 7734,
-   "ceiling_board": 2990,
-   "runs": 57,
-   "trusses": 55
+   "int_lf": 401,
+   "studs": 1018,
+   "wall_board": 7928,
+   "ceiling_board": 3141,
+   "runs": 56,
+   "trusses": 58
   },
   "e1": {
-   "devices": 232,
+   "devices": 234,
    "circuits": 30,
    "spaces": 40,
    "amps": 132,
    "receptacles": 94,
-   "lights": 91,
+   "lights": 93,
    "switches": 30
   },
   "p1": {
-   "fixtures": 21,
-   "dfu": 41,
-   "wsfu": 35.7,
+   "fixtures": 22,
+   "dfu": 42,
+   "wsfu": 36.7,
    "stacks": 5,
-   "peak_gpm": 11.3,
-   "drain_ft": 229,
-   "pex_ft": 724,
+   "peak_gpm": 11.5,
+   "drain_ft": 246,
+   "pex_ft": 769,
    "exit_invert": 2.55
   },
   "m1": {
-   "heat": 38136,
-   "cool": 19907,
+   "heat": 38841,
+   "cool": 20144,
    "tons": 4.0,
    "units": 2,
    "heads": 6,
    "backup_kw": 0
   },
   "r1": {
-   "loops": 43,
-   "tube_ft": 7109,
-   "heat": 50831,
-   "house_heat": 40297,
-   "gpm": 10.9,
+   "loops": 45,
+   "tube_ft": 7304,
+   "heat": 51344,
+   "house_heat": 41051,
+   "gpm": 11.3,
    "supply_f": 110.0,
    "manifolds": 7,
-   "boards": 274
+   "boards": 285
   }
  },
  "open_items": {
@@ -622,7 +636,7 @@
    "Powder room sink, fireplace chimney route, bedroom 3 egress window."
   ],
   "S-1": [
-   "Shear with ZIP R-12: walls 6, 9, 11, 13, 20 (Covered Patio, Dining, Garage, Living, Master Bath) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16\" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.",
+   "Shear with ZIP R-12: walls 9, 11, 18 (Covered Patio, Dining, Garage, Living) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16\" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.",
    "Manifold cabinet depth: a 2x4 wall gives 3-1/2\". Recessed cabinets for manifolds with zone actuators usually need 3-3/4\" to 4-3/4\"; pick the manifold and cabinet first. If it needs more, fur that stretch of wall to 2x6 (wall 22 behind the kitchen base cabinets hides it; on wall 26 it bumps 2\" into the living room).",
    "MF-K: E-1 R17 (mud room, 16\") is in the leader bay under the cabinet; E-1 R20 (kitchen, 44\") is inside the rough opening; cabinets and vanity top blocking (Wall cabinets and counter, left wall) crosses the recess: stop it at the kings.",
    "MF-3: E-1 R42 (bedroom hall, 24\") is in the leader bay under the cabinet; E-1 R48 (living, 16\") is in the leader bay under the cabinet; E-1 S17 (living, 48\") is inside the rough opening or its header (clear at 53\" and up); E-1 S21 (bedroom hall, 48\") is inside the rough opening or its header (clear at 53\" and up); the fireplace insert is 1'-6 1/2\" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual).",
@@ -666,7 +680,7 @@
    "Truss maker: the living set crosses the scissor trusses at Y 17'-6\"; leave web openings for a 2\" bundle there, or run it along a truss.",
    "Office: no head as drawn (the ask was the right-side bedrooms). A 6k head on the office's right wall would make CU-2 a 4-port.",
    "Bed walls: the master and Bedroom 1 heads sit on the rear wall between the windows, where a headboard may go. A head over a headboard works with its vanes set level; otherwise it moves to a side wall. Confirm furniture walls before rough-in.",
-   "Ventilation: continuous bath fans (drawn) or paired through-wall ERVs (about 133 CFM continuous under the IRC)."
+   "Ventilation: continuous bath fans (drawn) or paired through-wall ERVs (about 138 CFM continuous under the IRC)."
   ],
   "R-1": [
    "Not tubed: the coat closet (about 6 sq ft), the bedroom 1 bypass closet (about 17 sq ft) the 3' x 10' notch at the garage's north wall beside the master closet (about 31 sq ft) and an 18\" strip along the laundry's east wall under the washer and dryer (about 11 sq ft). The first three are too small for a loop of their own at the lengths on their manifold, and none can be added to a neighbouring loop without crossing another; the laundry loop is already 178' and a wider field would take it past 200'. All four sit inside heated floor and borrow from it.",
@@ -675,7 +689,7 @@
    "Flooring: the loops assume hard-surface floors. Carpet in a bedroom needs about 10\u00b0F warmer water for that loop.",
    "Cabinet depths on S-1: MF-3 and MF-4 recess into the hall's 2x4 west wall (3-1/2\" deep; fur locally if the chosen manifold needs more), MF-K into the kitchen wall and MF-5 into the entry wall.",
    "E-1: an outlet at each of the seven manifold cabinets for the actuators (MF-1, MF-2, MF-G, MF-K, MF-5, MF-3, MF-4), and the boiler, pump and zone controller on circuit 27.",
-   "The EPS25 Super 4 nub boards come 5 to a bundle (80 sq ft), 3 bundles minimum: 55 bundles cover the 4,167 sq ft slab with 5% for cuts. Confirm the lead time; the board layout can start at any corner as long as the grid holds the datum."
+   "The EPS25 Super 4 nub boards come 5 to a bundle (80 sq ft), 3 bundles minimum: 57 bundles cover the 4,337 sq ft slab with 5% for cuts. Confirm the lead time; the board layout can start at any corner as long as the grid holds the datum."
   ]
  }
 }

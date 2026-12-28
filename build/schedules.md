@@ -8,7 +8,7 @@ Redrawn from the owner's A-1 and A-5 (Larson House, 6/11/26). Pick a room for it
 
 ### Notes
 
-1. One story, 3,185 sq ft heated to the outside faces (2,962 sq ft of rooms between finished faces); two-car garage 982 sq ft; covered front porch 399 sq ft; covered rear patio 325 sq ft.
+1. One story, 3,341 sq ft heated to the outside faces (3,112 sq ft of rooms between finished faces); two-car garage 996 sq ft; covered front porch 399 sq ft; covered rear patio 325 sq ft.
 2. Walls: 2x6 exterior, 2x4 interior, as drawn. Ceilings 9' flat except the 4:12 vault over the living room (owner, 2026-12-27; A-2 also vaulted the kitchen) and the 6:12 vaulted patio ceiling (A-2).
 3. Roof: dark standing-seam metal; 6:12 main hips, 8:12 front gables, 2:12 shed over the front porch. Siding: tan vertical board-and-batten, stone veneer on the front garage gable, cedar-tone posts and an entry gable bracket (A-3).
 4. The room sizes printed on A-1 are kept in the schedule beside the measured areas; the plan's areas run a little larger than the measured ones, consistent with measuring to wall centers.
@@ -26,12 +26,13 @@ Redrawn from the owner's A-1 and A-5 (Larson House, 6/11/26). Pick a room for it
 | Room | A-1 size | A-1 sf | Measured sf | Ceiling | Windows | Doors |
 |---|---|---|---|---|---|---|
 | Master Bed | 14' x 17' | 258 | 240 | 9'-0" flat | 2 | D8, D9 |
-| Master Bath | 10'-3" x 18'-7" | 189 | 192 | 9'-0" flat | 1 | D9, D10 |
-| Master Closet | 10'-2" x 9'-4" | 107 | 96 | 9'-0" flat | 0 | D10, D11 |
+| Master Bath | 10'-3" x 18'-7" | 189 | 192 | 9'-0" flat | 1 | D9B, D10 |
+| Master Closet | 10'-4" x 9'-4" | 97 | 97 | 9'-0" flat | 0 | D10, D11 |
+| Master Entry | 5' x 12' | 61 | 61 | 9'-0" flat | 0 | D9, D9B |
 | Master Hall | — | — | 22 | 9'-0" flat | 0 | D8, O1 |
-| Laundry | 8'-4" x 12'-1" | 100 | 87 | 9'-0" flat | 0 | D11, D12 |
+| Laundry | 13'-4" x 11'-10" | 158 | 157 | 9'-0" flat | 0 | D11, D12 |
 | Powder | 5'-5" x 5'-5" | 34 | 30 | 9'-0" flat | 0 | D13 |
-| Mud Room | 14'-1" x 6'-6" | 145 | 133 | 9'-0" flat | 0 | D6, D12, D13, O2 |
+| Mud Room | 14'-1" x 6'-6" + 5' x 3'-7" lockers | 164 | 152 | 9'-0" flat | 0 | D6, D12, D13, O2 |
 | Dining | 12'-10" x 10'-7" | 147 | 136 | 9'-0" flat | 4 | — |
 | Kitchen | 13' x 28'-9" | 376 | 370 | 9'-0" flat | 0 | D14, O1, O2 |
 | Pantry | 9'-5" x 8' | 81 | 77 | 9'-0" flat | 1 | D14 |
@@ -49,7 +50,7 @@ Redrawn from the owner's A-1 and A-5 (Larson House, 6/11/26). Pick a room for it
 | Bath 2 | 14'-1" x 5'-6" | 87 | 79 | 9'-0" flat | 0 | D22 |
 | Bedroom 3 | 12'-11" x 12'-11" | 181 | 169 | 9'-0" flat | 1 | D23, D24 |
 | Closet (Bedroom 3) | 5'-2" x 4'-11" | 33 | 26 | 9'-0" flat | 0 | D24 |
-| Garage | 30' x 32'-11" | 978 | 942 | 9'-0" flat | 3 | D3, D4, D5, D6, D7 |
+| Garage | 30' x 33' | 994 | 958 | 9'-0" flat | 3 | D3, D4, D5, D6, D7 |
 | Covered Patio | — | — | 325 | 6:12 vaulted patio ceiling (A-2) | 0 | D2 |
 | Front Porch | — | — | 399 | porch ceiling | 0 | D1 |
 
@@ -66,7 +67,7 @@ Wall types, rough openings, headers, blocking and the roof truss layout. Walls n
 5. Sheathing (owner, 2026-12-27): ZIP System R-12 on every exterior wall, house and garage: a 7/16" ZIP OSB panel bonded to 2" polyiso (R-12), 2-1/2" thick, installed foam to the studs with 0.131" x 4" nails at 3" on the panel edges and 12" in the field (ESR-3373), every seam and the rough openings taped with ZIP tape (no housewrap). The wall grows 2" outward: walls are still laid out to the stud face, siding goes on 1x4 furring over the panels, windows and doors need 2-1/2" extension jambs or plywood bucks, and the porch ledger and patio beam bolts get longer.
 6. Shear check for ZIP R-12 (ESR-3373, Huber): as prescriptive bracing it is equal to Method WSP (intermittent wood structural panels), NOT continuous sheathing, so only full-height panels of 4' or more with no opening count, each braced panel needs 1/2" drywall on the inside, and nothing cuts through a braced panel. As an engineered shear wall it is rated 215 plf (wind or seismic, studs at 24" max, DF-L, aspect ratio 2:1 max). It is limited to Seismic Design Categories A to C (ER-0482 covers high seismic) and to areas where IRC wind design isn't required. The braced wall panel table checks every exterior wall.
 7. Headers: with 8' heads there is 7-5/8" between the rough opening and the top plates, so exterior headers are 7-1/4" deep: 2-2x8 up to a 4' opening, LVL above that (the two 9' garage doors and the 8' patio French doors: engineer to confirm, or raise the plate). Interior walls carry no roof: a flat 2x4 header with cripples (IRC R602.7.4). Interior doors are 6'-8" (owner, 2026-12-27), so their headers sit at about 6'-10 1/2" with cripples above.
-8. Roof: trusses at 24" o.c. bearing on the exterior walls (roof framing schedule). Truss direction (owner, 2026-12-27): east-west over the garage and master wing, north-south over the rest of the house (kitchen, dining, living, office, bedroom wing) on the A-2 ridge line. The roof peaks over the middle of the house (owner, 2026-12-27): the 6:12 main ridge runs the full length on the A-2 ridge line (Y 29'-5"), about 22' above the slab, hipped at both ends (the roof as seamless as possible, owner 2026-12-27), the east hip on the master wing's east wall; no covered walk, so the east eave steps out 5' with the garage wall. The garage's projection toward the street is a 6:12 hip (ridge at X 15'-4 1/2", about 17'-10" above the slab), its ridge dying into the main roof's north slope with two valleys; 2-ply girder G2 across the garage on the front wall line (Y 53'-9") carries the main trusses' north ends there. Every pitch is 6:12 except the porches and the 8:12 accent gables over the front porch. Scissor trusses (4:12 bottom chord) over the living room only; every other room has a flat 9' ceiling, and every interior wall is a partition. Hang every partition top plate with slip clips (no nails into the bottom chords) so truss uplift doesn't crack the ceilings.
+8. Roof: trusses at 24" o.c. bearing on the exterior walls (roof framing schedule). Truss direction (owner, 2026-12-27): east-west over the garage and master wing, north-south over the rest of the house (kitchen, dining, living, office, bedroom wing) on the A-2 ridge line. The roof peaks over the middle of the house (owner, 2026-12-27): the 6:12 main ridge runs the full length on the A-2 ridge line (Y 29'-5"), about 22' above the slab, hipped at both ends (the roof as seamless as possible, owner 2026-12-27), the east hip on one straight east wall (owner 2026-12-28: the master wing's east wall squared up with the garage), so the garage's east slope and the main roof's east hip are one plane. The garage's projection toward the street is a 6:12 hip (ridge at X 15'-4 1/2", about 17'-10" above the slab), its ridge dying into the main roof's north slope with two valleys; 2-ply girder G2 across the garage on the front wall line (Y 53'-9") carries the main trusses' north ends there. Every pitch is 6:12 except the porches and the 8:12 accent gables over the front porch. Scissor trusses (4:12 bottom chord) over the living room only; every other room has a flat 9' ceiling, and every interior wall is a partition. Hang every partition top plate with slip clips (no nails into the bottom chords) so truss uplift doesn't crack the ceilings.
 9. Windows (owner, 2026-12-27): every window is a casement. Only the bedroom windows (bedrooms 1-3 and the master) need to be egress size (owner, 2026-12-27); they get egress hinges: one sash at least 20" clear wide, 24" clear tall and 5.7 sf clear, sill no higher than 44" (IRC R310). Bedroom 3's 4'-0" front window (W17) becomes a 2'-6" egress casement mulled to a 1'-6" casement, 4'-6" tall with a 3'-6" sill; the pantry and office windows (W15, W16) match it so the front elevation stays even, without needing egress.
 10. Door rough openings: leaf + 2" wide, + 2-1/2" tall; pockets 2 x leaf + 1". Window rough openings: unit + 1/2" each way (confirm with the window maker).
 11. Garage separation: 5/8" Type X on the garage side of the walls to the house and on the garage ceiling; D6 is a 20-minute self-closing door.
@@ -75,7 +76,7 @@ Wall types, rough openings, headers, blocking and the roof truss layout. Walls n
 
 ### Open items
 
-- Shear with ZIP R-12: walls 6, 9, 11, 13, 20 (Covered Patio, Dining, Garage, Living, Master Bath) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.
+- Shear with ZIP R-12: walls 9, 11, 18 (Covered Patio, Dining, Garage, Living) have windows or doors too close together for a 4' braced panel, so the R-12 change is NOT acceptable there by the prescriptive (WSP) rules. The 7/16" OSB it replaces was continuous sheathing (CS-WSP), which counts shorter panels beside openings. Options: an engineer designs those walls as ZIP R-12 shear walls (215 plf per ESR-3373, force transfer around openings, hold-downs), or portal frames at the openings. The garage-door wall needs portal frames either way.
 - Manifold cabinet depth: a 2x4 wall gives 3-1/2". Recessed cabinets for manifolds with zone actuators usually need 3-3/4" to 4-3/4"; pick the manifold and cabinet first. If it needs more, fur that stretch of wall to 2x6 (wall 22 behind the kitchen base cabinets hides it; on wall 26 it bumps 2" into the living room).
 - MF-K: E-1 R17 (mud room, 16") is in the leader bay under the cabinet; E-1 R20 (kitchen, 44") is inside the rough opening; cabinets and vanity top blocking (Wall cabinets and counter, left wall) crosses the recess: stop it at the kings.
 - MF-3: E-1 R42 (bedroom hall, 24") is in the leader bay under the cabinet; E-1 R48 (living, 16") is in the leader bay under the cabinet; E-1 S17 (living, 48") is inside the rough opening or its header (clear at 53" and up); E-1 S21 (bedroom hall, 48") is inside the rough opening or its header (clear at 53" and up); the fireplace insert is 1'-6 1/2" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual).
@@ -100,60 +101,59 @@ Wall types, rough openings, headers, blocking and the roof truss layout. Walls n
 | 1 | 2x6 exterior | 5'-6 1/2" | outside, Master Bed | — | 10 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
 | 2 | 2x6 exterior | 5'-6 1/2" | Master Bed, outside | — | 10 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
 | 3 | 2x6 exterior | 14'-1" | outside, Master Bed | W1, W2 | 24 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 4 | 2x6 exterior | 32'-1/2" | outside, Master Bath, Master Closet | — | 30 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside; blocking: grab bars and paper holder (ADA toilet), grab bars, valve and bench (Shower 4' x 6' (glass door)) |
+| 4 | 2x6 exterior | 62'-6" | outside, Master Bath, Garage | D4, D5 | 54 | garage separation: 5/8" Type X on the garage side, seal penetrations; PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside; blocking: grab bars and paper holder (ADA toilet), grab bars, valve and bench (Shower 4' x 6' (glass door)) |
 | 5 | 2x6 exterior | 40'-8" | Bath 1, outside, Bedroom 2, Bath 2 | W13, W14 | 44 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside; blocking: grab bars and paper holder (ADA toilet), grab bars, valve and bench (Shower 5' x 3'-4"), grab bars and valve (Standard tub 1 [66W]) |
-| 6 | 2x6 exterior | 10'-2" | outside, Master Bath | W3 | 17 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside; blocking: cabinets and vanity top (Double vanity, 8') |
+| 6 | 2x6 exterior | 15'-6 1/2" | outside, Master Bath, Master Entry | W3 | 21 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside; blocking: cabinets and vanity top (Double vanity, 8') |
 | 7 | 2x6 exterior | 13'-2" | outside, Dining | W4, W6 | 23 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
 | 8 | 2x6 exterior | 19'-0" | outside, Bedroom 1, Bath 1 | W11, W12 | 28 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
 | 9 | 2x6 exterior | 11'-3 1/2" | Dining, Covered Patio | W7, W8 | 22 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
 | 10 | 2x6 exterior | 11'-3 1/2" | Covered Patio, Bedroom 1 | — | 14 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
 | 11 | 2x6 exterior | 19'-10" | Covered Patio, Living | W9, W10, D2 | 31 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 12 | 2x6 exterior | 30'-11" | outside, Garage | D4, D5 | 31 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 13 | 2x6 exterior | 4'-11" | outside, Garage | D3 | 12 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 14 | 2x6 exterior | 5'-6" | Closet (Bedroom 3), outside | — | 10 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 15 | 2x6 exterior | 8'-0" | Bedroom 3, outside | — | 11 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 16 | 2x6 exterior | 46'-7 1/2" | Pantry, Front Porch, Office, Bedroom 3 | W15, W16, W17, D1 | 55 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 17 | 2x6 exterior | 16'-4 1/2" | Garage, Front Porch, outside | — | 18 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 18 | 2x6 exterior | 2'-11 1/2" | outside, Garage | — | 8 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 19 | 2x6 exterior | 14'-6" | Garage, outside | W18 | 20 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 20 | 2x6 exterior | 15'-1 1/2" | Garage, outside | W19, W20 | 25 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
-| 21 | 2x4 partition | 12'-3 1/2" | Master Bath, Master Bed | D9 | 18 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1) |
-| 22 | 2x4 partition | 48'-2 1/2" | Kitchen, Mud Room | D7, O1, O2, MF-K | 51 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); recessed manifold cabinet MF-K (R-1): framed opening, see the recess schedule; blocking: grab bars and paper holder (ADA toilet), cabinets and vanity top (Wall cabinets and counter, left wall) |
-| 23 | 2x4 partition | 15'-8 1/2" | Bedroom 1, Bath 1, Closet (Bedroom 2) | D19 | 20 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 5' x 3'-4") |
-| 24 | 2x4 partition | 2'-8" | Master Bath | — | 8 | — |
-| 25 | 2x4 partition | 5'-1 1/2" | Bath 1, Closet (Bedroom 2) | — | 9 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 5' x 3'-4") |
-| 26 | 2x4 partition | 36'-5" | Living, Bedroom Hall, Office, Bedroom 3 | O3, MF-3, MF-4 | 37 | recessed manifold cabinet MF-3, MF-4 (R-1): framed opening, see the recess schedule |
-| 27 | 2x4 partition | 1'-4 1/2" | Master Bed | — | 7 | — |
-| 28 | 2x4 partition | 5'-6" | Master Bed, Master Hall | D8 | 13 | — |
-| 29 | 2x6 plate, staggered 2x4 studs | 7'-2 1/2" | Master Bed, Laundry | — | 13 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry |
-| 30 | 2x6 plate, staggered 2x4 studs | 4'-2" | Laundry | — | 10 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry |
+| 12 | 2x6 exterior | 5'-6" | Closet (Bedroom 3), outside | — | 10 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 13 | 2x6 exterior | 8'-0" | Bedroom 3, outside | — | 11 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 14 | 2x6 exterior | 46'-7 1/2" | Pantry, Front Porch, Office, Bedroom 3 | W15, W16, W17, D1 | 55 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 15 | 2x6 exterior | 16'-4 1/2" | Garage, Front Porch, outside | — | 18 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 16 | 2x6 exterior | 2'-11 1/2" | outside, Garage | — | 8 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 17 | 2x6 exterior | 14'-6" | Garage, outside | W18, D3 | 23 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 18 | 2x6 exterior | 15'-1 1/2" | Garage, outside | W19, W20 | 25 | PT bottom plate on the slab, sill gasket, 1/2" anchor bolts at 6' o.c. and 12" from ends; ZIP R-12 outside |
+| 19 | 2x4 partition | 12'-3 1/2" | Master Bath, Master Entry | D9B | 18 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1) |
+| 20 | 2x4 partition | 12'-3 1/2" | Master Entry, Master Bed | D9 | 18 | — |
+| 21 | 2x4 partition | 48'-2 1/2" | Kitchen, Mud Room | D7, O1, O2, MF-K | 51 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); recessed manifold cabinet MF-K (R-1): framed opening, see the recess schedule; blocking: grab bars and paper holder (ADA toilet), cabinets and vanity top (Wall cabinets and counter, left wall) |
+| 22 | 2x4 partition | 15'-8 1/2" | Bedroom 1, Bath 1, Closet (Bedroom 2) | D19 | 20 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 5' x 3'-4") |
+| 23 | 2x4 partition | 2'-8" | Master Bath | — | 8 | — |
+| 24 | 2x4 partition | 5'-1 1/2" | Bath 1, Closet (Bedroom 2) | — | 9 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 5' x 3'-4") |
+| 25 | 2x4 partition | 36'-5" | Living, Bedroom Hall, Office, Bedroom 3 | O3, MF-3, MF-4 | 37 | recessed manifold cabinet MF-3, MF-4 (R-1): framed opening, see the recess schedule |
+| 26 | 2x4 partition | 1'-4 1/2" | Master Bed, Laundry | — | 7 | — |
+| 27 | 2x4 partition | 5'-6" | Master Bed, Master Hall | D8 | 13 | — |
+| 28 | 2x6 plate, staggered 2x4 studs | 12'-1 1/2" | Master Bath, Laundry, Master Closet | D11 | 18 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry; the pocket door D11 needs a 2x6 pocket frame here; blocking: cabinets and vanity top (Folding counter and cabinets, 5'-6") |
+| 29 | 2x6 plate, staggered 2x4 studs | 5'-1" | Master Entry, Laundry | — | 11 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry |
+| 30 | 2x6 plate, staggered 2x4 studs | 7'-2 1/2" | Master Bed, Laundry | — | 13 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry |
 | 31 | 2x6 plate, staggered 2x4 studs | 12'-5" | Laundry, Master Hall, Powder | — | 18 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry; blocking: washer box (Washer (curved front loading)) |
 | 32 | 2x4 partition | 4'-0" | Master Bath | — | 8 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 4' x 6' (glass door)) |
 | 33 | 2x4 partition | 13'-1 1/2" | Bedroom 1, Bedroom Hall, Bedroom 1 Closet | D17, D18 | 19 | — |
 | 34 | 2x4 partition | 20'-9" | Bedroom Hall, Bedroom 2, Bath 2 | D21, D22 | 27 | blocking: cabinets and vanity top (Double vanity, 8') |
 | 35 | 2x4 partition | 14'-2" | Bedroom 1 Closet, Bedroom 2, Closet (Bedroom 2) | D20 | 19 | — |
 | 36 | 2x4 partition | 5'-6" | Master Hall, Powder | — | 10 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1) |
-| 37 | 2x6 plate, staggered 2x4 studs | 2'-1/2" | Laundry | — | 8 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry; blocking: cabinets and vanity top (Laundry cabinets / counter) |
-| 38 | 2x6 plate, staggered 2x4 studs | 8'-0" | Laundry, Master Closet | D11 | 13 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry; the pocket door D11 needs a 2x6 pocket frame here |
-| 39 | 2x4 partition | 10'-3" | Master Bath, Master Closet | D10 | 17 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 4' x 6' (glass door)) |
-| 40 | 2x4 partition | 5'-6" | Powder, Mud Room | D13 | 13 | — |
-| 41 | 2x6 plate, staggered 2x4 studs | 8'-4 1/2" | Laundry, Mud Room | D12 | 17 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry |
-| 42 | 2x4 partition | 6'-7" | Master Closet, Mud Room, Garage | — | 10 | garage separation: 5/8" Type X on the garage side, seal penetrations |
-| 43 | 2x4 partition | 10'-3" | Master Closet, Garage | — | 13 | garage separation: 5/8" Type X on the garage side, seal penetrations |
-| 44 | 2x4 partition | 14'-2" | Bedroom 2, Bath 2 | — | 16 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars and valve (Standard tub 1 [66W]) |
-| 45 | 2x4 partition | 5'-8" | Garage, Mud Room | — | 10 | garage separation: 5/8" Type X on the garage side, seal penetrations |
-| 46 | 2x4 partition | 9'-1" | Mud Room, Garage | — | 12 | garage separation: 5/8" Type X on the garage side, seal penetrations |
-| 47 | 2x4 partition | 18'-6" | Bath 2, Bedroom 3, Closet (Bedroom 3) | D23 | 22 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars and paper holder (ADA toilet), grab bars and valve (Standard tub 1 [66W]) |
-| 48 | 2x4 partition | 5'-0" | Bedroom 3, Closet (Bedroom 3) | D24 | 12 | — |
-| 49 | 2x4 partition | 5'-1" | Mud Room, Garage | D6 | 12 | garage separation: 5/8" Type X on the garage side, seal penetrations |
-| 50 | 2x4 partition | 3'-7" | Kitchen, Coat Closet | — | 8 | — |
-| 51 | 2x4 partition | 10'-9 1/2" | Coat Closet, Entry, Pantry | D15, MF-5 | 18 | recessed manifold cabinet MF-5 (R-1): framed opening, see the recess schedule |
-| 52 | 2x4 partition | 10'-9 1/2" | Entry, Office | D16 | 16 | — |
-| 53 | 2x4 partition | 2'-0" | Kitchen | — | 7 | — |
-| 54 | 2x4 partition | 12'-9 1/2" | Living, Office | — | 15 | — |
-| 55 | 2x4 partition | 7'-8" | Kitchen, Mechanical, Pantry | — | 11 | blocking: cabinets and vanity top (Counter, front wall) |
-| 56 | 2x4 partition | 8'-1" | Mechanical, Pantry | — | 12 | — |
-| 57 | 2x4 partition | 2'-0" | Pantry | — | 7 | — |
+| 37 | 2x4 partition | 10'-4" | Master Bath, Master Closet | D10 | 17 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars, valve and bench (Shower 4' x 6' (glass door)) |
+| 38 | 2x4 partition | 5'-6" | Powder, Mud Room | D13 | 13 | — |
+| 39 | 2x4 partition | 3'-10 1/2" | Master Closet, Mud Room | — | 8 | — |
+| 40 | 2x6 plate, staggered 2x4 studs | 13'-8" | Laundry, Mud Room | D12 | 22 | sound wall: 2x6 plates, 2x4 studs alternating faces at 12" o.c. (24" o.c. each face), R-15 batt woven between, no stud touches both faces; grown 2" into the laundry |
+| 41 | 2x4 partition | 3'-0" | Garage, Mud Room | — | 8 | garage separation: 5/8" Type X on the garage side, seal penetrations |
+| 42 | 2x4 partition | 15'-7 1/2" | Master Closet, Garage, Mud Room | — | 17 | garage separation: 5/8" Type X on the garage side, seal penetrations |
+| 43 | 2x4 partition | 14'-2" | Bedroom 2, Bath 2 | — | 16 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars and valve (Standard tub 1 [66W]) |
+| 44 | 2x4 partition | 5'-8" | Garage, Mud Room | — | 10 | garage separation: 5/8" Type X on the garage side, seal penetrations |
+| 45 | 2x4 partition | 9'-1" | Mud Room, Garage | — | 12 | garage separation: 5/8" Type X on the garage side, seal penetrations |
+| 46 | 2x4 partition | 18'-6" | Bath 2, Bedroom 3, Closet (Bedroom 3) | D23 | 22 | plumbing wall, 2x4 (owner): 3" drains and vents bored through plates get a steel strap across the cut (IRC R602.6.1); blocking: grab bars and paper holder (ADA toilet), grab bars and valve (Standard tub 1 [66W]) |
+| 47 | 2x4 partition | 5'-0" | Bedroom 3, Closet (Bedroom 3) | D24 | 12 | — |
+| 48 | 2x4 partition | 5'-1" | Mud Room, Garage | D6 | 12 | garage separation: 5/8" Type X on the garage side, seal penetrations |
+| 49 | 2x4 partition | 3'-7" | Kitchen, Coat Closet | — | 8 | — |
+| 50 | 2x4 partition | 10'-9 1/2" | Coat Closet, Entry, Pantry | D15, MF-5 | 18 | recessed manifold cabinet MF-5 (R-1): framed opening, see the recess schedule |
+| 51 | 2x4 partition | 10'-9 1/2" | Entry, Office | D16 | 16 | — |
+| 52 | 2x4 partition | 2'-0" | Kitchen | — | 7 | — |
+| 53 | 2x4 partition | 12'-9 1/2" | Living, Office | — | 15 | — |
+| 54 | 2x4 partition | 7'-8" | Kitchen, Mechanical, Pantry | — | 11 | blocking: cabinets and vanity top (Counter, front wall) |
+| 55 | 2x4 partition | 8'-1" | Mechanical, Pantry | — | 12 | — |
+| 56 | 2x4 partition | 2'-0" | Pantry | — | 7 | — |
 
 ### Door schedule
 
@@ -161,13 +161,14 @@ Wall types, rough openings, headers, blocking and the roof truss layout. Walls n
 |---|---|---|---|---|---|---|
 | D1 | Front entry | exterior entry door | 3'-0" x 8'-0" | 3'-2" x 8'-2 1/2" | 2-2x8 + 1/2" ply, 1 jack each end | Entry / Front Porch |
 | D2 | Patio French doors | French door pair | 6'-0" x 8'-0" | 6'-2" x 8'-2 1/2" | 3-1/2" x 7-1/4" LVL (2-ply 1-3/4"), 2 jacks each end | Living / Covered Patio |
-| D3 | Garage service door | exterior door | 3'-0" x 6'-8" | 3'-2" x 6'-10 1/2" | 2-2x8 + 1/2" ply, 1 jack each end | Garage / outside |
+| D3 | Garage service door (front wall, owner 2026-12-28) | exterior door | 3'-0" x 6'-8" | 3'-2" x 6'-10 1/2" | 2-2x8 + 1/2" ply, 1 jack each end | Garage / outside |
 | D4 | Garage door 1 | overhead garage door | 9'-0" x 8'-0" | 9'-0" x 8'-0" (door maker's RO) | 5-1/4" x 7-1/4" LVL (3-ply), 2 jacks each end; engineer to confirm | Garage / outside |
 | D5 | Garage door 2 | overhead garage door | 9'-0" x 8'-0" | 9'-0" x 8'-0" (door maker's RO) | 5-1/4" x 7-1/4" LVL (3-ply), 2 jacks each end; engineer to confirm | Garage / outside |
 | D6 | Garage to mud room | 20-min fire-rated, self-closing | 3'-0" x 6'-8" | 3'-2" x 6'-10 1/2" | flat 2x4, cripples at 16" (non-bearing) | Garage / Mud Room |
 | D7 | Mechanical (from garage) | door pair | 5'-0" x 6'-8" | 5'-2" x 6'-10 1/2" | flat 2x4, cripples at 16" (non-bearing) | Garage / Mechanical |
 | D8 | Master bedroom | swing door | 3'-0" x 6'-8" | 3'-2" x 6'-10 1/2" | flat 2x4, cripples at 16" (non-bearing) | Master Hall / Master Bed |
-| D9 | Master bed to bath | cased opening | 3'-0" x 6'-8" | 3'-0" x 6'-8" cased | flat 2x4, cripples at 16" (non-bearing) | Master Bed / Master Bath |
+| D9 | Master bed to master entry | cased opening | 3'-0" x 6'-8" | 3'-0" x 6'-8" cased | flat 2x4, cripples at 16" (non-bearing) | Master Bed / Master Entry |
+| D9B | Master entry to bath | cased opening | 3'-0" x 6'-8" | 3'-0" x 6'-8" cased | flat 2x4, cripples at 16" (non-bearing) | Master Entry / Master Bath |
 | D10 | Master bath to closet | cased opening | 2'-6" x 6'-8" | 2'-6" x 6'-8" cased | flat 2x4, cripples at 16" (non-bearing) | Master Bath / Master Closet |
 | D11 | Master closet to laundry | pocket door | 2'-6" x 6'-8" | 5'-1" x 6'-10 1/2" (pocket frame) | flat 2x4, cripples at 16" (non-bearing) | Master Closet / Laundry |
 | D12 | Laundry | swing door | 2'-8" x 6'-8" | 2'-10" x 6'-10 1/2" | flat 2x4, cripples at 16" (non-bearing) | Mud Room / Laundry |
@@ -220,23 +221,21 @@ Exterior walls only. ZIP R-12 bracing counts as Method WSP: full-height panels 4
 | wall 1 | Master Bed | 5'-6 1/2" | 5'-6 1/2" | 5'-6 1/2" | OK |
 | wall 2 | Master Bed | 5'-6 1/2" | 5'-6 1/2" | 5'-6 1/2" | OK |
 | wall 3 | Master Bed | 14'-1" | 7'-0" | 7'-0" | OK; piers under 4' (1'-1/2", 1'-1/2") don't count |
-| wall 4 | Master Bath, Master Closet | 32'-1/2" | 32'-1/2" | 32'-1/2" | OK |
+| wall 4 | Master Bath, Garage | 62'-6" | 36'-0", 4'-5" | 40'-4 1/2" | OK; piers under 4' (3'-10 1/2") don't count; garage doors: portal frame (Method PFH/ABW) or engineered shear wall at the door piers |
 | wall 5 | Bath 1, Bedroom 2, Bath 2 | 40'-8" | 17'-9", 5'-0", 12'-11" | 35'-8" | OK |
-| wall 6 | Master Bath | 10'-2" | none | 0" | FAILS as WSP: no full-height panel 4' long between the openings (piers 2'-11", 2'-9"); engineered shear wall (215 plf, force transfer around openings) or portal frames |
+| wall 6 | Master Bath, Master Entry | 15'-6 1/2" | 8'-1 1/2" | 8'-1 1/2" | OK; piers under 4' (2'-11") don't count |
 | wall 7 | Dining | 13'-2" | 5'-2" | 5'-2" | OK; piers under 4' (1'-1", 1'-11") don't count |
 | wall 8 | Bedroom 1, Bath 1 | 19'-0" | 5'-1 1/2", 6'-11" | 12'-0" | OK; piers under 4' (1'-11 1/2") don't count |
 | wall 9 | Dining, Covered Patio | 11'-3 1/2" | none | 0" | FAILS as WSP: no full-height panel 4' long between the openings (piers 1'-1", 2'-6", 2'-8 1/2"); engineered shear wall (215 plf, force transfer around openings) or portal frames |
 | wall 10 | Covered Patio, Bedroom 1 | 11'-3 1/2" | 11'-3 1/2" | 11'-3 1/2" | OK |
 | wall 11 | Covered Patio, Living | 19'-10" | none | 0" | FAILS as WSP: no full-height panel 4' long between the openings (piers 2'-0", 2'-4 1/2", 2'-4", 2'-2"); engineered shear wall (215 plf, force transfer around openings) or portal frames |
-| wall 12 | Garage | 30'-11" | 4'-5", 4'-5" | 8'-9 1/2" | OK; piers under 4' (3'-10 1/2") don't count; garage doors: portal frame (Method PFH/ABW) or engineered shear wall at the door piers |
-| wall 13 | Garage | 4'-11" | none | 0" | FAILS as WSP: no full-height panel 4' long between the openings (piers 10", 11 1/2"); engineered shear wall (215 plf, force transfer around openings) or portal frames |
-| wall 14 | Closet (Bedroom 3) | 5'-6" | 5'-6" | 5'-6" | OK |
-| wall 15 | Bedroom 3 | 8'-0" | 8'-0" | 8'-0" | OK |
-| wall 16 | Pantry, Front Porch, Office, Bedroom 3 | 46'-7 1/2" | 4'-0", 6'-11 1/2", 7'-6", 8'-7", 4'-1/2" | 31'-1 1/2" | OK |
-| wall 17 | Garage, Front Porch | 16'-4 1/2" | 16'-4 1/2" | 16'-4 1/2" | OK |
-| wall 18 | Garage | 2'-11 1/2" | none | 0" | short jog: braced with the line it joins |
-| wall 19 | Garage | 14'-6" | 8'-10" | 8'-10" | OK; piers under 4' (3'-2") don't count |
-| wall 20 | Garage | 15'-1 1/2" | none | 0" | FAILS as WSP: no full-height panel 4' long between the openings (piers 3'-4 1/2", 3'-4 1/2", 3'-4 1/2"); engineered shear wall (215 plf, force transfer around openings) or portal frames |
+| wall 12 | Closet (Bedroom 3) | 5'-6" | 5'-6" | 5'-6" | OK |
+| wall 13 | Bedroom 3 | 8'-0" | 8'-0" | 8'-0" | OK |
+| wall 14 | Pantry, Front Porch, Office, Bedroom 3 | 46'-7 1/2" | 4'-0", 6'-11 1/2", 7'-6", 8'-7", 4'-1/2" | 31'-1 1/2" | OK |
+| wall 15 | Garage, Front Porch | 16'-4 1/2" | 16'-4 1/2" | 16'-4 1/2" | OK |
+| wall 16 | Garage | 2'-11 1/2" | none | 0" | short jog: braced with the line it joins |
+| wall 17 | Garage | 14'-6" | 4'-2 1/2" | 4'-2 1/2" | OK; piers under 4' (1'-6", 3'-2") don't count |
+| wall 18 | Garage | 15'-1 1/2" | none | 0" | FAILS as WSP: no full-height panel 4' long between the openings (piers 3'-4 1/2", 3'-4 1/2", 3'-4 1/2"); engineered shear wall (215 plf, force transfer around openings) or portal frames |
 
 ### Roof framing schedule
 
@@ -244,14 +243,13 @@ Draft truss layout from A-2 (see the 3D model's roof trusses layer). Stations ar
 
 | Mark | Roof | Type | Span | Pitch | Peak above slab | Count | Where |
 |---|---|---|---|---|---|---|---|
-| A1 | Main roof (full length) | hip set, stepped flat tops | 48'-8" | 6:12 | 10'-4" to 21'-4" | 19 | X 5.4 to 77.4 |
-| A2 | Main roof (full length) | common | 48'-8" | 6:12 | 22'-4" | 8 | X 29.4 to 43.4 |
-| A3 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 22'-4" | 7 | X 45.4 to 57.4 |
-| A4 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 22'-2 1/2" | 1 | X 59.4 to 59.4 |
-| A5 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 21'-2 1/2" | 1 | X 61.4 to 61.4 |
-| A6 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 20'-2 1/2" | 1 | X 63.4 to 63.4 |
-| A7 | Main roof (full length) | hip set, stepped flat tops, tall end | 40'-8" | 6:12 | 11'-2 1/2" to 12'-2 1/2" | 2 | X 79.4 to 81.4 |
-| A8 | Main roof (full length) | hip set, stepped flat tops | 40'-8" | 6:12 | 10'-2 1/2" | 1 | X 83.4 to 83.4 |
+| A1 | Main roof (full length) | hip set, stepped flat tops | 48'-8" | 6:12 | 10'-4" to 21'-4" | 19 | X 0.3 to 76.3 |
+| A2 | Main roof (full length) | common | 48'-8" | 6:12 | 22'-4" | 10 | X 24.3 to 42.3 |
+| A3 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 22'-4" | 8 | X 44.3 to 58.3 |
+| A4 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 21'-9" | 1 | X 60.3 to 60.3 |
+| A5 | Main roof (full length) | scissor, 4:12 bottom chord (vault), tall end | 37'-4" | 6:12 / 4:12 | 20'-9" | 1 | X 62.3 to 62.3 |
+| A6 | Main roof (full length) | hip set, stepped flat tops, tall end | 40'-8" | 6:12 | 10'-9" to 12'-9" | 3 | X 78.3 to 82.3 |
+| A7 | Main roof (full length) | hip set, stepped flat tops | 40'-8" | 6:12 | 10'-2 1/2" | 1 | X 83.4 to 83.4 |
 | G2 | Garage hip | 2-ply girder G2 across the garage, carries the main trusses' north ends | 30'-9" | 6:12 | 17'-1" | 1 | Y 53.7 to 53.7 |
 | W1 | Garage hip | hip set, stepped flat tops | 30'-9" | 6:12 | 10'-2 1/2" to 16'-1" | 7 | Y 55.7 to 67.5 |
 | E1 | Garage front bump-out (hip) | hip set, stepped flat tops | 15'-9 1/2" | 6:12 | 10'-2 1/2" to 11'-4 1/2" | 3 | Y 67.7 to 70.0 |
@@ -265,10 +263,10 @@ R-1's manifold cabinets that sit in the 2x4 partitions. MF-1, MF-2 and MF-G are 
 
 | Cabinet | Room | Wall | Cabinet | Rough opening | Framing | Conflicts |
 |---|---|---|---|---|---|---|
-| MF-K | Mud Room | wall 22 | 2'-9" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 2'-9 1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R17 (mud room, 16") is in the leader bay under the cabinet; E-1 R20 (kitchen, 44") is inside the rough opening; cabinets and vanity top blocking (Wall cabinets and counter, left wall) crosses the recess: stop it at the kings |
-| MF-3 | Bedroom Hall | wall 26 | 4'-3" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 4'-3 1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R42 (bedroom hall, 24") is in the leader bay under the cabinet; E-1 R48 (living, 16") is in the leader bay under the cabinet; E-1 S17 (living, 48") is inside the rough opening or its header (clear at 53" and up); E-1 S21 (bedroom hall, 48") is inside the rough opening or its header (clear at 53" and up); the fireplace insert is 1'-6 1/2" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual) |
-| MF-4 | Bedroom Hall | wall 26 | 3'-3" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 3'-3 1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R49 (living, 16") is in the leader bay under the cabinet |
-| MF-5 | Pantry | wall 51 | 4'-0" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 4'-1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R35 (pantry, 44") is inside the rough opening; E-1 R56 (entry, 16") is in the leader bay under the cabinet |
+| MF-K | Mud Room | wall 21 | 2'-9" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 2'-9 1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R17 (mud room, 16") is in the leader bay under the cabinet; E-1 R20 (kitchen, 44") is inside the rough opening; cabinets and vanity top blocking (Wall cabinets and counter, left wall) crosses the recess: stop it at the kings |
+| MF-3 | Bedroom Hall | wall 25 | 4'-3" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 4'-3 1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R42 (bedroom hall, 24") is in the leader bay under the cabinet; E-1 R48 (living, 16") is in the leader bay under the cabinet; E-1 S17 (living, 48") is inside the rough opening or its header (clear at 53" and up); E-1 S21 (bedroom hall, 48") is inside the rough opening or its header (clear at 53" and up); the fireplace insert is 1'-6 1/2" off the other face: keep the cabinet and its tubing out of the insert's clearances and chase (its manual) |
+| MF-4 | Bedroom Hall | wall 25 | 3'-3" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 3'-3 1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R49 (living, 16") is in the leader bay under the cabinet |
+| MF-5 | Pantry | wall 50 | 4'-0" wide x 1'-7" tall, bottom at 2'-6" (R-1) | 4'-1/2" wide x 1'-7 1/2" tall, 2'-5 1/2" to 4'-1 1/2" above the slab | kings, flat 2x4 header and sill, open leader bay | E-1 R35 (pantry, 44") is inside the rough opening; E-1 R56 (entry, 16") is in the leader bay under the cabinet |
 
 ### Blocking schedule
 
@@ -280,19 +278,19 @@ R-1's manifold cabinets that sit in the 2x4 partitions. MF-1, MF-2 and MF-G are 
 | wall 5 | Bath 1 | Shower 5' x 3'-4" | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
 | wall 5 | Bath 2 | Standard tub 1 [66W] | Grab bars and valve | 2x8 at 33"-36" AFF along the tub and at the valve end |
 | wall 6 | Master Bath | Double vanity, 8' | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
-| wall 22 | Powder | ADA toilet | Grab bars and paper holder | 2x8 flat between studs, 33"-36" AFF, plus 2x6 at 24" for the paper holder |
-| wall 22 | Kitchen | Wall cabinets and counter, left wall | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
-| wall 23 | Bath 1 | Shower 5' x 3'-4" | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
-| wall 25 | Bath 1 | Shower 5' x 3'-4" | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
+| wall 21 | Powder | ADA toilet | Grab bars and paper holder | 2x8 flat between studs, 33"-36" AFF, plus 2x6 at 24" for the paper holder |
+| wall 21 | Kitchen | Wall cabinets and counter, left wall | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
+| wall 22 | Bath 1 | Shower 5' x 3'-4" | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
+| wall 24 | Bath 1 | Shower 5' x 3'-4" | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
+| wall 28 | Laundry | Folding counter and cabinets, 5'-6" | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
 | wall 31 | Laundry | Washer (curved front loading) | Washer box | 2x6 at 36"-48" AFF for the recessed washer box |
 | wall 32 | Master Bath | Shower 4' x 6' (glass door) | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
 | wall 34 | Bath 2 | Double vanity, 8' | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
-| wall 37 | Laundry | Laundry cabinets / counter | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
-| wall 39 | Master Bath | Shower 4' x 6' (glass door) | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
-| wall 44 | Bath 2 | Standard tub 1 [66W] | Grab bars and valve | 2x8 at 33"-36" AFF along the tub and at the valve end |
-| wall 47 | Bath 2 | ADA toilet | Grab bars and paper holder | 2x8 flat between studs, 33"-36" AFF, plus 2x6 at 24" for the paper holder |
-| wall 47 | Bath 2 | Standard tub 1 [66W] | Grab bars and valve | 2x8 at 33"-36" AFF along the tub and at the valve end |
-| wall 55 | Kitchen | Counter, front wall | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
+| wall 37 | Master Bath | Shower 4' x 6' (glass door) | Grab bars, valve and bench | 2x8 at 33"-36" and 2x6 at 48" AFF on every wet wall; valve blocking per the valve |
+| wall 43 | Bath 2 | Standard tub 1 [66W] | Grab bars and valve | 2x8 at 33"-36" AFF along the tub and at the valve end |
+| wall 46 | Bath 2 | ADA toilet | Grab bars and paper holder | 2x8 flat between studs, 33"-36" AFF, plus 2x6 at 24" for the paper holder |
+| wall 46 | Bath 2 | Standard tub 1 [66W] | Grab bars and valve | 2x8 at 33"-36" AFF along the tub and at the valve end |
+| wall 54 | Kitchen | Counter, front wall | Cabinets and vanity top | 2x6 at 34" AFF for the top or counter, 2x6 at 84" for wall cabinets or a mirror |
 
 ### Lumber, sheathing and drywall
 
@@ -300,19 +298,19 @@ Rough-order quantities from the wall data, for pricing. The framer takes off the
 
 | Item | Quantity | Basis | Notes |
 |---|---|---|---|
-| Exterior wall, 2x6 | 328 lf | 443 studs 2x6 104-5/8" precut (9'-1 1/8" plate) | PT 2x6 bottom plate + double top plate |
-| Partitions, 2x4 | 333 lf | 477 studs 2x4 precut | PT bottom plate on slab |
-| Laundry sound walls | 42 lf | 79 studs 2x4 precut on 2x6 plates | R-15 batt woven between the faces |
-| Plates | 2x6: 1,109 lf · 2x4: 998 lf | one bottom, two top | buy 16' lengths: 77 x 2x6, 69 x 2x4 (10% waste) |
+| Exterior wall, 2x6 | 328 lf | 431 studs 2x6 104-5/8" precut (9'-1 1/8" plate) | PT 2x6 bottom plate + double top plate |
+| Partitions, 2x4 | 351 lf | 505 studs 2x4 precut | PT bottom plate on slab |
+| Laundry sound walls | 51 lf | 82 studs 2x4 precut on 2x6 plates | R-15 batt woven between the faces |
+| Plates | 2x6: 1,134 lf · 2x4: 1,052 lf | one bottom, two top | buy 16' lengths: 78 x 2x6, 73 x 2x4 (10% waste) |
 | Wall sheathing | 101 sheets ZIP System R-12 4x8 | exterior walls incl. garage, rim to top plate, 10% waste | no housewrap: tape every seam with ZIP tape; 0.131" x 4" nails; 1x4 furring over it for the siding |
 | Blocking | 80 lf of bands | 19 bands (blocking schedule) | 2x6 to 2x10 offcuts |
-| Roof trusses | 55 trusses | roof framing schedule below | priced by the truss maker from their layout |
+| Roof trusses | 58 trusses | roof framing schedule below | priced by the truss maker from their layout |
 | Patio and porch rafters | 45 rafters | 2x10 patio, 2x8 porch, at 24" o.c. | plus beams, ledger and hangers |
-| Drywall, walls | 7,734 sf · 178 sheets 1/2" 4x12 | house walls, both faces of partitions, less openings |  |
-| Drywall, ceilings | 2,990 sf · 69 sheets 5/8" ceiling board 4x12 | flat 2,437 sf + living room vault 553 sf (4:12) | trusses at 24" o.c.: 5/8" board |
-| Drywall, garage | 1,272 sf · 30 sheets 5/8" Type X 4x12 | walls to the house and the ceiling | tape and seal for the house separation |
+| Drywall, walls | 7,928 sf · 182 sheets 1/2" 4x12 | house walls, both faces of partitions, less openings |  |
+| Drywall, ceilings | 3,141 sf · 72 sheets 5/8" ceiling board 4x12 | flat 2,588 sf + living room vault 553 sf (4:12) | trusses at 24" o.c.: 5/8" board |
+| Drywall, garage | 1,867 sf · 43 sheets 5/8" Type X 4x12 | walls to the house and the ceiling | tape and seal for the house separation |
 | Tile backer | 272 sf cement board | two showers to 8', tub surround to 6' | pedestal tub needs none |
-| Studs, total | 999 pcs | kings, jacks and corners included | add 10% for blocking and waste |
+| Studs, total | 1,018 pcs | kings, jacks and corners included | add 10% for blocking and waste |
 
 ## E-1 Electrical
 
@@ -371,7 +369,7 @@ Devices, switch legs and circuits for panel P1, drawn on the walls they go in.
 | 26 | Garage + exterior receptacles, door openers | 20A | #12 | garage walls, both door openers, porch, patio, both mini-split units (210.11(C)(4) exception) | 14 |
 | 27 | Boiler, circulators, zone controls | 15A AFCI | #14 | mechanical room, the three manifold stations (MF-1 laundry, MF-2/MF-G garage, MF-3 hall) | 5 |
 | 28 | Water heater (power vent) | 15A AFCI | #14 | mechanical room | 1 |
-| 29 | Lighting A | 15A AFCI | #14 | master suite, master hall, laundry, powder, mud room (~419 W LED at design wattages) | 33 |
+| 29 | Lighting A | 15A AFCI | #14 | master suite, master hall, laundry, powder, mud room (~446 W LED at design wattages) | 35 |
 | 30 | Lighting B | 15A AFCI | #14 | kitchen, dining, pantry, mech, living, entry, coat closet, patio fan (~456 W LED at design wattages) | 35 |
 | 31 | Lighting C + alarms | 15A AFCI | #14 | office, bedroom wing, baths, closets, every smoke and CO alarm (~490 W LED at design wattages) | 36 |
 | 32 | Garage lights | 15A | #14 | garage shop lights (~108 W LED at design wattages) | 8 |
@@ -393,40 +391,40 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | mbath-fan | Master bath fans | Master Bath | S4 dimmer | L14, L15 | rocker 2 with a 60-minute timer; humidity sensing runs them anyway |  |
 | mbath-shower | Master shower and tub cans | Master Bath | S4 dimmer | L12, L13 | rocker 3 at the bath opening | wet-rated |
 | mcloset | Master closet | Master Closet | S5 occupancy-sensor switch | L16, L17 | occupancy-sensor switch at the bath opening | closet-rated fixtures, 12" from shelves (410.16) |
-| laundry | Laundry | Laundry | S6 switch | L18, L19 | switch at the laundry door, latch side |  |
-| powder-light | Powder lights | Powder | S7 switch | L20, L21 | rocker 1 at the powder door | vanity light and the fan unit's light |
-| powder-fan | Powder fan | Powder | S7 switch | L21 | rocker 2 with a 20-minute timer |  |
-| mud | Mud room cans | Mud Room | S8 3-way switch; S9 3-way switch | L22, L23, L24 | 3-way: garage door and the kitchen opening |  |
-| kit-cans | Kitchen cans | Kitchen | S10 dimmer; S11 dimmer | L26, L27, L28, L29, L30, L31, L32, L33 | 3-way dimmer: mud room opening and the master hall opening | flat 9' ceiling |
-| kit-pend | Island pendants | Kitchen | S10 dimmer | L34, L35, L36 | dimmer at the mud room opening, rocker 2 |  |
-| kit-ucl | Under-cabinet lights | Kitchen | S10 dimmer | L37, L38 | rocker 3 at the mud room opening | LED tape with a driver in the upper cabinet |
-| dining | Dining chandelier | Dining | S12 dimmer | L39 | dimmer on the dining wall at the kitchen end |  |
-| pantry | Pantry | Pantry | S13 switch | L40, L41 | switch inside the pantry opening |  |
-| mech | Mechanical room | Mechanical | S14 switch | L42 | switch inside the door |  |
-| living-cans | Living cans | Living | S15 4-way switch; S17 3-way switch; S18 dimmer | L43, L44, L45, L46, L47, L48 | 3 places: dimmer at the entry, 4-way at the patio doors, 3-way at the bedroom hall | sloped-ceiling trims under the 4:12 vault |
-| living-fan | Living fan box | Living | S15 4-way switch | L49 | rocker 2 at the patio doors; fan speed on the fan remote | downrod sized for the 4:12 vault |
-| entry | Entry light | Entry | S18 dimmer | L50 | rocker at the front door |  |
-| coat | Coat closet | Coat Closet | — | L51 | integral occupancy sensor, no switch | no wall space for a switch inside a 2 ft closet |
-| porch | Porch cans and front door lights | Front Porch | S19 switch | L78, L79, L80, L81, L82, L83 | rocker at the front door; photocell or timer optional | wet-rated, dark-sky |
-| patio-lights | Patio cans and door lights | Covered Patio | S16 switch | L84, L85, L87, L88 | own switch beside the bank at the patio doors (circuit 34) | wet-rated |
-| patio-fan | Patio fan | Covered Patio | S15 4-way switch | L86 | rocker 4 at the patio doors | wet-rated fan |
-| office | Office cans | Office | S20 dimmer | L52, L53, L54, L55 | dimmer at the office doors |  |
-| bhall | Bedroom hall cans | Bedroom Hall | S21 3-way switch; S22 3-way switch | L56, L57, L58 | 3-way: living end and bedroom 3 end |  |
-| bed1-light | Bedroom 1 light | Bedroom 1 | S23 switch | L59 | rocker 1 at the bedroom door (light kit on the fan) |  |
-| bed1-fan | Bedroom 1 fan | Bedroom 1 | S23 switch | L59 | rocker 2 at the bedroom door | fan-rated box |
-| bed1-closet | Bedroom 1 closet | Bedroom 1 Closet | — | L60 | integral occupancy sensor, no switch | closet-rated, 12" from shelves (410.16) |
-| bed2-light | Bedroom 2 light | Bedroom 2 | S25 switch | L64 | rocker 1 at the bedroom door (light kit on the fan) |  |
-| bed2-fan | Bedroom 2 fan | Bedroom 2 | S25 switch | L64 | rocker 2 at the bedroom door | fan-rated box |
-| bed2-closet | Bedroom 2 closet | Closet (Bedroom 2) | — | L65 | integral occupancy sensor, no switch | closet-rated, 12" from shelves (410.16) |
-| bed3-light | Bedroom 3 light | Bedroom 3 | S27 switch | L70 | rocker 1 at the bedroom door (light kit on the fan) |  |
-| bed3-fan | Bedroom 3 fan | Bedroom 3 | S27 switch | L70 | rocker 2 at the bedroom door | fan-rated box |
-| bed3-closet | Bedroom 3 closet | Closet (Bedroom 3) | — | L71 | integral occupancy sensor, no switch | closet-rated, 12" from shelves (410.16) |
-| bath1-light | Bath 1 lights | Bath 1 | S24 switch | L61, L62, L63 | rocker 1 at the bath door | vanity light, shower can and the fan unit's light |
-| bath1-fan | Bath 1 fan | Bath 1 | S24 switch | L62 | rocker 2 with a 60-minute timer |  |
-| bath2-light | Bath 2 lights | Bath 2 | S26 switch | L66, L67, L68, L69 | rocker 1 at the bath door | vanity lights, tub can and the fan unit's light |
-| bath2-fan | Bath 2 fan | Bath 2 | S26 switch | L68 | rocker 2 with a 60-minute timer |  |
-| garage | Garage lights | Garage | S28 3-way switch; S29 3-way switch | L72, L73, L74, L75, L76, L77 | 3-way: service door and mud room door |  |
-| garage-ext | Garage door and service door lights | Outside | S30 switch | L89, L90, L91, L92 | own switch beside the garage 3-way at the mud room door (circuit 34); photocell optional | dark-sky |
+| laundry | Laundry | Laundry | S6 switch | L18, L19, L20 | switch at the laundry door, latch side |  |
+| powder-light | Powder lights | Powder | S7 switch | L21, L22 | rocker 1 at the powder door | vanity light and the fan unit's light |
+| powder-fan | Powder fan | Powder | S7 switch | L22 | rocker 2 with a 20-minute timer |  |
+| mud | Mud room cans | Mud Room | S8 3-way switch; S9 3-way switch | L23, L24, L25, L26 | 3-way: garage door and the kitchen opening |  |
+| kit-cans | Kitchen cans | Kitchen | S10 dimmer; S11 dimmer | L28, L29, L30, L31, L32, L33, L34, L35 | 3-way dimmer: mud room opening and the master hall opening | flat 9' ceiling |
+| kit-pend | Island pendants | Kitchen | S10 dimmer | L36, L37, L38 | dimmer at the mud room opening, rocker 2 |  |
+| kit-ucl | Under-cabinet lights | Kitchen | S10 dimmer | L39, L40 | rocker 3 at the mud room opening | LED tape with a driver in the upper cabinet |
+| dining | Dining chandelier | Dining | S12 dimmer | L41 | dimmer on the dining wall at the kitchen end |  |
+| pantry | Pantry | Pantry | S13 switch | L42, L43 | switch inside the pantry opening |  |
+| mech | Mechanical room | Mechanical | S14 switch | L44 | switch inside the door |  |
+| living-cans | Living cans | Living | S15 4-way switch; S17 3-way switch; S18 dimmer | L45, L46, L47, L48, L49, L50 | 3 places: dimmer at the entry, 4-way at the patio doors, 3-way at the bedroom hall | sloped-ceiling trims under the 4:12 vault |
+| living-fan | Living fan box | Living | S15 4-way switch | L51 | rocker 2 at the patio doors; fan speed on the fan remote | downrod sized for the 4:12 vault |
+| entry | Entry light | Entry | S18 dimmer | L52 | rocker at the front door |  |
+| coat | Coat closet | Coat Closet | — | L53 | integral occupancy sensor, no switch | no wall space for a switch inside a 2 ft closet |
+| porch | Porch cans and front door lights | Front Porch | S19 switch | L80, L81, L82, L83, L84, L85 | rocker at the front door; photocell or timer optional | wet-rated, dark-sky |
+| patio-lights | Patio cans and door lights | Covered Patio | S16 switch | L86, L87, L89, L90 | own switch beside the bank at the patio doors (circuit 34) | wet-rated |
+| patio-fan | Patio fan | Covered Patio | S15 4-way switch | L88 | rocker 4 at the patio doors | wet-rated fan |
+| office | Office cans | Office | S20 dimmer | L54, L55, L56, L57 | dimmer at the office doors |  |
+| bhall | Bedroom hall cans | Bedroom Hall | S21 3-way switch; S22 3-way switch | L58, L59, L60 | 3-way: living end and bedroom 3 end |  |
+| bed1-light | Bedroom 1 light | Bedroom 1 | S23 switch | L61 | rocker 1 at the bedroom door (light kit on the fan) |  |
+| bed1-fan | Bedroom 1 fan | Bedroom 1 | S23 switch | L61 | rocker 2 at the bedroom door | fan-rated box |
+| bed1-closet | Bedroom 1 closet | Bedroom 1 Closet | — | L62 | integral occupancy sensor, no switch | closet-rated, 12" from shelves (410.16) |
+| bed2-light | Bedroom 2 light | Bedroom 2 | S25 switch | L66 | rocker 1 at the bedroom door (light kit on the fan) |  |
+| bed2-fan | Bedroom 2 fan | Bedroom 2 | S25 switch | L66 | rocker 2 at the bedroom door | fan-rated box |
+| bed2-closet | Bedroom 2 closet | Closet (Bedroom 2) | — | L67 | integral occupancy sensor, no switch | closet-rated, 12" from shelves (410.16) |
+| bed3-light | Bedroom 3 light | Bedroom 3 | S27 switch | L72 | rocker 1 at the bedroom door (light kit on the fan) |  |
+| bed3-fan | Bedroom 3 fan | Bedroom 3 | S27 switch | L72 | rocker 2 at the bedroom door | fan-rated box |
+| bed3-closet | Bedroom 3 closet | Closet (Bedroom 3) | — | L73 | integral occupancy sensor, no switch | closet-rated, 12" from shelves (410.16) |
+| bath1-light | Bath 1 lights | Bath 1 | S24 switch | L63, L64, L65 | rocker 1 at the bath door | vanity light, shower can and the fan unit's light |
+| bath1-fan | Bath 1 fan | Bath 1 | S24 switch | L64 | rocker 2 with a 60-minute timer |  |
+| bath2-light | Bath 2 lights | Bath 2 | S26 switch | L68, L69, L70, L71 | rocker 1 at the bath door | vanity lights, tub can and the fan unit's light |
+| bath2-fan | Bath 2 fan | Bath 2 | S26 switch | L70 | rocker 2 with a 60-minute timer |  |
+| garage | Garage lights | Garage | S28 3-way switch; S29 3-way switch | L74, L75, L76, L77, L78, L79 | 3-way: service door and mud room door |  |
+| garage-ext | Garage door and service door lights | Outside | S30 switch | L91, L92, L93, L94 | own switch beside the garage 3-way at the mud room door (circuit 34); photocell optional | dark-sky |
 
 ### Device schedule
 
@@ -452,7 +450,7 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | R7 | GFCI receptacle, 20A | Master Bath: on the right wall, 4'-1/2" from the rear wall | 40" | 18 | between the two vanity sinks |
 | L7 | wall sconce / vanity light | Master Bath: on the right wall, 2'-1/2" from the rear wall | 84" | 29 | over the mirror at sink 1 |
 | L8 | wall sconce / vanity light | Master Bath: on the right wall, 6'-1/2" from the rear wall | 84" | 29 | over the mirror at sink 2 |
-| S4 | dimmer, rocker | Master Bath: on the right wall, 6'-4" from the front wall | 48" | 29 | 3-gang just inside the opening from the bedroom: lights (dimmer), fans, shower and tub cans; legs mbath-light, mbath-fan, mbath-shower |
+| S4 | dimmer, rocker | Master Bath: on the right wall, 6'-4" from the front wall | 48" | 29 | 3-gang just inside the opening from the master entry: lights (dimmer), fans, shower and tub cans; legs mbath-light, mbath-fan, mbath-shower |
 | L9 | 4" recessed LED, 2700K, IC, dimmable | Master Bath: ceiling, 4'-2" from the right wall, 2'-8" from the rear wall | ceiling | 29 |  |
 | L10 | 4" recessed LED, 2700K, IC, dimmable | Master Bath: ceiling, 4'-2" from the right wall, 8'-11 1/2" from the front wall | ceiling | 29 |  |
 | L11 | 4" recessed LED, 2700K, IC, dimmable | Master Bath: ceiling, 3'-2" from the right wall, 3'-2" from the front wall | ceiling | 29 |  |
@@ -460,30 +458,32 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | L13 | 4" recessed LED, wet location | Master Bath: ceiling, 1'-11 1/2" from the left wall, 2'-7" from the front wall | ceiling | 29 | in the shower |
 | L14 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Master Bath: ceiling, 2'-7" from the left wall, 4'-1/2" from the rear wall | ceiling | 29 | toilet; the light dims with the room, the fan on rocker 2 |
 | L15 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Master Bath: ceiling, 4'-9" from the left wall, 5'-7" from the front wall | ceiling | 29 | between the tub and the shower |
-| S5 | occupancy-sensor switch | Master Closet: on the rear wall, 1'-1" from the right wall | 48" | 29 | inside the opening from the bath; legs mcloset |
+| S5 | occupancy-sensor switch | Master Closet: on the rear wall, 1'-2" from the right wall | 48" | 29 | inside the opening from the bath; legs mcloset |
 | L16 | surface LED, closet-rated (410.16), integral occupancy sensor | Master Closet: ceiling, 2'-9" from the left wall, 4'-5 1/2" from the front wall | ceiling | 29 |  |
-| L17 | surface LED, closet-rated (410.16), integral occupancy sensor | Master Closet: ceiling, 2'-9 1/2" from the right wall, 4'-5 1/2" from the front wall | ceiling | 29 |  |
-| R8 | duplex receptacle, 15A, tamper-resistant | Master Closet: on the front wall, 5'-1" from the right wall | 16" | 20 | steamer, vacuum |
+| L17 | surface LED, closet-rated (410.16), integral occupancy sensor | Master Closet: ceiling, 2'-10 1/2" from the right wall, 4'-5 1/2" from the front wall | ceiling | 29 |  |
+| R8 | duplex receptacle, 15A, tamper-resistant | Master Closet: on the front wall, 5'-2" from the left wall | 16" | 20 | steamer, vacuum |
 | R9 | receptacle, 20A dedicated | Laundry: on the right wall, 5'-3 1/2" from the rear wall | 42" | 17 | washer, behind the machine; GFCI-protected from the laundry counter GFCI |
 | R10 | 240V receptacle or junction | Laundry: on the right wall, 2'-7" from the rear wall | 30" | 3-4 | dryer, NEMA 14-30R |
-| R11 | GFCI receptacle, 20A | Laundry: on the left wall, 5'-5" from the front wall | 44" | 17 | laundry counter |
-| R12 | GFCI receptacle, 20A | Laundry: on the left wall, 1'-9 1/2" from the front wall | 44" | 17 | laundry counter |
+| R11 | GFCI receptacle, 20A | Laundry: on the rear wall, 3'-4" from the left wall | 44" | 17 | folding counter (owner, 2026-12-28) |
+| R12 | GFCI receptacle, 20A | Laundry: on the rear wall, 5'-1/2" from the left wall | 44" | 17 | folding counter |
 | S6 | switch, rocker | Laundry: on the front wall, 2'-0" from the right wall | 48" | 29 | latch side of D12; legs laundry |
 | L18 | surface LED ceiling fixture | Laundry: ceiling, 4'-0" from the right wall, 3'-0" from the rear wall | ceiling | 29 |  |
 | L19 | surface LED ceiling fixture | Laundry: ceiling, 4'-0" from the right wall, 2'-9 1/2" from the front wall | ceiling | 29 |  |
+| L20 | surface LED ceiling fixture | Laundry: ceiling, 3'-9" from the left wall, 5'-9 1/2" from the front wall | ceiling | 29 | west half (owner, 2026-12-28) |
 | R13 | GFCI receptacle, 20A | Powder: on the left wall, 1'-1" from the rear wall | 40" | 18 | beside the lav |
-| L20 | wall sconce / vanity light | Powder: on the left wall, 2'-8" from the front wall | 84" | 29 | over the mirror |
+| L21 | wall sconce / vanity light | Powder: on the left wall, 2'-8" from the front wall | 84" | 29 | over the mirror |
 | S7 | switch, rocker | Powder: on the front wall, 1'-5 1/2" from the right wall | 48" | 29 | 2-gang, latch side of D13: light, fan; legs powder-light, powder-fan |
-| L21 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Powder: ceiling, 2'-3" from the right wall, 2'-6 1/2" from the front wall | ceiling | 29 |  |
-| R14 | duplex receptacle, 15A, tamper-resistant | Mud Room: on the left wall, 5'-7" from the rear wall | 16" | 20 | bench |
-| R15 | duplex receptacle, 15A, tamper-resistant | Mud Room: on the front wall, 4'-6 1/2" from the left wall | 16" | 20 |  |
+| L22 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Powder: ceiling, 2'-3" from the right wall, 2'-6 1/2" from the front wall | ceiling | 29 |  |
+| R14 | duplex receptacle, 15A, tamper-resistant | Mud Room: on the left wall, 4'-1" from the rear wall | 16" | 20 | locker bay bench (owner, 2026-12-28) |
+| R15 | duplex receptacle, 15A, tamper-resistant | Mud Room: on the front wall, 9'-7 1/2" from the right wall | 16" | 20 |  |
 | R16 | duplex receptacle, 15A, tamper-resistant | Mud Room: on the left wall, 2'-7 1/2" from the front wall | 16" | 20 |  |
 | R17 | duplex receptacle, 15A, tamper-resistant | Mud Room: on the right wall, 4'-1" from the rear wall | 16" | 20 |  |
 | S8 | 3-way switch, rocker | Mud Room: on the front wall, 6" from the right wall | 48" | 29 | at the garage door, latch side of D6; legs mud |
 | S9 | 3-way switch, rocker | Mud Room: on the right wall, 4'-8" from the front wall | 48" | 29 | at the kitchen opening; legs mud |
-| L22 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 3'-2 1/2" from the left wall, 5'-8" from the rear wall | ceiling | 29 |  |
-| L23 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 2'-9" from the right wall, 3'-5 1/2" from the rear wall | ceiling | 29 |  |
-| L24 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 2'-9" from the right wall, 3'-7 1/2" from the front wall | ceiling | 29 |  |
+| L23 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 8'-6" from the left wall, 5'-8" from the rear wall | ceiling | 29 |  |
+| L24 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 2'-9" from the right wall, 3'-5 1/2" from the rear wall | ceiling | 29 |  |
+| L25 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 2'-9" from the right wall, 3'-7 1/2" from the front wall | ceiling | 29 |  |
+| L26 | 4" recessed LED, 2700K, IC, dimmable | Mud Room: ceiling, 2'-7 1/2" from the left wall, 4'-1" from the rear wall | ceiling | 29 |  |
 | R18 | GFCI receptacle, 20A | Kitchen: on the left wall, 8'-1" from the rear wall | 44" | 11 | counter, 4 ft spacing |
 | R19 | GFCI receptacle, 20A | Kitchen: on the left wall, 10'-6" from the rear wall | 44" | 11 | counter, 4 ft spacing |
 | R20 | GFCI receptacle, 20A | Kitchen: on the left wall, 12'-1" from the front wall | 44" | 11 | counter, 4 ft spacing |
@@ -493,44 +493,44 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | R24 | GFCI receptacle, 20A | Kitchen: on the left wall, 11'-6" from the front wall | 27" | 12 | island, living side, below the counter edge |
 | R25 | 240V receptacle or junction | Kitchen: on the left wall, 12'-9 1/2" from the rear wall | 6" | 1-2 | range receptacle behind the range, NEMA 14-50R, for a dual-fuel range |
 | R26 | 120V receptacle, 20A | Kitchen: on the left wall, 14'-2" from the rear wall | 6" | 35 | behind the range, for a gas range; the gas stub comes up beside it (P-1) |
-| L25 | range hood, ducted outside | Kitchen: on the left wall, 13'-6" from the rear wall | 72" | 16 | hood over the range, ducted outside |
+| L27 | range hood, ducted outside | Kitchen: on the left wall, 13'-6" from the rear wall | 72" | 16 | hood over the range, ducted outside |
 | R27 | receptacle, 20A dedicated | Kitchen: on the front wall, 5'-9 1/2" from the right wall | 48" | 13 | refrigerator, above the floor in the fridge recess |
 | R28 | receptacle, 20A dedicated | Kitchen: ceiling, 5'-1/2" from the right wall, 9'-6" from the rear wall | 12" | 14 | dishwasher, junction in the island sink base |
 | R29 | receptacle, 20A dedicated | Kitchen: ceiling, 5'-1/2" from the right wall, 11'-6" from the rear wall | 12" | 15 | disposal, switched receptacle in the sink base; air switch on the sink deck |
 | S10 | dimmer, rocker | Kitchen: on the left wall, 2'-6" from the front wall | 48" | 30 | 3-gang beside the mud room opening: cans (3-way dimmer), pendants, under-cabinet; legs kit-cans, kit-pend, kit-ucl |
 | S11 | dimmer, rocker | Kitchen: on the left wall, 6'-1 1/2" from the rear wall | 48" | 30 | 3-way dimmer at the master hall opening; legs kit-cans |
-| L26 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 3'-6" from the rear wall | ceiling | 30 |  |
-| L27 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 8'-6" from the rear wall | ceiling | 30 |  |
-| L28 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 10'-3 1/2" from the front wall | ceiling | 30 |  |
-| L29 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 5'-1" from the front wall | ceiling | 30 |  |
-| L30 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 3'-6" from the rear wall | ceiling | 30 |  |
-| L31 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 8'-6" from the rear wall | ceiling | 30 |  |
-| L32 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 8'-3 1/2" from the front wall | ceiling | 30 |  |
-| L33 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 3'-3 1/2" from the front wall | ceiling | 30 |  |
-| L34 | pendant | Kitchen: ceiling, 5'-1/2" from the right wall, 10'-6" from the rear wall | 72" | 30 | over the island |
-| L35 | pendant | Kitchen: ceiling, 5'-1/2" from the right wall, 14'-3 1/2" from the front wall | 72" | 30 | over the island |
-| L36 | pendant | Kitchen: ceiling, 5'-1/2" from the right wall, 10'-3 1/2" from the front wall | 72" | 30 | over the island |
-| L37 | linear LED under cabinet | Kitchen: on the left wall, 9'-2" from the rear wall | 54" | 30 | under the uppers, left of the range |
-| L38 | linear LED under cabinet | Kitchen: on the left wall, 10'-1/2" from the front wall | 54" | 30 | under the uppers, right of the range |
+| L28 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 3'-6" from the rear wall | ceiling | 30 |  |
+| L29 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 8'-6" from the rear wall | ceiling | 30 |  |
+| L30 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 10'-3 1/2" from the front wall | ceiling | 30 |  |
+| L31 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 3'-5 1/2" from the left wall, 5'-1" from the front wall | ceiling | 30 |  |
+| L32 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 3'-6" from the rear wall | ceiling | 30 |  |
+| L33 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 8'-6" from the rear wall | ceiling | 30 |  |
+| L34 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 8'-3 1/2" from the front wall | ceiling | 30 |  |
+| L35 | 4" recessed LED, 2700K, IC, dimmable | Kitchen: ceiling, 1'-11" from the right wall, 3'-3 1/2" from the front wall | ceiling | 30 |  |
+| L36 | pendant | Kitchen: ceiling, 5'-1/2" from the right wall, 10'-6" from the rear wall | 72" | 30 | over the island |
+| L37 | pendant | Kitchen: ceiling, 5'-1/2" from the right wall, 14'-3 1/2" from the front wall | 72" | 30 | over the island |
+| L38 | pendant | Kitchen: ceiling, 5'-1/2" from the right wall, 10'-3 1/2" from the front wall | 72" | 30 | over the island |
+| L39 | linear LED under cabinet | Kitchen: on the left wall, 9'-2" from the rear wall | 54" | 30 | under the uppers, left of the range |
+| L40 | linear LED under cabinet | Kitchen: on the left wall, 10'-1/2" from the front wall | 54" | 30 | under the uppers, right of the range |
 | R30 | duplex receptacle, 15A, tamper-resistant | Dining: on the left wall, 2'-10 1/2" from the rear wall | 16" | 11 |  |
 | R31 | duplex receptacle, 15A, tamper-resistant | Dining: on the left wall, 2'-6" from the front wall | 16" | 11 |  |
 | R32 | duplex receptacle, 15A, tamper-resistant | Dining: on the rear wall, 4'-5" from the left wall | 16" | 11 | on the solid (braced) panel |
 | R33 | duplex receptacle, 15A, tamper-resistant | Dining: on the rear wall, 4'-7 1/2" from the right wall | 16" | 11 | on the solid (braced) panel |
 | R34 | duplex receptacle, 15A, tamper-resistant | Dining: on the right wall, 4'-10" from the rear wall | 16" | 11 | between the windows |
 | S12 | dimmer, rocker | Dining: on the left wall, 9" from the front wall | 48" | 30 | kitchen end of the dining wall; legs dining |
-| L39 | pendant | Dining: ceiling, 6'-5" from the right wall, 4'-6" from the front wall | 78" | 30 | chandelier over the table; 30" over the top |
+| L41 | pendant | Dining: ceiling, 6'-5" from the right wall, 4'-6" from the front wall | 78" | 30 | chandelier over the table; 30" over the top |
 | R35 | GFCI receptacle, 20A | Pantry: on the right wall, 4'-0" from the rear wall | 44" | 12 | pantry counter |
 | R36 | GFCI receptacle, 20A | Pantry: on the left wall, 2'-2 1/2" from the rear wall | 44" | 12 | pantry counter |
 | S13 | switch, rocker | Pantry: on the rear wall, 1'-10 1/2" from the right wall | 48" | 30 | inside the opening; legs pantry |
-| L40 | surface LED, closet-rated (410.16) | Pantry: ceiling, 2'-9 1/2" from the left wall, 4'-0" from the rear wall | ceiling | 30 |  |
-| L41 | surface LED, closet-rated (410.16) | Pantry: ceiling, 2'-8 1/2" from the right wall, 4'-0" from the rear wall | ceiling | 30 |  |
+| L42 | surface LED, closet-rated (410.16) | Pantry: ceiling, 2'-9 1/2" from the left wall, 4'-0" from the rear wall | ceiling | 30 |  |
+| L43 | surface LED, closet-rated (410.16) | Pantry: ceiling, 2'-8 1/2" from the right wall, 4'-0" from the rear wall | ceiling | 30 |  |
 | X1 | media panel: Cat6 home runs, network switch | Pantry: on the left wall, 2'-1" from the front wall | 54" | 33 | media panel on the mech room wall; every Cat6 home-runs here |
 | R37 | boiler: 120V service switch + receptacle | Mechanical: on the right wall, 2'-5" from the rear wall | 54" | 27 | heat source for the radiant slab (R-1) |
 | R38 | duplex receptacle, 15A | Mechanical: on the right wall, 1'-9 1/2" from the front wall | 54" | 27 | circulators and zone control panel |
 | R39 | water heater: 120V receptacle (power vent) | Mechanical: on the right wall, 7" from the front wall | 54" | 28 |  |
 | S14 | switch, rocker | Mechanical: on the rear wall, 6" from the left wall | 48" | 30 | inside the double doors; legs mech |
 | X2 | well pump control box + pressure switch, 240V | Mechanical: on the rear wall, 10" from the right wall | 60" | 9-10 | well pump; the well line comes up at the water service in this closet (P-1) |
-| L42 | surface LED ceiling fixture | Mechanical: ceiling, 1'-6 1/2" from the left wall, 1'-8 1/2" from the rear wall | ceiling | 30 |  |
+| L44 | surface LED ceiling fixture | Mechanical: ceiling, 1'-6 1/2" from the left wall, 1'-8 1/2" from the rear wall | ceiling | 30 |  |
 | R40 | duplex receptacle, 15A | Laundry: on the rear wall, 2'-2" from the right wall | 24" | 27 | radiant manifold MF-1 actuator module (R-1) |
 | R41 | GFCI receptacle, 15A | Garage: on the rear wall, 10'-1 1/2" from the right wall | 48" | 27 | radiant manifolds MF-2 / MF-G actuator module and the garage circulator P-RG (R-1) |
 | R42 | duplex receptacle, 15A | Bedroom Hall: on the left wall, 8'-5 1/2" from the rear wall | 24" | 27 | radiant manifold MF-3 actuator module (R-1) |
@@ -550,19 +550,19 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | S15 | 4-way switch, rocker | Living: on the rear wall, 6'-7" from the left wall | 48" | 30 | 3-gang beside the patio doors: living cans 4-way, living fan, patio fan; legs living-cans, living-fan, patio-fan |
 | S16 | switch, rocker | Living: on the rear wall, 5'-10" from the left wall | 48" | 34 | beside the bank: patio lights (exterior lighting circuit); legs patio-lights |
 | S17 | 3-way switch, rocker | Living: on the right wall, 7'-5" from the rear wall | 48" | 30 | at the bedroom hall opening; legs living-cans |
-| L43 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 4'-1" from the left wall, 5'-6 1/2" from the rear wall | ceiling | 30 |  |
-| L44 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 4'-1" from the left wall, 5'-6" from the front wall | ceiling | 30 |  |
-| L45 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 10'-2" from the right wall, 5'-6 1/2" from the rear wall | ceiling | 30 |  |
-| L46 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 10'-2" from the right wall, 5'-6" from the front wall | ceiling | 30 |  |
-| L47 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 3'-11 1/2" from the right wall, 5'-6 1/2" from the rear wall | ceiling | 30 |  |
-| L48 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 3'-11 1/2" from the right wall, 5'-6" from the front wall | ceiling | 30 |  |
-| L49 | fan-rated ceiling box, switched | Living: ceiling, 10'-2" from the right wall, 11'-1" from the front wall | ceiling | 30 | room centre, below the label |
+| L45 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 4'-1" from the left wall, 5'-6 1/2" from the rear wall | ceiling | 30 |  |
+| L46 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 4'-1" from the left wall, 5'-6" from the front wall | ceiling | 30 |  |
+| L47 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 10'-2" from the right wall, 5'-6 1/2" from the rear wall | ceiling | 30 |  |
+| L48 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 10'-2" from the right wall, 5'-6" from the front wall | ceiling | 30 |  |
+| L49 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 3'-11 1/2" from the right wall, 5'-6 1/2" from the rear wall | ceiling | 30 |  |
+| L50 | 4" recessed LED, 2700K, IC, dimmable | Living: ceiling, 3'-11 1/2" from the right wall, 5'-6" from the front wall | ceiling | 30 |  |
+| L51 | fan-rated ceiling box, switched | Living: ceiling, 10'-2" from the right wall, 11'-1" from the front wall | ceiling | 30 | room centre, below the label |
 | R56 | duplex receptacle, 15A, tamper-resistant | Entry: on the left wall, 3'-8" from the front wall | 16" | 22 |  |
 | S18 | dimmer, rocker | Entry: on the right wall, 1'-2" from the front wall | 48" | 30 | 2-gang at the front door: living cans 3-way dimmer, entry light; legs living-cans, entry |
 | S19 | switch, rocker | Entry: on the right wall, 1'-10 1/2" from the front wall | 48" | 34 | beside it: porch lights (exterior lighting circuit); legs porch |
-| L50 | surface LED ceiling fixture | Entry: ceiling, 3'-6 1/2" from the right wall, 3'-10 1/2" from the front wall | ceiling | 30 |  |
+| L52 | surface LED ceiling fixture | Entry: ceiling, 3'-6 1/2" from the right wall, 3'-10 1/2" from the front wall | ceiling | 30 |  |
 | A3 | smoke + CO alarm, 120V interconnected w/ battery | Entry: ceiling, 2'-3 1/2" from the right wall, 2'-1 1/2" from the rear wall | ceiling | 31 | outside the office (a possible bedroom) |
-| L51 | surface LED, closet-rated (410.16), integral occupancy sensor | Coat Closet: ceiling, 1'-0" from the left wall, 1'-5 1/2" from the front wall | ceiling | 30 |  |
+| L53 | surface LED, closet-rated (410.16), integral occupancy sensor | Coat Closet: ceiling, 1'-0" from the left wall, 1'-5 1/2" from the front wall | ceiling | 30 |  |
 | R57 | duplex receptacle, 15A, tamper-resistant | Office: on the rear wall, 3'-2 1/2" from the left wall | 16" | 22 |  |
 | R58 | duplex receptacle, 15A, tamper-resistant | Office: on the rear wall, 3'-9" from the right wall | 16" | 22 |  |
 | R59 | duplex receptacle, 15A, tamper-resistant | Office: on the right wall, 4'-2 1/2" from the rear wall | 16" | 22 |  |
@@ -570,17 +570,17 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | R61 | duplex receptacle, 15A, tamper-resistant | Office: on the front wall, 2'-10" from the left wall | 16" | 22 |  |
 | R62 | duplex receptacle, 15A, tamper-resistant | Office: on the front wall, 1'-7" from the right wall | 16" | 22 |  |
 | S20 | dimmer, rocker | Office: on the left wall, 1'-8" from the front wall | 48" | 31 | inside the French doors; legs office |
-| L52 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2 1/2" from the left wall, 2'-10" from the rear wall | ceiling | 31 |  |
-| L53 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2 1/2" from the left wall, 2'-10 1/2" from the front wall | ceiling | 31 |  |
-| L54 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2" from the right wall, 2'-10" from the rear wall | ceiling | 31 |  |
-| L55 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2" from the right wall, 2'-10 1/2" from the front wall | ceiling | 31 |  |
+| L54 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2 1/2" from the left wall, 2'-10" from the rear wall | ceiling | 31 |  |
+| L55 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2 1/2" from the left wall, 2'-10 1/2" from the front wall | ceiling | 31 |  |
+| L56 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2" from the right wall, 2'-10" from the rear wall | ceiling | 31 |  |
+| L57 | 4" recessed LED, 2700K, IC, dimmable | Office: ceiling, 3'-2" from the right wall, 2'-10 1/2" from the front wall | ceiling | 31 |  |
 | A4 | smoke alarm, 120V interconnected w/ battery | Office: ceiling, 6'-4 1/2" from the right wall, 2'-8" from the front wall | ceiling | 31 |  |
 | R63 | duplex receptacle, 15A, tamper-resistant | Bedroom Hall: on the left wall, 9'-0" from the front wall | 16" | 23 | hall over 10 ft (210.52(H)) |
 | S21 | 3-way switch, rocker | Bedroom Hall: on the left wall, 6'-0" from the rear wall | 48" | 31 | living end, just past the opening; legs bhall |
 | S22 | 3-way switch, rocker | Bedroom Hall: on the left wall, 1'-3 1/2" from the front wall | 48" | 31 | bedroom 3 end; legs bhall |
-| L56 | 4" recessed LED, 2700K, IC, dimmable | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 3'-1/2" from the rear wall | ceiling | 31 |  |
-| L57 | 4" recessed LED, 2700K, IC, dimmable | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 10'-0" from the front wall | ceiling | 31 |  |
-| L58 | 4" recessed LED, 2700K, IC, dimmable | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 3'-7" from the front wall | ceiling | 31 |  |
+| L58 | 4" recessed LED, 2700K, IC, dimmable | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 3'-1/2" from the rear wall | ceiling | 31 |  |
+| L59 | 4" recessed LED, 2700K, IC, dimmable | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 10'-0" from the front wall | ceiling | 31 |  |
+| L60 | 4" recessed LED, 2700K, IC, dimmable | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 3'-7" from the front wall | ceiling | 31 |  |
 | A5 | smoke + CO alarm, 120V interconnected w/ battery | Bedroom Hall: ceiling, 2'-1/2" from the left wall, 7'-5 1/2" from the rear wall | ceiling | 31 | outside the bedrooms |
 | R64 | duplex receptacle, 15A, tamper-resistant | Bedroom 1: on the rear wall, 5'-6" from the right wall | 16" | 23 | between the windows |
 | R65 | duplex receptacle, 15A, tamper-resistant | Bedroom 1: on the front wall, 5'-1/2" from the left wall | 16" | 23 | 2 ft wall space between the door and the closet (210.52(A)(2)) |
@@ -589,76 +589,76 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 | R68 | duplex receptacle, 15A, tamper-resistant | Bedroom 1: on the right wall, 6'-1/2" from the rear wall | 16" | 23 |  |
 | R69 | duplex receptacle, 15A, tamper-resistant | Bedroom 1: on the right wall, 2'-4" from the front wall | 16" | 23 |  |
 | S23 | switch, rocker | Bedroom 1: on the front wall, 4'-3 1/2" from the left wall | 48" | 31 | 2-gang, latch side of D17: light, fan; legs bed1-light, bed1-fan |
-| L59 | fan-rated ceiling box, switched | Bedroom 1: ceiling, 6'-6 1/2" from the left wall, 5'-8" from the rear wall | ceiling | 31 |  |
+| L61 | fan-rated ceiling box, switched | Bedroom 1: ceiling, 6'-6 1/2" from the left wall, 5'-8" from the rear wall | ceiling | 31 |  |
 | A6 | smoke alarm, 120V interconnected w/ battery | Bedroom 1: ceiling, 2'-9 1/2" from the right wall, 3'-4" from the front wall | ceiling | 31 |  |
-| L60 | surface LED, closet-rated (410.16), integral occupancy sensor | Bedroom 1 Closet: ceiling, 4'-4 1/2" from the left wall, 1'-0" from the rear wall | ceiling | 31 |  |
+| L62 | surface LED, closet-rated (410.16), integral occupancy sensor | Bedroom 1 Closet: ceiling, 4'-4 1/2" from the left wall, 1'-0" from the rear wall | ceiling | 31 |  |
 | R70 | GFCI receptacle, 20A | Bath 1: on the right wall, 3'-5" from the rear wall | 40" | 19 | between the lav and the toilet |
-| L61 | wall sconce / vanity light | Bath 1: on the right wall, 1'-6 1/2" from the rear wall | 84" | 31 | over the mirror |
+| L63 | wall sconce / vanity light | Bath 1: on the right wall, 1'-6 1/2" from the rear wall | 84" | 31 | over the mirror |
 | S24 | switch, rocker | Bath 1: on the left wall, 3'-9" from the rear wall | 48" | 31 | 2-gang, latch side of D19: lights, fan; legs bath1-light, bath1-fan |
-| L62 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Bath 1: ceiling, 2'-1 1/2" from the left wall, 4'-8" from the rear wall | ceiling | 31 |  |
-| L63 | 4" recessed LED, wet location | Bath 1: ceiling, 2'-6 1/2" from the left wall, 1'-7 1/2" from the front wall | ceiling | 31 | in the shower |
+| L64 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Bath 1: ceiling, 2'-1 1/2" from the left wall, 4'-8" from the rear wall | ceiling | 31 |  |
+| L65 | 4" recessed LED, wet location | Bath 1: ceiling, 2'-6 1/2" from the left wall, 1'-7 1/2" from the front wall | ceiling | 31 | in the shower |
 | R71 | duplex receptacle, 15A, tamper-resistant | Bedroom 2: on the rear wall, 4'-2" from the left wall | 16" | 24 |  |
 | R72 | duplex receptacle, 15A, tamper-resistant | Bedroom 2: on the right wall, 4'-8" from the rear wall | 16" | 24 | between the windows |
 | R73 | duplex receptacle, 15A, tamper-resistant | Bedroom 2: on the front wall, 5'-4 1/2" from the left wall | 16" | 24 |  |
 | R74 | duplex receptacle, 15A, tamper-resistant | Bedroom 2: on the front wall, 3'-0" from the right wall | 16" | 24 |  |
 | R75 | duplex receptacle, 15A, tamper-resistant | Bedroom 2: on the left wall, 4'-1" from the rear wall | 16" | 24 |  |
 | S25 | switch, rocker | Bedroom 2: on the front wall, 7 1/2" from the left wall | 48" | 31 | 2-gang in the corner, latch side of D21: light, fan; legs bed2-light, bed2-fan |
-| L64 | fan-rated ceiling box, switched | Bedroom 2: ceiling, 7'-1" from the left wall, 5'-8" from the rear wall | ceiling | 31 |  |
+| L66 | fan-rated ceiling box, switched | Bedroom 2: ceiling, 7'-1" from the left wall, 5'-8" from the rear wall | ceiling | 31 |  |
 | A7 | smoke alarm, 120V interconnected w/ battery | Bedroom 2: ceiling, 2'-9 1/2" from the right wall, 2'-6" from the front wall | ceiling | 31 |  |
-| L65 | surface LED, closet-rated (410.16), integral occupancy sensor | Closet (Bedroom 2): ceiling, 2'-6 1/2" from the left wall, 2'-3 1/2" from the rear wall | ceiling | 31 |  |
+| L67 | surface LED, closet-rated (410.16), integral occupancy sensor | Closet (Bedroom 2): ceiling, 2'-6 1/2" from the left wall, 2'-3 1/2" from the rear wall | ceiling | 31 |  |
 | R76 | GFCI receptacle, 20A | Bath 2: on the front wall, 4'-0" from the left wall | 40" | 19 | between the two sinks |
-| L66 | wall sconce / vanity light | Bath 2: on the front wall, 2'-5 1/2" from the left wall | 84" | 31 | over the mirror at sink 1 |
-| L67 | wall sconce / vanity light | Bath 2: on the front wall, 5'-7" from the left wall | 84" | 31 | over the mirror at sink 2 |
+| L68 | wall sconce / vanity light | Bath 2: on the front wall, 2'-5 1/2" from the left wall | 84" | 31 | over the mirror at sink 1 |
+| L69 | wall sconce / vanity light | Bath 2: on the front wall, 5'-7" from the left wall | 84" | 31 | over the mirror at sink 2 |
 | S26 | switch, rocker | Bath 2: on the left wall, 2'-1 1/2" from the front wall | 48" | 31 | 2-gang, latch side of D22: lights, fan; legs bath2-light, bath2-fan |
-| L68 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Bath 2: ceiling, 6'-4 1/2" from the right wall, 2'-0" from the rear wall | ceiling | 31 |  |
-| L69 | 4" recessed LED, wet location | Bath 2: ceiling, 1'-4 1/2" from the right wall, 2'-9 1/2" from the front wall | ceiling | 31 | over the tub |
+| L70 | exhaust fan with integrated LED light, 110 CFM, humidity sensing | Bath 2: ceiling, 6'-4 1/2" from the right wall, 2'-0" from the rear wall | ceiling | 31 |  |
+| L71 | 4" recessed LED, wet location | Bath 2: ceiling, 1'-4 1/2" from the right wall, 2'-9 1/2" from the front wall | ceiling | 31 | over the tub |
 | R77 | duplex receptacle, 15A, tamper-resistant | Bedroom 3: on the rear wall, 4'-11 1/2" from the right wall | 16" | 25 |  |
 | R78 | duplex receptacle, 15A, tamper-resistant | Bedroom 3: on the left wall, 5'-2 1/2" from the rear wall | 16" | 25 |  |
 | R79 | duplex receptacle, 15A, tamper-resistant | Bedroom 3: on the front wall, 2'-6 1/2" from the left wall | 16" | 25 |  |
 | R80 | duplex receptacle, 15A, tamper-resistant | Bedroom 3: on the front wall, 1'-11 1/2" from the right wall | 16" | 25 |  |
 | R81 | duplex receptacle, 15A, tamper-resistant | Bedroom 3: on the right wall, 4'-3 1/2" from the front wall | 16" | 25 |  |
 | S27 | switch, rocker | Bedroom 3: on the rear wall, 4'-1/2" from the left wall | 48" | 31 | 2-gang, latch side of D23: light, fan; legs bed3-light, bed3-fan |
-| L70 | fan-rated ceiling box, switched | Bedroom 3: ceiling, 6'-6" from the left wall, 5'-8" from the front wall | ceiling | 31 |  |
+| L72 | fan-rated ceiling box, switched | Bedroom 3: ceiling, 6'-6" from the left wall, 5'-8" from the front wall | ceiling | 31 |  |
 | A8 | smoke alarm, 120V interconnected w/ battery | Bedroom 3: ceiling, 2'-3" from the right wall, 2'-1" from the front wall | ceiling | 31 |  |
-| L71 | surface LED, closet-rated (410.16), integral occupancy sensor | Closet (Bedroom 3): ceiling, 2'-7" from the right wall, 2'-5 1/2" from the front wall | ceiling | 31 |  |
+| L73 | surface LED, closet-rated (410.16), integral occupancy sensor | Closet (Bedroom 3): ceiling, 2'-7" from the right wall, 2'-5 1/2" from the front wall | ceiling | 31 |  |
 | X3 | panel P1, 200A main breaker, 40 space | Garage: on the right wall, 10'-5 1/2" from the rear wall | 60" | P1 | beside the mud room door, 36" clear in front; fed from the meter-main outside |
 | R82 | GFCI receptacle, 20A | Garage: on the left wall, 17'-6 1/2" from the front wall | 48" | 26 | between the garage doors |
-| R83 | GFCI receptacle, 20A | Garage: on the front wall, 4'-6 1/2" from the left wall | 48" | 26 |  |
+| R83 | GFCI receptacle, 20A | Garage: on the front wall, 6'-11 1/2" from the left wall | 48" | 26 |  |
 | R84 | GFCI receptacle, 20A | Garage: on the front wall, 7'-9" from the right wall | 48" | 26 |  |
 | R85 | GFCI receptacle, 20A | Garage: on the right wall, 10'-7 1/2" from the front wall | 48" | 26 |  |
 | R86 | GFCI receptacle, 20A | Garage: on the rear wall, 10'-6 1/2" from the left wall | 48" | 26 |  |
 | R87 | GFCI receptacle, 20A | Garage: on the right wall, 5'-8" from the rear wall | 48" | 26 | workbench |
 | R88 | duplex receptacle, 15A, tamper-resistant | Garage: ceiling, 11'-1/2" from the left wall, 11'-6" from the rear wall | ceiling | 26 | door opener 1, ceiling; GFCI-protected from the wall GFCI upstream |
 | R89 | duplex receptacle, 15A, tamper-resistant | Garage: ceiling, 11'-1/2" from the left wall, 11'-0" from the front wall | ceiling | 26 | door opener 2, ceiling; GFCI-protected from the wall GFCI upstream |
-| S28 | 3-way switch, rocker | Garage: on the rear wall, 4'-8 1/2" from the left wall | 48" | 32 | inside the service door, latch side of D3; legs garage |
+| S28 | 3-way switch, rocker | Garage: on the front wall, 5'-0" from the left wall | 48" | 32 | inside the service door (front wall), latch side of D3; legs garage |
 | S29 | 3-way switch, rocker | Garage: on the rear wall, 7" from the right wall | 48" | 32 | at the mud room door: garage lights 3-way; legs garage |
 | S30 | switch, rocker | Garage: on the right wall, 9'-1" from the rear wall | 48" | 34 | around the corner from it, by the panel: garage door and service door lights (exterior lighting circuit); legs garage-ext |
-| L72 | 4 ft LED shop fixture | Garage: ceiling, 6'-1/2" from the left wall, 10'-10 1/2" from the rear wall | ceiling | 32 |  |
-| L73 | 4 ft LED shop fixture | Garage: ceiling, 6'-1/2" from the left wall, 9'-7 1/2" from the front wall | ceiling | 32 |  |
-| L74 | 4 ft LED shop fixture | Garage: ceiling, 12'-6 1/2" from the right wall, 10'-10 1/2" from the rear wall | ceiling | 32 |  |
-| L75 | 4 ft LED shop fixture | Garage: ceiling, 12'-6 1/2" from the right wall, 9'-7 1/2" from the front wall | ceiling | 32 |  |
-| L76 | 4 ft LED shop fixture | Garage: ceiling, 5'-1/2" from the right wall, 10'-10 1/2" from the rear wall | ceiling | 32 |  |
-| L77 | 4 ft LED shop fixture | Garage: ceiling, 5'-1/2" from the right wall, 9'-7 1/2" from the front wall | ceiling | 32 |  |
+| L74 | 4 ft LED shop fixture | Garage: ceiling, 6'-1/2" from the left wall, 10'-10 1/2" from the rear wall | ceiling | 32 |  |
+| L75 | 4 ft LED shop fixture | Garage: ceiling, 6'-1/2" from the left wall, 9'-7 1/2" from the front wall | ceiling | 32 |  |
+| L76 | 4 ft LED shop fixture | Garage: ceiling, 12'-6 1/2" from the right wall, 10'-10 1/2" from the rear wall | ceiling | 32 |  |
+| L77 | 4 ft LED shop fixture | Garage: ceiling, 12'-6 1/2" from the right wall, 9'-7 1/2" from the front wall | ceiling | 32 |  |
+| L78 | 4 ft LED shop fixture | Garage: ceiling, 5'-1/2" from the right wall, 10'-10 1/2" from the rear wall | ceiling | 32 |  |
+| L79 | 4 ft LED shop fixture | Garage: ceiling, 5'-1/2" from the right wall, 9'-7 1/2" from the front wall | ceiling | 32 |  |
 | X4 | meter-main: utility meter + 200A service disconnect (230.85) | Outside: outside, on the house wall, 31'-0" from the garage-door wall, 66'-5" from the master bedroom's rear wall | 60" | P1 | on the garage wall outside; utility service route to confirm |
-| L78 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 36'-0" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
-| L79 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 47'-6 1/2" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
-| L80 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 58'-0" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
-| L81 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 70'-0" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
-| L82 | exterior LED, wet location, dark-sky | Front Porch: outside, on the house wall, 44'-11 1/2" from the garage-door wall, 53'-9" from the master bedroom's rear wall | 72" | 34 | front door, left |
-| L83 | exterior LED, wet location, dark-sky | Front Porch: outside, on the house wall, 50'-2" from the garage-door wall, 53'-9" from the master bedroom's rear wall | 72" | 34 | front door, right |
+| L80 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 36'-0" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
+| L81 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 47'-6 1/2" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
+| L82 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 58'-0" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
+| L83 | 4" recessed LED, wet location | Front Porch: porch/patio ceiling, 70'-0" from the garage-door wall, 58'-0" from the master bedroom's rear wall | ceiling | 34 |  |
+| L84 | exterior LED, wet location, dark-sky | Front Porch: outside, on the house wall, 44'-11 1/2" from the garage-door wall, 53'-9" from the master bedroom's rear wall | 72" | 34 | front door, left |
+| L85 | exterior LED, wet location, dark-sky | Front Porch: outside, on the house wall, 50'-2" from the garage-door wall, 53'-9" from the master bedroom's rear wall | 72" | 34 | front door, right |
 | R90 | weatherproof GFCI receptacle, in-use cover | Front Porch: outside, on the house wall, 39'-9 1/2" from the garage-door wall, 53'-9" from the master bedroom's rear wall | 24" | 26 |  |
 | R91 | weatherproof GFCI receptacle, in-use cover | Front Porch: outside, on the house wall, 63'-0" from the garage-door wall, 53'-9" from the master bedroom's rear wall | 24" | 26 |  |
-| L84 | 4" recessed LED, wet location | Covered Patio: porch/patio ceiling, 48'-6" from the garage-door wall, 5'-2 1/2" from the master bedroom's rear wall | ceiling | 34 |  |
-| L85 | 4" recessed LED, wet location | Covered Patio: porch/patio ceiling, 59'-8 1/2" from the garage-door wall, 5'-2 1/2" from the master bedroom's rear wall | ceiling | 34 |  |
-| L86 | fan-rated ceiling box, wet location | Covered Patio: porch/patio ceiling, 54'-1" from the garage-door wall, 9'-0" from the master bedroom's rear wall | ceiling | 30 |  |
-| L87 | exterior LED, wet location, dark-sky | Covered Patio: outside, on the house wall, 50'-4" from the garage-door wall, 16'-4 1/2" from the master bedroom's rear wall | 72" | 34 | patio doors, left |
-| L88 | exterior LED, wet location, dark-sky | Covered Patio: outside, on the house wall, 57'-8" from the garage-door wall, 16'-4 1/2" from the master bedroom's rear wall | 72" | 34 | patio doors, right |
+| L86 | 4" recessed LED, wet location | Covered Patio: porch/patio ceiling, 48'-6" from the garage-door wall, 5'-2 1/2" from the master bedroom's rear wall | ceiling | 34 |  |
+| L87 | 4" recessed LED, wet location | Covered Patio: porch/patio ceiling, 59'-8 1/2" from the garage-door wall, 5'-2 1/2" from the master bedroom's rear wall | ceiling | 34 |  |
+| L88 | fan-rated ceiling box, wet location | Covered Patio: porch/patio ceiling, 54'-1" from the garage-door wall, 9'-0" from the master bedroom's rear wall | ceiling | 30 |  |
+| L89 | exterior LED, wet location, dark-sky | Covered Patio: outside, on the house wall, 50'-4" from the garage-door wall, 16'-4 1/2" from the master bedroom's rear wall | 72" | 34 | patio doors, left |
+| L90 | exterior LED, wet location, dark-sky | Covered Patio: outside, on the house wall, 57'-8" from the garage-door wall, 16'-4 1/2" from the master bedroom's rear wall | 72" | 34 | patio doors, right |
 | R92 | weatherproof GFCI receptacle, in-use cover | Covered Patio: outside, on the house wall, 45'-2 1/2" from the garage-door wall, 16'-4 1/2" from the master bedroom's rear wall | 24" | 26 |  |
 | R93 | weatherproof GFCI receptacle, in-use cover | Covered Patio: outside, on the house wall, 63'-0" from the garage-door wall, 16'-4 1/2" from the master bedroom's rear wall | 24" | 26 |  |
-| L89 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 5'-2" from the garage-door wall, 36'-8" from the master bedroom's rear wall | 78" | 34 | service door |
-| L90 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 0" from the garage-door wall, 39'-1" from the master bedroom's rear wall | 84" | 34 | garage door coach light |
-| L91 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 0" from the garage-door wall, 52'-1" from the master bedroom's rear wall | 84" | 34 | garage door coach light |
-| L92 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 0" from the garage-door wall, 65'-1" from the master bedroom's rear wall | 84" | 34 | garage door coach light |
+| L91 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 5'-5 1/2" from the garage-door wall, 67'-7" from the master bedroom's rear wall | 78" | 34 | service door (front wall) |
+| L92 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 0" from the garage-door wall, 39'-1" from the master bedroom's rear wall | 84" | 34 | garage door coach light |
+| L93 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 0" from the garage-door wall, 52'-1" from the master bedroom's rear wall | 84" | 34 | garage door coach light |
+| L94 | exterior LED, wet location, dark-sky | Outside: outside, on the house wall, 0" from the garage-door wall, 65'-1" from the master bedroom's rear wall | 84" | 34 | garage door coach light |
 | X5 | fused disconnect DS1, CU-1 | Outside: outside, on the house wall, 31'-0" from the garage-door wall, 3'-6" from the master bedroom's rear wall | 54" | 5-6 | rear alcove, on the master bedroom's east wall, in sight of the unit (M-1) |
 | R94 | weatherproof GFCI receptacle, in-use cover | Outside: outside, on the house wall, 31'-0" from the garage-door wall, 1'-6" from the master bedroom's rear wall | 24" | 26 | rear alcove; service receptacle within 25 ft of CU-1 (210.63) |
 | X6 | fused disconnect DS2, CU-2 | Outside: outside, on the house wall, 83'-5 1/2" from the garage-door wall, 40'-7" from the master bedroom's rear wall | 54" | 7-8 | right side yard, on the Bath 2 wall beside the unit (M-1) |
@@ -669,13 +669,13 @@ One row per switch leg. Pick a row to light up its switch and lights on the draw
 
 | Item | Basis | Load |
 |---|---|---|
-| General lighting and receptacles | 3 VA x 3,185 sf | 9,555 VA |
+| General lighting and receptacles | 3 VA x 3,341 sf | 10,023 VA |
 | Small-appliance circuits | 2 x 1,500 VA (11, 12) | 3,000 VA |
 | Laundry circuit | 1 x 1,500 VA (18) | 1,500 VA |
 | Fixed appliances, nameplate | range (dual fuel) and its 120V circuit, dryer, well pump, fridge, DW, disposal, hood, openers, boiler, water heater, media | 25,900 VA |
-| All other load, demand | first 10 kVA at 100%, rest at 40% (220.82(B)) | 21,982 VA |
+| All other load, demand | first 10 kVA at 100%, rest at 40% (220.82(B)) | 22,169 VA |
 | Heating / cooling | two mini-split outdoor units at 100% (220.82(C)); radiant boiler and water heater are gas or propane (owner, 2026-10-13) | 9,600 VA |
-| Calculated load | 31,582 VA / 240 V | 132 A on a 200 A service |
+| Calculated load | 31,769 VA / 240 V | 132 A on a 200 A service |
 
 ### Bill of materials
 
@@ -690,8 +690,8 @@ Rough-order quantities from the device layout, for pricing. The electrician take
 | Dedicated / 240V receptacles | 9 | washer, fridge, DW, disposal, boiler, water heater, range 14-50 + 120V, dryer 14-30 |
 | Floor box | 1 | living |
 | Switches and dimmers | 30 | single-pole, 3-way, 4-way, dimmers, one occupancy sensor; gangs per the switch plan |
-| Recessed LED cans | 42 | 4", 2700K; sloped trims in the kitchen and living, wet-rated in showers, tubs, porch and patio |
-| Surface / closet fixtures | 18 | closet-rated with occupancy sensors in the small closets; 4 ft LED shop fixtures in the garage |
+| Recessed LED cans | 43 | 4", 2700K; sloped trims in the kitchen and living, wet-rated in showers, tubs, porch and patio |
+| Surface / closet fixtures | 19 | closet-rated with occupancy sensors in the small closets; 4 ft LED shop fixtures in the garage |
 | Pendants and chandelier | 4 | island and dining |
 | Vanity lights and exterior lights | 14 | exterior dark-sky |
 | Fan-rated boxes | 6 | master, living, three bedrooms, patio |
@@ -709,12 +709,12 @@ Fixtures from A-5; one drain tree out the rear wall at 25,0, and group PEX feeds
 ### Notes
 
 1. Slab on grade assumed (A-5 shows floor drains in the garage and mechanical closet). All drains and supply runs are under the slab or in walls; no water lines in the attic.
-2. One drain tree, every line falling to where the building drain leaves the house at 25,0 (the rear wall line) at an invert of 2'-6 1/2" below the finished floor: a 4" building drain straight out the rear at X 25, a 3" east trunk at Y 26.8 for the kitchen and both east baths, a 3" master bath branch at Y 12, and a 2" line from the garage and mechanical floor drains, tied to the main through a sand/oil interceptor at the garage drain. 41 DFU in all. Everything goes to the septic tank (owner, 2026-12-27).
+2. One drain tree, every line falling to where the building drain leaves the house at 25,0 (the rear wall line) at an invert of 2'-6 1/2" below the finished floor: a 4" building drain straight out the rear at X 25, a 3" east trunk at Y 26.8 for the kitchen and both east baths, a 3" master bath branch at Y 12, and a 2" line from the garage and mechanical floor drains, tied to the main through a sand/oil interceptor at the garage drain. 42 DFU in all. Everything goes to the septic tank (owner, 2026-12-27).
 3. Slopes are the IPC minimums (1/8" per ft at 3" and 4", 1/4" per ft below 3"), worked back from the exit; the shallowest invert is 1'-5 1/2" under the slab.
 4. Under the slab, top down: 4" of concrete; R-1's 5" nub boards with the radiant loops on them (9" to their underside); R-1's 1" feed pairs right under the boards; then P-1 in the base course, each in its own band so nothing crosses at the same depth: cold PEX about 1'-0" down, hot PEX about 1'-1 1/2" down, and every drain below both (crowns no higher than 1'-2 1/2"). Vent legs under the slab leave their drain at its own depth. Rough in, test and backfill the plumbing before the vapor barrier and boards go down; sleeve each line where it comes up through the boards and slab.
 5. Water source is a private well (owner, 2026-12-27). The 1" well line comes in below the frost line and up through the slab in the mechanical closet: check valve, shutoff, sediment filter, pressure switch and gauge, then the pressure tank and the main manifold. The closet is 3' x 8' with the boiler, water heater and MF-2 in it, so a compact or in-line tank goes there, or a full-size tank stands in the garage just outside the closet doors. Treatment (softener, UV) waits on a water test.
-6. Supply: 1" well line to a main manifold in the mechanical closet, then one cold and hot pair to each fixture group, in one piece under the slab (no fittings under the slab), to a small manifold in the vanity or wet wall; short 1/2" lines from there to each fixture. 724 ft of PEX in all. 25.3 cold + 10.4 hot WSFU. Hot runs under the slab get R-3 closed-cell insulation (IECC R403.5.3), since they sit below the radiant boards. Pressure-balanced or thermostatic valves at the tubs and showers.
-7. Hot water takes longest at master bath (about 47 s at a lavatory); see open items for a recirculation pump.
+6. Supply: 1" well line to a main manifold in the mechanical closet, then one cold and hot pair to each fixture group, in one piece under the slab (no fittings under the slab), to a small manifold in the vanity or wet wall; short 1/2" lines from there to each fixture. 769 ft of PEX in all. 25.8 cold + 10.9 hot WSFU. Hot runs under the slab get R-3 closed-cell insulation (IECC R403.5.3), since they sit below the radiant boards. Pressure-balanced or thermostatic valves at the tubs and showers.
+7. Hot water takes longest at master bath (about 51 s at a lavatory); see open items for a recirculation pump.
 8. Every trap is vented: up the wall behind the fixture and across the attic to its group's 3" stack, which goes through the roof. Wet walls framed 2x6 (see S-1). ADA toilets as drawn: 17-19" bowl height, grab-bar blocking.
 9. Water heater in the mechanical closet with a pan and the T&P and pan drain to the closet floor drain.
 
@@ -746,6 +746,7 @@ Fixtures from A-5; one drain tree out the rear wall at 25,0, and group PEX feeds
 | PR-WC | ADA toilet | Powder | 3" | 3 | 1/2" | PM-2 | ST2 |
 | PR-LAV | Lavatory (owner 2026-12-27; not drawn on A-5) | Powder | 1-1/4" | 1 | 1/2" | PM-2 | ST2 |
 | LA-WASH | Washer (curved front loading) | Laundry | 2" standpipe | 3 | 1/2" box | PM-2 | ST2 |
+| LA-SINK | Laundry sink (in the counter) | Laundry | 1-1/4" | 1 | 1/2" | PM-2 | ST2 |
 | K-SINK | Kitchen sink (island) | Kitchen | 1-1/2" | 2 | 1/2" | MAN | ST3 |
 | K-DW | Dishwasher (island) | Kitchen | via sink tailpiece | 2 | 3/8" hot | MAN | ST3 |
 | B2-LAV1 | Vanity sink 1 | Bath 2 | 1-1/4" | 1 | 1/2" | PM-4 | ST5 |
@@ -764,10 +765,10 @@ Every line falls to the exit at 25,0. Inverts are below the finished floor.
 
 | Line | What it carries | Size | Length | DFU | Invert at the head | Invert at the end |
 |---|---|---|---|---|---|---|
-| BD | 4" building drain | 4" | 37 ft | 41 | 2'-3 1/2" | 2'-8" |
+| BD | 4" building drain | 4" | 37 ft | 42 | 2'-3 1/2" | 2'-8" |
 | DT | East trunk: kitchen, bath 1, bath 2 | 3" | 75 ft | 19 | 1'-6" | 2'-3 1/2" |
 | D2 | Bath 2 branch | 3" | 19 ft | 7 | 1'-6 1/2" | 1'-8 1/2" |
-| DM | Master bath branch | 3" | 26 ft | 11 | 2'-2" | 2'-5" |
+| DM | Master bath branch | 3" | 32 ft | 11 | 2'-1" | 2'-5" |
 | DF | Floor drain line, garage and mechanical (tied to the main, through a sand/oil interceptor) | 2" | 35 ft | 4 | 1'-6 1/2" | 2'-3 1/2" |
 
 ### Water supply groups
@@ -776,8 +777,8 @@ Each pair runs in one piece under the slab from the main manifold (MAN) in the m
 
 | Group | Fixtures | Cold | Hot | Feed length | Hot wait |
 |---|---|---|---|---|---|
-| PM-1 | Master bath | 3/4" | 3/4" | 54 ft | ~47 s |
-| PM-2 | Laundry and powder | 3/4" | 1/2" | 30 ft | ~12 s |
+| PM-1 | Master bath | 3/4" | 3/4" | 60 ft | ~51 s |
+| PM-2 | Laundry and powder | 3/4" | 1/2" | 30 ft | ~17 s |
 | K-SINK | Kitchen island | 1/2" | 1/2" | 25 ft | ~9 s |
 | PM-3 | Bath 1 | 3/4" | 1/2" | 80 ft | ~32 s |
 | PM-4 | Bath 2 | 3/4" | 1/2" | 48 ft | ~21 s |
@@ -787,7 +788,7 @@ Each pair runs in one piece under the slab from the main manifold (MAN) in the m
 | Stack | Group | Fixtures | DFU | Vent |
 |---|---|---|---|---|
 | ST1 | Master bath | 6 | 11 | 3" VTR |
-| ST2 | Laundry and powder | 3 | 7 | 3" VTR |
+| ST2 | Laundry and powder | 4 | 8 | 3" VTR |
 | ST3 | Kitchen island (island vent) | 2 | 4 | loop vent / AAV |
 | ST4 | Bath 1 | 4 | 8 | 3" VTR |
 | ST5 | Bath 2 | 4 | 7 | 3" VTR |
@@ -799,12 +800,12 @@ Rough-order quantities from the routing above, for pricing. The plumber takes of
 | Item | Qty | Notes |
 |---|---|---|
 | 4" PVC DWV | 42 ft | building drain, including 10 ft outside the rear wall (more to the septic tank) |
-| 3" PVC DWV | 155 ft | trunk, branches, stack bases and toilet arms, + 15 %; plus ~60 ft for the four 3" vent stacks |
+| 3" PVC DWV | 161 ft | trunk, branches, stack bases and toilet arms, + 15 %; plus ~60 ft for the four 3" vent stacks |
 | 2" PVC DWV | 90 ft | floor drains, washer, + vents |
-| 1-1/2" PVC DWV | 75 ft | lavs, tubs, kitchen sink, + vents |
-| 3/4" PEX | 413 ft | group feeds and hose bibbs, + 15 % |
-| 1/2" PEX | 420 ft | group feeds and runs to the fixtures, + 15 % |
-| Pipe insulation, R-3, closed cell | 332 ft | on every hot PEX run under the slab (IECC R403.5.3), + 10 % |
+| 1-1/2" PVC DWV | 89 ft | lavs, tubs, kitchen sink, + vents |
+| 3/4" PEX | 425 ft | group feeds and hose bibbs, + 15 % |
+| 1/2" PEX | 460 ft | group feeds and runs to the fixtures, + 15 % |
+| Pipe insulation, R-3, closed cell | 357 ft | on every hot PEX run under the slab (IECC R403.5.3), + 10 % |
 | Main manifold | 1 | 8 cold + 5 hot outlets, main shutoff |
 | Group manifolds | 4 | 1/2" PEX, 3-5 ports with stops, in a vanity or behind an access panel |
 | Water heater | 1 | 50 gal, pan, expansion tank |
@@ -840,13 +841,13 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 - Truss maker: the living set crosses the scissor trusses at Y 17'-6"; leave web openings for a 2" bundle there, or run it along a truss.
 - Office: no head as drawn (the ask was the right-side bedrooms). A 6k head on the office's right wall would make CU-2 a 4-port.
 - Bed walls: the master and Bedroom 1 heads sit on the rear wall between the windows, where a headboard may go. A head over a headboard works with its vanes set level; otherwise it moves to a side wall. Confirm furniture walls before rough-in.
-- Ventilation: continuous bath fans (drawn) or paired through-wall ERVs (about 133 CFM continuous under the IRC).
+- Ventilation: continuous bath fans (drawn) or paired through-wall ERVs (about 138 CFM continuous under the IRC).
 
 ### Indoor heads
 
 | Tag | Room | Unit | Size | Position | Cool Btu/h | Line set | Condensate | Serves |
 |---|---|---|---|---|---|---|---|---|
-| IU-1 | Master Bed | CU-1 | 6k | on the rear wall, centred 7'-1/2" from the left wall; top at 8'-6" (6" below the ceiling) | 3,336 | 1/4" x 3/8" · 41 ft | gravity | Master Bed, Master Bath, Master Closet, Master Hall |
+| IU-1 | Master Bed | CU-1 | 6k | on the rear wall, centred 7'-1/2" from the left wall; top at 8'-6" (6" below the ceiling) | 3,486 | 1/4" x 3/8" · 41 ft | gravity | Master Bed, Master Bath, Master Closet, Master Hall, Master Entry |
 | IU-2 | Dining | CU-1 | 6k | on the left wall, centred 7'-1/2" from the rear wall; top at 8'-6" (6" below the ceiling) | 3,006 | 1/4" x 3/8" · 34 ft | pump | Dining |
 | IU-3 | Living | CU-1 | 9k | on the right wall, centred 20'-2" from the rear wall; top at 8'-6" (6" below the ceiling) | 7,234 | 1/4" x 3/8" · 69 ft | pump | Living, Kitchen, Entry, Pantry |
 | IU-4 | Bedroom 1 | CU-2 | 6k | on the rear wall, centred 6'-6 1/2" from the left wall; top at 8'-6" (6" below the ceiling) | 2,187 | 1/4" x 3/8" · 57 ft | gravity | Bedroom 1, Bedroom 1 Closet, Bath 1 |
@@ -857,7 +858,7 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 
 | Tag | Location | Size | Heads connected | Cool block Btu/h | Heat at 5°F / design | Line sets |
 |---|---|---|---|---|---|---|
-| CU-1 | Rear alcove, against the dining room's rear wall | 24k, 3 ports | 21k (88 %) | 12,219 | 24,000 / 18,000 | 145 ft, longest 69 |
+| CU-1 | Rear alcove, against the dining room's rear wall | 24k, 3 ports | 21k (88 %) | 12,354 | 24,000 / 18,000 | 145 ft, longest 69 |
 | CU-2 | Right side yard, on the Bath 2 wall | 24k, 3 ports | 18k (75 %) | 5,488 | 24,000 / 18,000 | 102 ft, longest 57 |
 
 ### Line sets
@@ -877,11 +878,12 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 |---|---|---|---|---|
 | Master Bed | 240 | 2,710 | 1,706 | IU-1 |
 | Master Bath | 192 | 3,274 | 914 | IU-1 |
-| Master Closet | 96 | 1,267 | 247 | IU-1 |
+| Master Closet | 97 | 1,273 | 249 | IU-1 |
+| Master Entry | 61 | 657 | 129 | IU-1 |
 | Master Hall | 22 | 108 | 34 | IU-1 |
-| Laundry | 87 | 864 | 577 | — (spill from next room) |
+| Laundry | 157 | 773 | 644 | — (spill from next room) |
 | Powder | 30 | 150 | 47 | — (spill from next room) |
-| Mud Room | 133 | 1,139 | 331 | — (spill from next room) |
+| Mud Room | 152 | 1,272 | 370 | — (spill from next room) |
 | Dining | 136 | 3,394 | 2,614 | IU-2 |
 | Kitchen | 370 | 1,822 | 2,236 | IU-3 |
 | Pantry | 77 | 1,433 | 743 | IU-3 |
@@ -904,8 +906,8 @@ Ductless: two cold-climate multi-zone mini-split heat pumps with wall heads; the
 
 | Item | Size | Basis |
 |---|---|---|
-| Heating load | 38,136 Btu/h | 70°F inside, -11.4°F outside; carried by the radiant slab (R-1) |
-| Cooling load | 19,907 Btu/h sensible | 75°F inside, 87.8°F outside |
+| Heating load | 38,841 Btu/h | 70°F inside, -11.4°F outside; carried by the radiant slab (R-1) |
+| Cooling load | 20,144 Btu/h sensible | 75°F inside, 87.8°F outside |
 | Outdoor units | CU-1 24k + CU-2 24k | cold-climate multi-zone, sized on cooling and the head count |
 | Mini-split heat | 36,000 Btu/h at -11°F | backup to the slab in the rooms with heads |
 | Indoor heads | 6 | high-wall, 6" below the ceiling |
@@ -937,15 +939,15 @@ PEX loops on 3" nub boards under the slab: 200' loops, nothing crossing, seven m
 ### Notes
 
 1. The layout is drawn on the boards' own grid. EPS25 Super 4 nub boards (4' x 4', 5" thick: 4" of EPS, R-18, under a 1" grid of pucks on 3" centres) go down in a running bond with their puck rows on the 3" lines from the datum at 0,0 (the garage-door wall's outside face and the master bed's rear wall line, as on every sheet), so every tube on this sheet sits in a channel between pucks. Lay the first board's corner at the datum and the rest follow; a board cut at a wall keeps its grid.
-2. Tube: 43 loops of 1/2" O2-barrier PEX, none over 200' with its leaders and the 2' rises at the cabinet (L6 is the longest at 191', L5 the shortest at 118'). Fields at 6" o.c. (every other channel), supply and return side by side so each loop's two ends leave its field together; leaders run as 3" pairs through doorways and along walls to their manifold. Nothing crosses anything: the whole layout was checked tube by tube on the grid. One continuous coil per loop, no fittings in the slab; tag both ends with the loop number at the cabinet. The loops on one manifold are planned to like lengths so they balance on their flow meters (MF-1 118'-191', MF-2 144'-165', MF-G 147'-187', MF-K 159'-187', MF-5 156'-189', MF-3 152'-191', MF-4 153'-180'); MF-1's spread is the master bath, whose three small fields are boxed in by the toilet and shower walls and can neither join each other nor share rows with the bedroom.
+2. Tube: 45 loops of 1/2" O2-barrier PEX, none over 200' with its leaders and the 2' rises at the cabinet (L6 is the longest at 198', L9 the shortest at 87'). Fields at 6" o.c. (every other channel), supply and return side by side so each loop's two ends leave its field together; leaders run as 3" pairs through doorways and along walls to their manifold. Nothing crosses anything: the whole layout was checked tube by tube on the grid. One continuous coil per loop, no fittings in the slab; tag both ends with the loop number at the cabinet. The loops on one manifold are planned to like lengths so they balance on their flow meters (MF-1 87'-198', MF-2 144'-165', MF-G 147'-187', MF-K 159'-187', MF-5 156'-189', MF-3 152'-191', MF-4 153'-180'); MF-1's spread is the master bath, whose three small fields are boxed in by the toilet and shower walls and can neither join each other nor share rows with the bedroom.
 3. Under a wall only where drawn, straight across and only for the length drawn: under the master bed wall into MF-1, under the kitchen wall into MF-K, under the entry wall into MF-5, under the living room wall into MF-3 and MF-4, under the master hall wall into the powder room, and under the bath 1 wall from the bedroom 2 closet. Mark every wall crossing on the boards before the pour so the plate anchors and shots stay 12" off it; everywhere else the leaders go through the doorway.
 4. The tube runs under everything that sits on the floor: the kitchen base cabinets, island, fridge and range, the washer and dryer, the tubs, showers, vanities and toilets, the hearth. It lies about 5" below the top of the slab, so nothing fastened to the floor reaches it; only the walls and their plates, the posts and the manifold port rows keep it out. Where P-1 brings a drain, a tub trap, a closet flange or a vent stack up through the slab (15 places, each marked with a crossed circle) shift the one run it meets over a channel for the length of the fitting, so the tube stays 3" clear of the flange or drain body; the showers' floors are heated like the rest.
-5. Manifolds, seven stations, each with a 3" port position per tube end in one row along its wall (the schedule gives every loop's two port numbers, counted from the low end of the row): MF-1 (laundry, on the north wall west of the dryer, 7 loops) serves Master Bed, Master Bath, Master Closet, Laundry; MF-2 (mud room, on the south wall (garage wall), west end, 2 loops) serves Master Hall, Powder, Mud Room; MF-G (garage, on the mud room wall (two 7-loop manifolds side by side), 11 loops) serves Mechanical, Garage; MF-K (mud room, east wall (kitchen wall), south of the powder room, 6 loops) serves Kitchen, Pantry; MF-5 (pantry, on the east wall (entry wall), 5 loops) serves Kitchen, Living, Entry, Office; MF-3 (bedroom hall, west wall north of the fireplace, 7 loops) serves Living, Bedroom 1, Bath 1, Closet (Bedroom 2), Bedroom 2; MF-4 (bedroom hall, west wall south of the fireplace, 5 loops) serves Living, Bath 2, Bedroom 3, Closet (Bedroom 3). HS-1 in the mechanical closet feeds all seven on six 1" insulated pairs under the boards, 192' each way in all; MF-2 and MF-G share one pair rising in the garage wall.
+5. Manifolds, seven stations, each with a 3" port position per tube end in one row along its wall (the schedule gives every loop's two port numbers, counted from the low end of the row): MF-1 (laundry, on the north wall west of the dryer, 9 loops) serves Master Bed, Master Bath, Master Closet, Laundry; MF-2 (mud room, on the south wall (garage wall), west end, 2 loops) serves Master Hall, Powder, Mud Room; MF-G (garage, on the mud room wall (two 7-loop manifolds side by side), 11 loops) serves Mechanical, Garage; MF-K (mud room, east wall (kitchen wall), south of the powder room, 6 loops) serves Kitchen, Pantry; MF-5 (pantry, on the east wall (entry wall), 5 loops) serves Kitchen, Living, Entry, Office; MF-3 (bedroom hall, west wall north of the fireplace, 7 loops) serves Living, Bedroom 1, Bath 1, Closet (Bedroom 2), Bedroom 2; MF-4 (bedroom hall, west wall south of the fireplace, 5 loops) serves Living, Bath 2, Bedroom 3, Closet (Bedroom 3). HS-1 in the mechanical closet feeds all seven on six 1" insulated pairs under the boards, 192' each way in all; MF-2 and MF-G share one pair rising in the garage wall.
 6. The leaders rise straight up out of the slab at their port positions into the cabinet (sleeve each rise in 12" of pipe insulation where it leaves the concrete) and bundle up to the manifold; they may be gathered sideways in the last 12" below the cabinet. Cabinets are recessed in the kitchen and entry walls (MF-K, MF-5) and the hall wall (MF-3, MF-4) and surface-mounted on the laundry's sound wall (MF-1) and both faces of the garage wall (MF-2, MF-G).
 7. Zoning is by thermostat: four zones (master suite, great room and utility, bedroom wing and office, garage) on 24 V actuators at each loop's manifold port, so a room can get its own thermostat later by rewiring, without new tube.
-8. Flow: 10.9 gpm with every loop calling, each loop set on its flow meter at a 10°F drop. Design heat 50,831 Btu/h, of which 10,534 is the garage at 50°F; 7% is added for heat lost down through the R-18 boards and out the slab edge. Rooms with no field of their own are heated by the leader bundles running through them: Dining (228' of leaders for 3,394 Btu/h), Bedroom Hall (115' of leaders for 422 Btu/h), Bedroom 1 Closet (2' of leaders for 86 Btu/h). Nothing heats the Coat Closet (30 Btu/h); they borrow from the rooms around them.
-9. Water: 110°F supply at -11°F outside, reset lower as it warms, so a condensing boiler stays condensing. Floor surfaces stay at or under 97°F.
-10. Pump: the hardest loop is L27 at 1.8 ft in the tube; add about 3 ft for the feed pair, manifold and actuator. A constant-ΔP ECM circulator at about 5 ft covers the house; the garage has its own.
+8. Flow: 11.3 gpm with every loop calling, each loop set on its flow meter at a 10°F drop. Design heat 51,344 Btu/h, of which 10,293 is the garage at 50°F; 7% is added for heat lost down through the R-18 boards and out the slab edge. Rooms with no field of their own are heated by the leader bundles running through them: Master Entry (22' of leaders for 657 Btu/h), Dining (228' of leaders for 3,394 Btu/h), Bedroom Hall (115' of leaders for 422 Btu/h), Bedroom 1 Closet (2' of leaders for 86 Btu/h). Nothing heats the Coat Closet (30 Btu/h); they borrow from the rooms around them.
+9. Water: 110°F supply at -11°F outside, reset lower as it warms, so a condensing boiler stays condensing. Floor surfaces stay at or under 100°F.
+10. Pump: the hardest loop is L29 at 1.8 ft in the tube; add about 3 ft for the feed pair, manifold and actuator. A constant-ΔP ECM circulator at about 5 ft covers the house; the garage has its own.
 11. Under the boards: 10-mil vapor barrier over the compacted base, lapped and taped; R-10 (2") rigid foam at the slab edge. The 4" slab goes over the pucks with the tube tops about 1" below the surface of the boards; no mesh ties are needed, the pucks hold the tube. Pressure test every loop at 100 psi water or 60 psi air for 24 hours before the pour and keep it under pressure through the pour. Photograph every room with a tape in frame before concrete.
 12. HS-1 is circuit 27 on E-1 (200 A panel in the garage); E-1 also gives each manifold cabinet an outlet for its actuators and the zone controller.
 13. P-1's water lines, vents and drains are all in the base course below the boards and the feed pairs (cold PEX 1'-0" down, hot 1'-1 1/2", drains below both), so the boards go down whole, with no channels cut for plumbing.
@@ -958,7 +960,7 @@ PEX loops on 3" nub boards under the slab: 200' loops, nothing crossing, seven m
 - Flooring: the loops assume hard-surface floors. Carpet in a bedroom needs about 10°F warmer water for that loop.
 - Cabinet depths on S-1: MF-3 and MF-4 recess into the hall's 2x4 west wall (3-1/2" deep; fur locally if the chosen manifold needs more), MF-K into the kitchen wall and MF-5 into the entry wall.
 - E-1: an outlet at each of the seven manifold cabinets for the actuators (MF-1, MF-2, MF-G, MF-K, MF-5, MF-3, MF-4), and the boiler, pump and zone controller on circuit 27.
-- The EPS25 Super 4 nub boards come 5 to a bundle (80 sq ft), 3 bundles minimum: 55 bundles cover the 4,167 sq ft slab with 5% for cuts. Confirm the lead time; the board layout can start at any corner as long as the grid holds the datum.
+- The EPS25 Super 4 nub boards come 5 to a bundle (80 sq ft), 3 bundles minimum: 57 bundles cover the 4,337 sq ft slab with 5% for cuts. Confirm the lead time; the board layout can start at any corner as long as the grid holds the datum.
 
 ### Loop schedule
 
@@ -966,53 +968,55 @@ Ports are the supply and return positions counted from the low end of the manifo
 
 | Loop | Zone | Rooms | Manifold | Ports | In field | Leader | Total | Btu/h | Flow | Head | Floor |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| L1 | 1 | Master Bed | MF-1 | 14/13 | 121' | 12' | 147' | 938 | 0.20 gpm | 0.3 ft | 76°F |
-| L2 | 1 | Master Bed | MF-1 | 12/11 | 121' | 9' | 140' | 892 | 0.20 gpm | 0.3 ft | 76°F |
-| L3 | 1 | Master Bed | MF-1 | 8/7 | 152' | 6' | 164' | 1,052 | 0.21 gpm | 0.4 ft | 76°F |
-| L4 | 1 | Master Bath | MF-1 | 1/2 | 104' | 8' | 120' | 1,314 | 0.26 gpm | 0.5 ft | 81°F |
-| L5 | 1 | Master Bath, Master Bath | MF-1 | 6/5 | 90' | 14' | 118' | 1,275 | 0.26 gpm | 0.4 ft | 81°F |
-| L6 | 1 | Master Closet, Master Bath | MF-1 | 3/4 | 163' | 14' | 191' | 1,819 | 0.36 gpm | 1.3 ft | 81°F |
-| L7 | 2 | Laundry, Master Closet | MF-1 | 9/10 | 172' | 3' | 178' | 1,394 | 0.28 gpm | 0.8 ft | 77°F |
-| L8 | 2 | Mud Room, Powder, Master Hall | MF-2 | 1/2 | 149' | 7' | 165' | 774 | 0.20 gpm | 0.4 ft | 75°F |
-| L9 | 2 | Mud Room | MF-2 | 7/8 | 110' | 17' | 144' | 664 | 0.20 gpm | 0.3 ft | 74°F |
-| L10 | 2 | Kitchen | MF-K | 4/3 | 128' | 20' | 169' | 1,865 | 0.37 gpm | 1.2 ft | 85°F |
-| L11 | 2 | Kitchen | MF-K | 2/1 | 106' | 26' | 159' | 2,018 | 0.40 gpm | 1.3 ft | 85°F |
-| L12 | 2 | Kitchen | MF-K | 10/9 | 156' | 15' | 187' | 486 | 0.20 gpm | 0.4 ft | 72°F |
-| L13 | 2 | Kitchen | MF-K | 8/7 | 156' | 6' | 169' | 440 | 0.20 gpm | 0.4 ft | 72°F |
-| L14 | 2 | Kitchen | MF-K | 6/5 | 156' | 12' | 181' | 471 | 0.20 gpm | 0.4 ft | 72°F |
-| L15 | 2 | Kitchen | MF-5 | 2/1 | 144' | 9' | 164' | 702 | 0.20 gpm | 0.4 ft | 76°F |
-| L16 | 2 | Pantry | MF-K | 12/11 | 107' | 26' | 161' | 1,517 | 0.30 gpm | 0.8 ft | 81°F |
-| L17 | 2 | Entry, Office | MF-5 | 13/12 | 173' | 7' | 189' | 1,706 | 0.34 gpm | 1.1 ft | 79°F |
-| L18 | 3 | Office | MF-5 | 16/17 | 122' | 17' | 156' | 1,378 | 0.28 gpm | 0.6 ft | 79°F |
-| L19 | 2 | Living | MF-5 | 3/4 | 148' | 9' | 167' | 1,092 | 0.22 gpm | 0.5 ft | 79°F |
-| L20 | 2 | Living | MF-5 | 5/6 | 148' | 13' | 174' | 1,143 | 0.23 gpm | 0.5 ft | 79°F |
-| L21 | 2 | Living | MF-3 | 4/3 | 140' | 11' | 163' | 1,003 | 0.20 gpm | 0.4 ft | 76°F |
-| L22 | 2 | Living | MF-3 | 1/2 | 152' | 3' | 159' | 990 | 0.20 gpm | 0.4 ft | 76°F |
-| L23 | 2 | Living | MF-4 | 1/2 | 140' | 7' | 156' | 967 | 0.20 gpm | 0.4 ft | 76°F |
-| L24 | 2 | Living | MF-4 | 11/12 | 152' | 3' | 159' | 990 | 0.20 gpm | 0.4 ft | 76°F |
-| L25 | 3 | Bedroom 1 | MF-3 | 8/7 | 146' | 22' | 191' | 1,980 | 0.40 gpm | 1.5 ft | 80°F |
-| L26 | 3 | Bedroom 1 | MF-3 | 6/5 | 146' | 15' | 178' | 1,762 | 0.35 gpm | 1.1 ft | 80°F |
-| L27 | 3 | Closet (Bedroom 2), Bath 1 | MF-3 | 13/14 | 110' | 32' | 175' | 2,301 | 0.46 gpm | 1.8 ft | 86°F |
-| L28 | 3 | Bedroom 2 | MF-3 | 18/17 | 126' | 12' | 152' | 1,095 | 0.22 gpm | 0.4 ft | 77°F |
-| L29 | 3 | Bedroom 2 | MF-3 | 16/15 | 126' | 16' | 159' | 1,154 | 0.23 gpm | 0.5 ft | 77°F |
-| L30 | 3 | Bath 2 | MF-4 | 3/4 | 136' | 8' | 153' | 869 | 0.20 gpm | 0.4 ft | 76°F |
-| L31 | 3 | Bedroom 3 | MF-4 | 14/13 | 164' | 8' | 180' | 1,989 | 0.40 gpm | 1.4 ft | 81°F |
-| L32 | 3 | Bedroom 3, Closet (Bedroom 3) | MF-4 | 10/9 | 128' | 16' | 160' | 2,259 | 0.45 gpm | 1.6 ft | 97°F |
-| L33 | G | Garage | MF-G | 1/2 | 114' | 18' | 151' | 826 | 0.20 gpm | 0.4 ft | 55°F |
-| L34 | G | Garage | MF-G | 3/4 | 112' | 17' | 147' | 804 | 0.20 gpm | 0.3 ft | 55°F |
-| L35 | G | Garage | MF-G | 5/6 | 148' | 19' | 187' | 1,026 | 0.21 gpm | 0.5 ft | 55°F |
-| L36 | G | Garage | MF-G | 7/8 | 150' | 16' | 184' | 1,009 | 0.20 gpm | 0.4 ft | 55°F |
-| L37 | G | Garage | MF-G | 9/10 | 154' | 13' | 181' | 992 | 0.20 gpm | 0.4 ft | 55°F |
-| L38 | G | Garage | MF-G | 11/12 | 154' | 11' | 176' | 964 | 0.20 gpm | 0.4 ft | 55°F |
-| L39 | G | Garage | MF-G | 14/13 | 154' | 6' | 167' | 913 | 0.20 gpm | 0.4 ft | 55°F |
-| L40 | G | Garage | MF-G | 15/16 | 174' | 2' | 180' | 989 | 0.20 gpm | 0.4 ft | 55°F |
-| L41 | G | Garage, Mechanical | MF-G | 32/31 | 154' | 9' | 172' | 1,161 | 0.23 gpm | 0.5 ft | 60°F |
-| L42 | G | Garage | MF-G | 30/29 | 136' | 17' | 172' | 944 | 0.20 gpm | 0.4 ft | 55°F |
-| L43 | G | Garage, Garage | MF-G | 27/26 | 106' | 29' | 165' | 905 | 0.20 gpm | 0.4 ft | 55°F |
-| Zone 1 | 1 | Master suite | MF-1 |  | 6 loops |  | 880' | 7,289 | 1.5 gpm |  |  |
-| Zone 2 | 2 | Great room and utility | MF-1, MF-2, MF-3, MF-4, MF-5, MF-K |  | 17 loops |  | 2,845' | 18,222 | 4.1 gpm |  |  |
+| L1 | 1 | Master Bed | MF-1 | 20/19 | 121' | 12' | 147' | 925 | 0.20 gpm | 0.3 ft | 76°F |
+| L2 | 1 | Master Bed | MF-1 | 18/17 | 121' | 9' | 140' | 879 | 0.20 gpm | 0.3 ft | 76°F |
+| L3 | 1 | Master Bed | MF-1 | 14/13 | 152' | 6' | 164' | 1,040 | 0.21 gpm | 0.4 ft | 76°F |
+| L4 | 1 | Master Bath | MF-1 | 7/8 | 104' | 13' | 131' | 1,655 | 0.33 gpm | 0.8 ft | 100°F |
+| L5 | 1 | Master Bath, Master Bath | MF-1 | 12/11 | 90' | 19' | 129' | 1,617 | 0.32 gpm | 0.7 ft | 100°F |
+| L6 | 1 | Master Closet, Master Bath | MF-1 | 1/2 | 163' | 17' | 198' | 1,715 | 0.34 gpm | 1.2 ft | 81°F |
+| L7 | 1 | Master Closet | MF-1 | 3/4 | 92' | 21' | 134' | 859 | 0.20 gpm | 0.3 ft | 77°F |
+| L8 | 2 | Laundry | MF-1 | 5/6 | 104' | 9' | 123' | 357 | 0.20 gpm | 0.3 ft | 73°F |
+| L9 | 2 | Laundry | MF-1 | 15/16 | 81' | 3' | 87' | 249 | 0.20 gpm | 0.2 ft | 73°F |
+| L10 | 2 | Mud Room, Powder, Master Hall | MF-2 | 1/2 | 149' | 7' | 165' | 832 | 0.20 gpm | 0.4 ft | 75°F |
+| L11 | 2 | Mud Room | MF-2 | 7/8 | 110' | 17' | 144' | 741 | 0.20 gpm | 0.3 ft | 75°F |
+| L12 | 2 | Kitchen | MF-K | 4/3 | 128' | 20' | 169' | 1,867 | 0.37 gpm | 1.2 ft | 85°F |
+| L13 | 2 | Kitchen | MF-K | 2/1 | 106' | 26' | 159' | 2,019 | 0.40 gpm | 1.3 ft | 85°F |
+| L14 | 2 | Kitchen | MF-K | 10/9 | 156' | 15' | 187' | 487 | 0.20 gpm | 0.4 ft | 72°F |
+| L15 | 2 | Kitchen | MF-K | 8/7 | 156' | 6' | 169' | 441 | 0.20 gpm | 0.4 ft | 72°F |
+| L16 | 2 | Kitchen | MF-K | 6/5 | 156' | 12' | 181' | 472 | 0.20 gpm | 0.4 ft | 72°F |
+| L17 | 2 | Kitchen | MF-5 | 2/1 | 144' | 9' | 164' | 702 | 0.20 gpm | 0.4 ft | 76°F |
+| L18 | 2 | Pantry | MF-K | 12/11 | 107' | 26' | 161' | 1,519 | 0.30 gpm | 0.8 ft | 81°F |
+| L19 | 2 | Entry, Office | MF-5 | 13/12 | 173' | 7' | 189' | 1,706 | 0.34 gpm | 1.1 ft | 79°F |
+| L20 | 3 | Office | MF-5 | 16/17 | 122' | 17' | 156' | 1,378 | 0.28 gpm | 0.6 ft | 79°F |
+| L21 | 2 | Living | MF-5 | 3/4 | 148' | 9' | 167' | 1,092 | 0.22 gpm | 0.5 ft | 79°F |
+| L22 | 2 | Living | MF-5 | 5/6 | 148' | 13' | 174' | 1,143 | 0.23 gpm | 0.5 ft | 79°F |
+| L23 | 2 | Living | MF-3 | 4/3 | 140' | 11' | 163' | 1,003 | 0.20 gpm | 0.4 ft | 76°F |
+| L24 | 2 | Living | MF-3 | 1/2 | 152' | 3' | 159' | 990 | 0.20 gpm | 0.4 ft | 76°F |
+| L25 | 2 | Living | MF-4 | 1/2 | 140' | 7' | 156' | 967 | 0.20 gpm | 0.4 ft | 76°F |
+| L26 | 2 | Living | MF-4 | 11/12 | 152' | 3' | 159' | 990 | 0.20 gpm | 0.4 ft | 76°F |
+| L27 | 3 | Bedroom 1 | MF-3 | 8/7 | 146' | 22' | 191' | 1,980 | 0.40 gpm | 1.5 ft | 80°F |
+| L28 | 3 | Bedroom 1 | MF-3 | 6/5 | 146' | 15' | 178' | 1,762 | 0.35 gpm | 1.1 ft | 80°F |
+| L29 | 3 | Closet (Bedroom 2), Bath 1 | MF-3 | 13/14 | 110' | 32' | 175' | 2,301 | 0.46 gpm | 1.8 ft | 86°F |
+| L30 | 3 | Bedroom 2 | MF-3 | 18/17 | 126' | 12' | 152' | 1,095 | 0.22 gpm | 0.4 ft | 77°F |
+| L31 | 3 | Bedroom 2 | MF-3 | 16/15 | 126' | 16' | 159' | 1,154 | 0.23 gpm | 0.5 ft | 77°F |
+| L32 | 3 | Bath 2 | MF-4 | 3/4 | 136' | 8' | 153' | 869 | 0.20 gpm | 0.4 ft | 76°F |
+| L33 | 3 | Bedroom 3 | MF-4 | 14/13 | 164' | 8' | 180' | 1,989 | 0.40 gpm | 1.4 ft | 81°F |
+| L34 | 3 | Bedroom 3, Closet (Bedroom 3) | MF-4 | 10/9 | 128' | 16' | 160' | 2,259 | 0.45 gpm | 1.6 ft | 97°F |
+| L35 | G | Garage | MF-G | 1/2 | 114' | 18' | 151' | 806 | 0.20 gpm | 0.4 ft | 55°F |
+| L36 | G | Garage | MF-G | 3/4 | 112' | 17' | 147' | 785 | 0.20 gpm | 0.3 ft | 55°F |
+| L37 | G | Garage | MF-G | 5/6 | 148' | 19' | 187' | 1,001 | 0.20 gpm | 0.4 ft | 55°F |
+| L38 | G | Garage | MF-G | 7/8 | 150' | 16' | 184' | 985 | 0.20 gpm | 0.4 ft | 55°F |
+| L39 | G | Garage | MF-G | 9/10 | 154' | 13' | 181' | 968 | 0.20 gpm | 0.4 ft | 55°F |
+| L40 | G | Garage | MF-G | 11/12 | 154' | 11' | 176' | 941 | 0.20 gpm | 0.4 ft | 55°F |
+| L41 | G | Garage | MF-G | 14/13 | 154' | 6' | 167' | 892 | 0.20 gpm | 0.4 ft | 55°F |
+| L42 | G | Garage | MF-G | 15/16 | 174' | 2' | 180' | 966 | 0.20 gpm | 0.4 ft | 55°F |
+| L43 | G | Garage, Mechanical | MF-G | 32/31 | 154' | 9' | 172' | 1,145 | 0.23 gpm | 0.5 ft | 60°F |
+| L44 | G | Garage | MF-G | 30/29 | 136' | 17' | 172' | 922 | 0.20 gpm | 0.4 ft | 55°F |
+| L45 | G | Garage, Garage | MF-G | 27/26 | 106' | 29' | 165' | 883 | 0.20 gpm | 0.4 ft | 55°F |
+| Zone 1 | 1 | Master suite | MF-1 |  | 7 loops |  | 1,043' | 8,689 | 1.8 gpm |  |  |
+| Zone 2 | 2 | Great room and utility | MF-1, MF-2, MF-3, MF-4, MF-5, MF-K |  | 18 loops |  | 2,877' | 17,576 | 4.3 gpm |  |  |
 | Zone 3 | 3 | Bedroom wing and office | MF-3, MF-4, MF-5 |  | 9 loops |  | 1,503' | 14,786 | 3.0 gpm |  |  |
-| Zone G | G | Garage (held at 50°F) | MF-G |  | 11 loops |  | 1,882' | 10,534 | 2.2 gpm |  |  |
+| Zone G | G | Garage (held at 50°F) | MF-G |  | 11 loops |  | 1,882' | 10,293 | 2.2 gpm |  |  |
 
 ### Manifolds
 
@@ -1020,13 +1024,13 @@ Each station's row of 3" port positions along its wall; a loop takes two next to
 
 | Tag | Loops | Ports used | Where | Zones | Feed |
 |---|---|---|---|---|---|
-| MF-1 | 7 loops: L1, L2, L3, L4, L5, L6, L7 | 14 of 14 | Laundry, on the north wall west of the dryer | 1, 2 | 1" pair F-1, 41' each way |
-| MF-2 | 2 loops: L8, L9 | 4 of 8 | Mud room, on the south wall (garage wall), west end | 2 | 1" pair F-2, 27' each way |
-| MF-G | 11 loops: L33, L34, L35, L36, L37, L38, L39, L40, L41, L42, L43 | 22 of 34 | Garage, on the mud room wall (two 7-loop manifolds side by side) | G | 1" pair F-2, 27' each way (shared with MF-2) |
-| MF-K | 6 loops: L10, L11, L12, L13, L14, L16 | 12 of 12 | Mud room, east wall (kitchen wall), south of the powder room | 2 | 1" pair F-K, 17' each way |
-| MF-5 | 5 loops: L15, L17, L18, L19, L20 | 10 of 17 | Pantry, on the east wall (entry wall) | 2, 3 | 1" pair F-5, 12' each way |
-| MF-3 | 7 loops: L21, L22, L25, L26, L27, L28, L29 | 14 of 18 | Bedroom hall, west wall north of the fireplace | 2, 3 | 1" pair F-3, 52' each way |
-| MF-4 | 5 loops: L23, L24, L30, L31, L32 | 10 of 14 | Bedroom hall, west wall south of the fireplace | 2, 3 | 1" pair F-4, 43' each way |
+| MF-1 | 9 loops: L1, L2, L3, L4, L5, L6, L7, L8, L9 | 18 of 20 | Laundry, on the north wall west of the dryer | 1, 2 | 1" pair F-1, 41' each way |
+| MF-2 | 2 loops: L10, L11 | 4 of 8 | Mud room, on the south wall (garage wall), west end | 2 | 1" pair F-2, 27' each way |
+| MF-G | 11 loops: L35, L36, L37, L38, L39, L40, L41, L42, L43, L44, L45 | 22 of 34 | Garage, on the mud room wall (two 7-loop manifolds side by side) | G | 1" pair F-2, 27' each way (shared with MF-2) |
+| MF-K | 6 loops: L12, L13, L14, L15, L16, L18 | 12 of 12 | Mud room, east wall (kitchen wall), south of the powder room | 2 | 1" pair F-K, 17' each way |
+| MF-5 | 5 loops: L17, L19, L20, L21, L22 | 10 of 17 | Pantry, on the east wall (entry wall) | 2, 3 | 1" pair F-5, 12' each way |
+| MF-3 | 7 loops: L23, L24, L27, L28, L29, L30, L31 | 14 of 18 | Bedroom hall, west wall north of the fireplace | 2, 3 | 1" pair F-3, 52' each way |
+| MF-4 | 5 loops: L25, L26, L32, L33, L34 | 10 of 14 | Bedroom hall, west wall south of the fireplace | 2, 3 | 1" pair F-4, 43' each way |
 
 ### Bill of materials
 
@@ -1034,14 +1038,14 @@ Rough-order quantities from the drawing geometry, for pricing. The installer tak
 
 | Item | Qty | Notes |
 |---|---|---|
-| 1/2" O2-barrier PEX, 1,000' coils | 8 coils | 7,109' in 43 uncut lengths of 118' to 191' (the schedule), cut longest first |
-| EPS25 Super 4 nub board, 4' x 4' | 274 boards (55 bundles of 5) | 4,167 sq ft of slab + 5% for cuts; R-18, 1/2" tube channels on 3" centres |
+| 1/2" O2-barrier PEX, 1,000' coils | 8 coils | 7,304' in 45 uncut lengths of 87' to 198' (the schedule), cut longest first |
+| EPS25 Super 4 nub board, 4' x 4' | 285 boards (57 bundles of 5) | 4,337 sq ft of slab + 5% for cuts; R-18, 1/2" tube channels on 3" centres |
 | 1" PEX supply + return, insulated | 404 lf | HS-1 to the stations, in the base course under the boards |
-| Stainless manifolds with flow meters | 7 stations | MF-1 7-loop, MF-2 2-loop, MF-G 11-loop, MF-K 6-loop, MF-5 5-loop, MF-3 7-loop, MF-4 5-loop (MF-G as two manifolds side by side) |
-| 24 V thermal actuators | 43 | one per loop, on the return port |
+| Stainless manifolds with flow meters | 7 stations | MF-1 9-loop, MF-2 2-loop, MF-G 11-loop, MF-K 6-loop, MF-5 5-loop, MF-3 7-loop, MF-4 5-loop (MF-G as two manifolds side by side) |
+| 24 V thermal actuators | 45 | one per loop, on the return port |
 | Zone controller + thermostats | 1 + 4 | T1, T2, T3, TG; outdoor reset sensor |
 | Circulators | 2 | P-R1 constant ΔP for the house, P-RG for the garage with its mixing valve |
 | Manifold cabinets | 7 | recessed at MF-K, MF-5, MF-3 and MF-4; surface at MF-1, MF-2 and MF-G |
 | R-10 rigid foam, 2", slab edge | 346 lf | the perimeter of the slab, full depth |
-| 10-mil vapor barrier | 4,584 sf | under the boards, lapped and taped |
-| Pipe insulation, 1/2" x 12" | 86 pcs | one sleeve on every tube end where it rises out of the concrete |
+| 10-mil vapor barrier | 4,771 sf | under the boards, lapped and taped |
+| Pipe insulation, 1/2" x 12" | 90 pcs | one sleeve on every tube end where it rises out of the concrete |

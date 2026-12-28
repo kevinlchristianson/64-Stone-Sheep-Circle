@@ -55,15 +55,18 @@ META = {
 # apps can show what the plan says next to what the walls measure.
 ROOMS = [
     dict(id='master_bed', name='Master Bed', rect=(16.46, 0.46, 30.54, 17.54), label="14' x 17'", label_sf=258, kind='bed'),
-    dict(id='master_bath', name='Master Bath', rect=(5.833, 5.54, 16.167, 24.167), label="10'-3\" x 18'-7\"", label_sf=189, kind='bath'),
-    dict(id='master_closet', name='Master Closet', rect=(5.833, 24.46, 16.08, 33.84), label="10'-2\" x 9'-4\"", label_sf=107, kind='closet'),
+    dict(id='master_bath', name='Master Bath', rect=(0.46, 5.54, 10.794, 24.167), label="10'-3\" x 18'-7\"", label_sf=189, kind='bath'),
+    dict(id='master_closet', name='Master Closet', rect=(0.46, 24.46, 10.794, 33.84), label="10'-4\" x 9'-4\"", label_sf=97, kind='closet'),
+    # owner, 2026-12-28: the east wall squared up with the garage; the master bath and closet slid 5'-4 1/2" east at
+    # the same sizes, and the strip they left feeds a short master entry, a bigger laundry and a mud room locker bay
+    dict(id='master_entry', name='Master Entry', rect=(11.087, 5.54, 16.167, 17.54), label="5' x 12'", label_sf=61, kind='hall'),
     dict(id='master_hall', name='Master Hall', rect=(25.04, 17.833, 30.54, 21.833), label=None, label_sf=None, kind='hall'),
-    # the laundry's faces sit 2" in from the A-1 drawing: its walls are staggered-stud (STAGGERED below), grown into the
-    # room; the master bath's linen alcove (top left) is not laundry
-    dict(id='laundry', name='Laundry', poly=[(18.294, 18.0), (24.58, 18.0), (24.58, 29.8), (16.54, 29.8), (16.54, 22.434), (18.294, 22.434)], label="8'-4\" x 12'-1\"", label_sf=100, kind='laundry'),
+    # the laundry's faces sit 2" in from the A-1 drawing where its walls are staggered-stud (STAGGERED below); it now runs
+    # west into the strip the master bath left (owner, 2026-12-28)
+    dict(id='laundry', name='Laundry', poly=[(11.254, 18.0), (24.58, 18.0), (24.58, 29.8), (11.254, 29.8)], label="13'-4\" x 11'-10\"", label_sf=158, kind='laundry'),
     dict(id='powder', name='Powder', rect=(25.04, 22.127, 30.54, 27.647), label="5'-5\" x 5'-5\"", label_sf=34, kind='bath'),
-    dict(id='mud', name='Mud Room', poly=[(16.373, 30.26), (25.04, 30.26), (25.04, 27.933), (30.54, 27.933), (30.54, 42.213),
-                                          (25.44, 42.213), (25.44, 36.84), (16.373, 36.84)], label="14'-1\" x 6'-6\"", label_sf=145, kind='hall'),
+    dict(id='mud', name='Mud Room', poly=[(11.087, 30.26), (25.04, 30.26), (25.04, 27.933), (30.54, 27.933), (30.54, 42.213),
+                                          (25.44, 42.213), (25.44, 36.84), (16.373, 36.84), (16.373, 33.84), (11.087, 33.84)], label="14'-1\" x 6'-6\" + 5' x 3'-7\" lockers", label_sf=164, kind='hall'),
     dict(id='dining', name='Dining', rect=(30.833, 5.54, 43.707, 16.12), label="12'-10\" x 10'-7\"", label_sf=147, kind='living'),
     dict(id='kitchen', name='Kitchen', rect=(30.833, 16.12, 43.707, 44.9), label="13' x 28'-9\"", label_sf=376, kind='kitchen'),
     dict(id='pantry', name='Pantry', rect=(34.207, 45.187, 43.707, 53.273), label="9'-5\" x 8'", label_sf=81, kind='closet'),
@@ -81,9 +84,9 @@ ROOMS = [
     dict(id='bath2', name='Bath 2', rect=(68.833, 34.4, 82.98, 39.98), label="14'-1\" x 5'-6\"", label_sf=87, kind='bath'),
     dict(id='bed3', name='Bedroom 3', rect=(64.46, 40.273, 77.46, 53.273), label="12'-11\" x 12'-11\"", label_sf=181, kind='bed'),
     dict(id='bed3_closet', name='Closet (Bedroom 3)', rect=(77.747, 40.273, 82.98, 45.273), label="5'-2\" x 4'-11\"", label_sf=33, kind='closet'),
-    dict(id='garage', name='Garage', poly=[(0.46, 37.133), (5.833, 37.133), (5.833, 34.133), (16.08, 34.133), (16.08, 37.133),
+    dict(id='garage', name='Garage', poly=[(0.46, 34.133), (16.08, 34.133), (16.08, 37.133),
                                            (25.147, 37.133), (25.147, 42.507), (30.54, 42.507), (30.54, 69.633), (15.413, 69.633),
-                                           (15.413, 67.133), (0.46, 67.133)], label="30' x 32'-11\"", label_sf=978, kind='garage'),
+                                           (15.413, 67.133), (0.46, 67.133)], label="30' x 33'", label_sf=994, kind='garage'),
     dict(id='patio', name='Covered Patio', rect=(44.167, 0.0, 64.0, 16.387), label=None, label_sf=None, kind='outdoor'),
     dict(id='porch', name='Front Porch', rect=(31.0, 53.733, 77.913, 62.24), label=None, label_sf=None, kind='outdoor'),
 ]
@@ -103,7 +106,7 @@ W40 = dict(w=4.0, h=4.5, head=8.0, sashes=[2.5, 1.5])       # the 4'-0" units on
 WINDOWS = [
     dict(id='W1', room='master_bed', wall='rear', x=(17.507, 20.007), y=0.0, **W25),
     dict(id='W2', room='master_bed', wall='rear', x=(27.0, 29.5), y=0.0, **W25),
-    dict(id='W3', room='master_bath', wall='rear', x=(8.747, 13.247), y=5.08, w=4.5, h=3.0, head=8.0, sashes=[2.25, 2.25]),
+    dict(id='W3', room='master_bath', wall='rear', x=(3.374, 7.874), y=5.08, w=4.5, h=3.0, head=8.0, sashes=[2.25, 2.25]),
     dict(id='W4', room='dining', wall='rear', x=(32.1, 34.6), y=5.08, **W25),
     # W5 (the middle dining window) removed so the wall keeps a 5'-2" braced panel (owner, 2026-12-27)
     dict(id='W6', room='dining', wall='rear', x=(39.747, 42.247), y=5.08, **W25),
@@ -131,15 +134,16 @@ WINDOWS = [
 DOORS = [
     dict(id='D1', kind='entry', name='Front entry', between=('entry', 'porch'), axis='y', at=53.273, span=(45.793, 49.293), w=3.0, h=8.0, into='entry', ext=True),
     dict(id='D2', kind='french', name='Patio French doors', between=('living', 'patio'), axis='y', at=16.387, span=(51.033, 56.967), w=6.0, h=8.0, into='living', ext=True, leaves=2),
-    dict(id='D3', kind='exterior', name='Garage service door', between=('garage', 'outside'), axis='y', at=36.673, span=(1.307, 4.433), w=3.0, h=6.667, into='garage', ext=True),
+    dict(id='D3', kind='exterior', name='Garage service door (front wall, owner 2026-12-28)', between=('garage', 'outside'), axis='y', at=67.133, span=(1.96, 5.086), w=3.0, h=6.667, into='garage', ext=True),
     dict(id='D4', kind='overhead', name='Garage door 1', between=('garage', 'outside'), axis='x', at=0.0, span=(41.073, 50.193), w=9.0, h=8.0, ext=True),
     dict(id='D5', kind='overhead', name='Garage door 2', between=('garage', 'outside'), axis='x', at=0.0, span=(54.073, 63.193), w=9.0, h=8.0, ext=True),
     dict(id='D6', kind='fire', name='Garage to mud room', between=('garage', 'mud'), axis='y', at=42.213, span=(26.427, 29.553), w=3.0, h=6.667, into='mud'),
     dict(id='D7', kind='double', name='Mechanical (from garage)', between=('garage', 'mechanical'), axis='x', at=30.54, span=(46.627, 51.753), w=5.0, h=6.667, into='garage', leaves=2),
     dict(id='D8', kind='swing', name='Master bedroom', between=('master_hall', 'master_bed'), axis='y', at=17.54, span=(26.38, 29.5), w=3.0, h=6.667, into='master_bed'),
-    dict(id='D9', kind='opening', name='Master bed to bath', between=('master_bed', 'master_bath'), axis='x', at=16.167, span=(14.0, 17.12), w=3.0, h=6.667),
-    dict(id='D10', kind='opening', name='Master bath to closet', between=('master_bath', 'master_closet'), axis='y', at=24.167, span=(11.647, 14.273), w=2.5, h=6.667),
-    dict(id='D11', kind='pocket', name='Master closet to laundry', between=('master_closet', 'laundry'), axis='x', at=16.08, span=(25.307, 27.933), w=2.5, h=6.667),
+    dict(id='D9', kind='opening', name='Master bed to master entry', between=('master_bed', 'master_entry'), axis='x', at=16.167, span=(14.0, 17.12), w=3.0, h=6.667),
+    dict(id='D9B', kind='opening', name='Master entry to bath', between=('master_entry', 'master_bath'), axis='x', at=10.794, span=(14.0, 17.12), w=3.0, h=6.667),
+    dict(id='D10', kind='opening', name='Master bath to closet', between=('master_bath', 'master_closet'), axis='y', at=24.167, span=(6.274, 8.9), w=2.5, h=6.667),
+    dict(id='D11', kind='pocket', name='Master closet to laundry', between=('master_closet', 'laundry'), axis='x', at=10.794, span=(25.307, 27.933), w=2.5, h=6.667),
     dict(id='D12', kind='swing', name='Laundry', between=('mud', 'laundry'), axis='y', at=29.967, span=(19.167, 21.96), w=2.667, h=6.667, into='laundry'),
     dict(id='D13', kind='swing', name='Powder', between=('mud', 'powder'), axis='y', at=27.647, span=(25.733, 28.36), w=2.5, h=6.667, into='powder'),
     dict(id='D14', kind='opening', name='Pantry', between=('kitchen', 'pantry'), axis='y', at=44.9, span=(38.5, 41.127), w=2.5, h=6.667),
@@ -153,7 +157,7 @@ DOORS = [
     dict(id='D22', kind='swing', name='Bath 2', between=('hall', 'bath2'), axis='x', at=68.54, span=(34.773, 37.4), w=2.5, h=6.667, into='bath2'),
     dict(id='D23', kind='swing', name='Bedroom 3', between=('hall', 'bed3'), axis='y', at=39.98, span=(65.1, 67.887), w=2.667, h=6.667, into='bed3'),
     dict(id='D24', kind='swing', name='Bedroom 3 closet', between=('bed3', 'bed3_closet'), axis='x', at=77.46, span=(41.46, 44.087), w=2.5, h=6.667, into='bed3'),
-    dict(id='D25', kind='glass', name='Master shower glass door', between=('master_bath', 'master_bath'), axis='x', at=9.833, span=(19.9, 21.4), w=1.5, h=7.0),
+    dict(id='D25', kind='glass', name='Master shower glass door', between=('master_bath', 'master_bath'), axis='x', at=4.46, span=(19.9, 21.4), w=1.5, h=7.0),
     dict(id='O1', kind='opening', name='Kitchen to master hall', between=('kitchen', 'master_hall'), axis='x', at=30.54, span=(18.127, 21.54), w=3.4, h=8.0),
     dict(id='O2', kind='opening', name='Kitchen to mud room', between=('kitchen', 'mud'), axis='x', at=30.54, span=(38.193, 41.82), w=3.6, h=8.0),
     dict(id='O3', kind='opening', name='Living to bedroom hall', between=('living', 'hall'), axis='x', at=64.167, span=(19.733, 23.36), w=3.6, h=8.0),
@@ -163,13 +167,13 @@ DOORS = [
 # fixture's center; sizes its footprint. K-9135 and K-9136 are the drain tags
 # A-5 puts in the showers and the garage and mechanical floors.
 FIXTURES = [
-    dict(id='MB-WC', room='master_bath', kind='wc', name='ADA toilet', at=(7.05, 7.5), size=(2.35, 1.66)),
-    dict(id='MB-TUB', room='master_bath', kind='tub', name='Pedestal tub (faucet)', at=(7.5, 13.8), size=(2.6, 5.66)),
-    dict(id='MB-LAV1', room='master_bath', kind='lav', name='Vanity sink 1', at=(15.08, 7.6), size=(2.08, 1.8)),
-    dict(id='MB-LAV2', room='master_bath', kind='lav', name='Vanity sink 2', at=(15.08, 11.6), size=(2.08, 1.8)),
-    dict(id='MB-VAN', room='master_bath', kind='cabinet', name='Double vanity, 8\'', at=(15.08, 9.63), size=(2.08, 8.09)),
-    dict(id='MB-SHR', room='master_bath', kind='shower', name='Shower 4\' x 6\' (glass door)', at=(7.83, 21.17), size=(4.0, 6.0)),
-    dict(id='MB-FD', room='master_bath', kind='drain', name='Shower drain K-9136', at=(7.91, 21.08), size=(0.54, 0.55)),
+    dict(id='MB-WC', room='master_bath', kind='wc', name='ADA toilet', at=(1.677, 7.5), size=(2.35, 1.66)),
+    dict(id='MB-TUB', room='master_bath', kind='tub', name='Pedestal tub (faucet)', at=(2.127, 13.8), size=(2.6, 5.66)),
+    dict(id='MB-LAV1', room='master_bath', kind='lav', name='Vanity sink 1', at=(9.707, 7.6), size=(2.08, 1.8)),
+    dict(id='MB-LAV2', room='master_bath', kind='lav', name='Vanity sink 2', at=(9.707, 11.6), size=(2.08, 1.8)),
+    dict(id='MB-VAN', room='master_bath', kind='cabinet', name='Double vanity, 8\'', at=(9.707, 9.63), size=(2.08, 8.09)),
+    dict(id='MB-SHR', room='master_bath', kind='shower', name='Shower 4\' x 6\' (glass door)', at=(2.457, 21.17), size=(4.0, 6.0)),
+    dict(id='MB-FD', room='master_bath', kind='drain', name='Shower drain K-9136', at=(2.537, 21.08), size=(0.54, 0.55)),
     dict(id='B1-LAV', room='bath1', kind='lav', name='Vanity sink', at=(81.89, 7.13), size=(2.08, 3.09)),
     dict(id='B1-WC', room='bath1', kind='wc', name='ADA toilet', at=(81.76, 10.05), size=(2.34, 1.67)),
     dict(id='B1-SHR', room='bath1', kind='shower', name='Shower 5\' x 3\'-4"', at=(80.43, 14.15), size=(5.1, 3.37)),
@@ -178,7 +182,8 @@ FIXTURES = [
     dict(id='PR-LAV', room='powder', kind='lav', name='Lavatory (owner 2026-12-27; not drawn on A-5)', at=(26.0, 25.0), size=(1.5, 1.6)),
     dict(id='LA-WASH', room='laundry', kind='washer', name='Washer (curved front loading)', at=(23.6, 23.3), size=(2.25, 2.5)),
     dict(id='LA-DRY', room='laundry', kind='dryer', name='Dryer (curved)', at=(23.6, 20.6), size=(2.25, 2.5)),
-    dict(id='LA-CAB', room='laundry', kind='cabinet', name='Laundry cabinets / counter', at=(17.54, 26.117), size=(2.0, 7.366)),
+    dict(id='LA-CAB', room='laundry', kind='cabinet', name='Folding counter and cabinets, 5\'-6"', at=(14.0, 19.0), size=(5.5, 2.0)),   # owner, 2026-12-28
+    dict(id='LA-SINK', room='laundry', kind='lav', name='Laundry sink (in the counter)', at=(12.6, 19.0), size=(2.0, 1.8)),
     dict(id='K-RANGE', room='kitchen', kind='range', name='48" range BS655Z-48 (GEM-FPF tag)', at=(32.0, 29.6), size=(2.3, 4.0)),
     dict(id='K-BASE', room='kitchen', kind='cabinet', name='Wall cabinets and counter, left wall', at=(32.02, 30.49), size=(2.3, 14.93)),
     dict(id='K-ISL', room='kitchen', kind='island', name='Island 4\'-5" x 11\'-11"', at=(38.68, 30.6), size=(4.38, 11.92)),
@@ -201,8 +206,8 @@ FIXTURES = [
 # and the energy model.
 ENVELOPE = [(16.0, 0.0), (31.0, 0.0), (31.0, 5.08), (44.167, 5.08), (44.167, 16.387), (64.0, 16.387), (64.0, 5.08),
             (83.44, 5.08), (83.44, 45.733), (77.913, 45.733), (77.913, 53.733), (30.54, 53.733), (30.54, 42.507),
-            (25.147, 42.507), (25.147, 37.133), (16.08, 37.133), (16.08, 34.133), (5.373, 34.133), (5.373, 5.08), (16.0, 5.08)]
-GARAGE_OUTLINE = [(0.0, 36.673), (5.373, 36.673), (5.373, 34.133), (16.08, 34.133), (16.08, 37.133), (25.147, 37.133),
+            (25.147, 42.507), (25.147, 37.133), (16.08, 37.133), (16.08, 34.133), (0.0, 34.133), (0.0, 5.08), (16.0, 5.08)]
+GARAGE_OUTLINE = [(0.0, 34.133), (16.08, 34.133), (16.08, 37.133), (25.147, 37.133),
                   (25.147, 42.507), (30.54, 42.507), (30.54, 53.733), (31.0, 53.733), (31.0, 70.093), (14.96, 70.093),
                   (14.96, 67.593), (0.0, 67.593)]
 
@@ -217,9 +222,8 @@ WALLS = [
     ('E', 20.007, 0.0, 27.0, 0.46),
     ('E', 29.5, 0.0, 30.54, 0.46),
     ('E', 30.54, 0.0, 31.0, 5.54),
-    ('E', 5.373, 5.08, 5.833, 37.133),
-    ('E', 5.833, 5.08, 8.747, 5.54),
-    ('E', 13.247, 5.08, 16.0, 5.54),
+    ('E', 0.46, 5.08, 3.374, 5.54),
+    ('E', 7.874, 5.08, 16.0, 5.54),
     ('E', 31.0, 5.08, 32.1, 5.54),
     ('E', 34.6, 5.08, 39.747, 5.54),
     ('E', 42.247, 5.08, 44.167, 5.54),
@@ -234,7 +238,11 @@ WALLS = [
     ('I', 77.58, 5.54, 77.873, 6.027),
     ('I', 77.58, 8.647, 77.873, 21.233),
     ('E', 43.707, 9.133, 44.167, 11.62),
-    ('I', 5.833, 9.54, 8.5, 9.833),
+    ('I', 0.46, 9.54, 3.127, 9.833),
+    ('I', 10.794, 5.54, 11.087, 14.0),           # master bath / master entry
+    ('I', 10.794, 17.12, 11.087, 25.307),        # master bath and closet / laundry
+    ('I', 10.794, 27.933, 11.087, 33.84),
+    ('I', 11.087, 17.54, 16.167, 17.833),        # master entry / laundry
     ('E', 43.707, 14.12, 44.167, 16.847),
     ('I', 77.873, 15.833, 82.98, 16.127),
     ('E', 44.167, 16.387, 46.173, 16.847),
@@ -245,9 +253,8 @@ WALLS = [
     ('I', 16.167, 17.12, 16.46, 17.833),
     ('I', 16.46, 17.54, 26.38, 17.833),
     ('I', 29.5, 17.54, 30.54, 17.833),
-    ('I', 17.833, 17.833, 18.127, 21.98),
     ('I', 24.747, 17.833, 25.04, 21.98),
-    ('I', 5.833, 17.873, 9.833, 18.167),
+    ('I', 0.46, 17.873, 4.46, 18.167),
     ('I', 64.46, 18.94, 64.94, 19.233),
     ('I', 68.06, 18.94, 68.687, 19.233),
     ('I', 68.687, 18.94, 70.127, 19.233),
@@ -257,25 +264,21 @@ WALLS = [
     ('I', 81.74, 21.233, 82.98, 21.52),
     ('I', 30.54, 21.54, 30.833, 38.193),
     ('I', 25.04, 21.833, 30.54, 22.127),
-    ('I', 16.08, 21.98, 18.127, 22.267),
     ('I', 24.747, 21.98, 25.04, 30.26),
-    ('I', 16.08, 22.267, 16.373, 25.307),
     ('I', 64.167, 23.36, 64.46, 53.273),
-    ('I', 5.833, 24.167, 11.647, 24.46),
-    ('I', 14.273, 24.167, 16.08, 24.46),
+    ('I', 0.46, 24.167, 6.274, 24.46),
+    ('I', 8.9, 24.167, 10.794, 24.46),
     ('E', 82.98, 25.313, 83.44, 30.313),
     ('I', 25.04, 27.647, 25.733, 27.933),
     ('I', 28.36, 27.647, 30.54, 27.933),
-    ('I', 16.08, 27.933, 16.373, 36.84),
-    ('I', 16.373, 29.967, 19.167, 30.26),
+    ('I', 16.08, 33.84, 16.373, 36.84),          # mud room / garage
+    ('I', 11.087, 29.967, 19.167, 30.26),
     ('I', 21.96, 29.967, 24.747, 30.26),
     ('E', 82.98, 32.813, 83.44, 45.733),
     ('I', 68.54, 33.567, 68.833, 34.773),
-    ('I', 5.833, 33.84, 16.08, 34.133),
+    ('I', 0.46, 33.84, 16.08, 34.133),           # master closet and locker bay / garage
     ('I', 68.833, 34.107, 82.98, 34.4),
-    ('E', 0.0, 36.673, 0.46, 41.073),
-    ('E', 0.46, 36.673, 1.307, 37.133),
-    ('E', 4.433, 36.673, 5.373, 37.133),
+    ('E', 0.0, 5.08, 0.46, 41.073),              # one straight east wall (owner, 2026-12-28)
     ('I', 16.08, 36.84, 25.147, 37.133),
     ('I', 25.147, 36.84, 25.44, 42.507),
     ('I', 68.54, 37.4, 68.833, 39.98),
@@ -308,7 +311,8 @@ WALLS = [
     ('E', 73.413, 53.273, 77.46, 53.733),
     ('E', 30.54, 53.733, 31.0, 70.093),
     ('E', 0.0, 63.193, 0.46, 67.593),
-    ('E', 0.46, 67.133, 9.293, 67.593),
+    ('E', 0.46, 67.133, 1.96, 67.593),
+    ('E', 5.086, 67.133, 9.293, 67.593),
     ('E', 11.793, 67.133, 14.96, 67.593),
     ('E', 14.96, 67.133, 15.413, 70.093),
     ('E', 15.413, 69.633, 18.789, 70.093),
@@ -322,11 +326,10 @@ WALLS = [
 STAGGER_GROW = 2 / 12
 STAGGERED = [
     ((16.46, 17.54, 26.38, 17.833), (17.833, 25.04), 'y1'),   # master bed / laundry
-    ((17.833, 17.833, 18.127, 21.98), None, 'x1'),            # master bath linen alcove / laundry
-    ((16.08, 21.98, 18.127, 22.267), None, 'y1'),
-    ((16.08, 22.267, 16.373, 25.307), None, 'x1'),            # master closet / laundry, either side of the pocket door D11
-    ((16.08, 27.933, 16.373, 36.84), (27.933, 30.26), 'x1'),
-    ((16.373, 29.967, 19.167, 30.26), None, 'y0'),            # mud room / laundry, either side of D12
+    ((10.794, 17.12, 11.087, 25.307), (17.833, 25.307), 'x1'),   # master bath and closet / laundry, either side of the pocket door D11
+    ((10.794, 27.933, 11.087, 33.84), (27.933, 29.967), 'x1'),
+    ((11.087, 17.54, 16.167, 17.833), None, 'y1'),            # master entry / laundry
+    ((11.087, 29.967, 19.167, 30.26), None, 'y0'),            # mud room / laundry, either side of D12
     ((21.96, 29.967, 24.747, 30.26), None, 'y0'),
     ((24.747, 17.833, 25.04, 21.98), None, 'x0'),             # master hall and powder / laundry
     ((24.747, 21.98, 25.04, 30.26), None, 'x0'),

@@ -119,7 +119,7 @@ UNITS = {
 
 # (id, room, wall face side, centre along the wall, unit, rooms it serves, condensate, controller spot)
 HEADS = [
-    ('IU-1', 'master_bed', 'n', 23.5, 'CU-1', ['master_bed', 'master_bath', 'master_closet', 'master_hall'], 'gravity', (25.0, 17.42)),
+    ('IU-1', 'master_bed', 'n', 23.5, 'CU-1', ['master_bed', 'master_bath', 'master_closet', 'master_hall', 'master_entry'], 'gravity', (25.0, 17.42)),
     ('IU-2', 'dining', 'w', 12.6, 'CU-1', ['dining'], 'pump', (30.95, 16.4)),
     ('IU-3', 'living', 'e', 37.0, 'CU-1', ['living', 'kitchen', 'entry', 'pantry'], 'pump', (64.05, 40.4)),
     ('IU-4', 'bed1', 'n', 71.02, 'CU-2', ['bed1', 'bed1_closet', 'bath1'], 'gravity', (69.4, 18.82)),

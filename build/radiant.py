@@ -35,7 +35,7 @@ BOARD_Z = (-0.75, -0.333) # the board itself: 5" from the base course to the top
 
 ZONES = {
     'Z1': dict(name='Master suite', color='#c62828', stat='T1', where='Master bed, interior wall by the hall door',
-               rooms=['master_bed', 'master_bath', 'master_closet', 'master_hall']),
+               rooms=['master_bed', 'master_bath', 'master_closet', 'master_hall', 'master_entry']),
     'Z2': dict(name='Great room and utility', color='#e65100', stat='T2', where='Kitchen side of the living room, on the entry wall, away from the fireplace and the patio glass',
                rooms=['kitchen', 'dining', 'pantry', 'living', 'entry', 'laundry', 'powder', 'mud']),
     'Z3': dict(name='Bedroom wing and office', color='#1565c0', stat='T3', where='Bedroom hall, south end',
@@ -52,7 +52,7 @@ STATS = {'T1': (27.6, 16.6), 'T2': (46.0, 41.6), 'T3': (66.5, 39.2), 'TG': (24.2
 HS = (33.55, 48.8)         # wall-hung on the mechanical closet's east wall (P-1's water manifold and heater share the closet)
 T_SUP = 110.0              # design supply cap, °F: keeps a condensing boiler condensing
 STATIONS = {
-    'MF-1': dict(room='laundry', axis='y', face=18.0, side=+1, lo=18.75, hi=22.0, mount=(2.5, 4.1), riser=(22.6, 18.4),
+    'MF-1': dict(room='laundry', axis='y', face=18.0, side=+1, lo=17.25, hi=22.0, mount=(2.5, 4.1), riser=(22.6, 18.4),
                  where='Laundry, on the north wall west of the dryer',
                  detail='Surface-mounted manifold cabinet on the laundry\'s north wall, between the linen alcove and the dryer. That wall is the staggered-stud sound wall to the master bed, so the cabinet is not recessed. The master bed, bath and hall loops come under that wall straight up into it; the closet, bath and laundry loops come up from the laundry side.'),
     'MF-2': dict(room='mud', axis='y', face=36.84, side=-1, lo=17.0, hi=18.75, mount=(2.5, 4.1), riser=(19.4, 36.4),
@@ -102,13 +102,16 @@ PENETRATIONS = ([f for f in HOUSE['fixtures'] if f['kind'] in ('drain', 'wc', 't
 PANELS = {
     # zone 1, master suite: MF-1
     'MB':  ('master_bed', 16.76, 0.76, 30.24, 15.5, 'Sr', 'MF-1', 0),     # three bands; the rows south of it carry the bath leaders east to the gate
-    'BAM': ('master_bath', 6.13, 11.25, 14.75, 17.25, 'Er', 'MF-1', 0),   # the bath between the toilet partition and the shower, vanity and tub included; ends at the bedroom door
-    'BAN': ('master_bath', 8.75, 6.25, 15.87, 11.1, 'Sr', 'MF-1', 0),     # north end by the vanity, running on into the toilet nook (BAW); its leaders go down the vanity wall to the door
-    'BAW': ('master_bath', 6.13, 5.84, 8.5, 9.0, 'E', 'MF-1', 0),         # the toilet nook, tail of BAN
-    'MCN': ('master_closet', 6.75, 25.25, 15.0, 28.0, 'E', 'MF-1', 0),   # closet, north half, running on through the bath door into the shower end of the bath (BAS)
-    'BAS': ('master_bath', 6.13, 19.0, 15.87, 23.0, 'Sr', 'MF-1', 0),     # shower end of the bath, tail of MCN
-    'LA':  ('laundry', 20.25, 19.0, 24.6, 28.5, 'N', 'MF-1', 0),          # laundry under the washer and dryer, straight up into the ports, running on through the pocket door into the closet's south half (MCS)
-    'MCS': ('master_closet', 6.13, 28.25, 15.25, 33.54, 'E', 'MF-1', 0),  # closet, south half, tail of LA
+    # the master bath and closet sit 5'-4 1/2" further east (owner, 2026-12-28): their leaders come out through the master
+    # entry (heated by that bundle) and the bedroom to the gate, or through the pocket door and up the laundry's west wall
+    'BAM': ('master_bath', 0.76, 11.25, 9.38, 17.25, 'Er', 'MF-1', 0),   # the bath between the toilet partition and the shower, vanity and tub included; ends at the entry opening
+    'BAN': ('master_bath', 3.38, 6.25, 10.25, 11.1, 'Sr', 'MF-1', 0),     # north end by the vanity, running on into the toilet nook (BAW); its leaders go down the vanity wall to the opening
+    'BAW': ('master_bath', 0.76, 5.84, 3.13, 9.0, 'E', 'MF-1', 0),       # the toilet nook, tail of BAN
+    'MCN': ('master_closet', 1.38, 25.25, 9.63, 28.0, 'E', 'MF-1', 0),   # closet, north half, running on through the bath door into the shower end of the bath (BAS)
+    'BAS': ('master_bath', 0.76, 19.0, 10.25, 23.0, 'Sr', 'MF-1', 0),     # shower end of the bath, tail of MCN
+    'MCS': ('master_closet', 0.76, 28.25, 9.88, 33.54, 'E', 'MF-1', 0),  # closet, south half, out the pocket door and up the laundry's west wall
+    'LAW': ('laundry', 13.25, 20.75, 19.5, 29.3, 'N', 'MF-1', 0),        # laundry, west part (owner, 2026-12-28), under the folding counter's lane
+    'LA':  ('laundry', 20.25, 19.0, 24.6, 28.5, 'N', 'MF-1', 0),          # laundry under the washer and dryer, straight up into the ports
     # zone 2, great room and utility: MF-2, MF-K, MF-5
     'MUW': ('mud', 17.25, 30.75, 24.75, 35.6, 'W', 'MF-2', 0),            # mud room west of the garage door, straight down into the ports; runs on through the powder room (PW) into the master hall (MH)
     'PW':  ('powder', 26.0, 22.5, 30.24, 27.25, 'S', 'MF-2', 0),         # the powder room, under the toilet and lav; tail of MUW
@@ -156,7 +159,7 @@ PANELS = {
 # loops that run on through more panels (open pairs through all but the last, routed pair connectors between, closed pair in the last)
 # chain heads whose far edge is a wall: their open pair ends beside their own leads at the entry edge instead
 OPEN_AT_ENTRY = {'GE2', 'B3E'}
-CHAINS = [('C2', 'BT1'), ('BAN', 'BAW'), ('MCN', 'BAS'), ('LA', 'MCS'), ('MUW', 'PW', 'MH'), ('EN', 'OF0'), ('B3E', 'B3C'), ('GE0', 'MECH'), ('GE2', 'GSS')]
+CHAINS = [('C2', 'BT1'), ('BAN', 'BAW'), ('MCN', 'BAS'), ('MUW', 'PW', 'MH'), ('EN', 'OF0'), ('B3E', 'B3C'), ('GE0', 'MECH'), ('GE2', 'GSS')]
 # where the bands of one panel go to different stations
 BAND_STATION = {}
 # bands set by hand (6" rows per loop, from the first row): LE1's two north bands keep their lead nodes clear of the
@@ -167,7 +170,7 @@ BANDS = {'MB': [8, 8, 10], 'B1': [12, 12], 'B2': [10, 10], 'GW0': [4], 'GW1': [4
 # each other toward a gate, the far band goes first and turns off before the near one passes it; where every band
 # leaves through the same door, the near band goes first and the far one comes round the outside.
 # An entry is a panel, or 'panel.band' for one band of it.
-ORDER = ['BAM', 'BAN', 'MCN', 'LA', 'MB', 'MUW', 'MUE', 'PA', 'KN.0', 'KN.1', 'KNN.1', 'KNN.0', 'KN.2', 'KE', 'LW.0', 'LW.1', 'EN', 'OF1',
+ORDER = ['BAM', 'BAN', 'MCN', 'MCS', 'LAW', 'LA', 'MB', 'MUW', 'MUE', 'PA', 'KN.0', 'KN.1', 'KNN.1', 'KNN.0', 'KN.2', 'KE', 'LW.0', 'LW.1', 'EN', 'OF1',
          'LE0', 'LE1', 'B1.1', 'B1.0', 'C2', 'B2.1', 'B2.0', 'LE3', 'LE2', 'B3', 'B3E', 'BT2',
          'GW0', 'GW1', 'GW2', 'GW3', 'GW4', 'GW5', 'GS', 'GM1', 'GE0', 'GE1', 'GE2']
 NEAR_FIRST = set()
@@ -185,7 +188,7 @@ KEEP_OUT = {
             # bedroom 1's west band takes the west side of its door so the east band can come round outside it
             'B1.1': [(66.5, 18.25, 68.5, 22.0)]}
 # a loop held to one pair of ports: the coordinate along the port row of its first port (the next one is its second)
-PORT = {'BAM': 18.75, 'BAN': 19.75, 'MUW': 17.0, 'PA': 34.25, 'KN.0': 33.75, 'KN.1': 33.25, 'KNN.1': 31.75, 'KNN.0': 32.25, 'KN.2': 32.75,
+PORT = {'MCN': 17.25, 'MCS': 17.75, 'LAW': 18.25, 'BAM': 18.75, 'BAN': 19.75, 'MUW': 17.0, 'PA': 34.25, 'KN.0': 33.75, 'KN.1': 33.25, 'KNN.1': 31.75, 'KNN.0': 32.25, 'KN.2': 32.75,
         'KE': 46.75, 'LW.0': 47.25, 'LW.1': 47.75, 'EN': 49.5, 'OF1': 50.5,
         'LE0': 24.5, 'LE1': 24.0, 'B1.1': 25.0, 'B1.0': 25.5, 'C2': 27.0, 'B2.1': 27.5, 'B2.0': 28.0,
         'LE2': 33.5, 'BT2': 34.0, 'B3E': 35.5, 'LE3': 36.0, 'B3': 36.5,

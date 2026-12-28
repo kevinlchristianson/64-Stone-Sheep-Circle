@@ -119,8 +119,8 @@ WINDOWS = [
     dict(id='W16', room='office', wall='front', x=(56.813, 60.813), y=53.273, **W40),
     dict(id='W17', room='bed3', wall='front', x=(69.413, 73.413), y=53.273, **W40),
     dict(id='W18', room='garage', wall='front', x=(9.293, 11.793), y=67.133, **W25),
-    dict(id='W19', room='garage', wall='front', x=(20.0, 22.5), y=69.633, **W25),   # W19-W20 paired at the centre: 4'+ braced panels each side (owner, 2026-12-27)
-    dict(id='W20', room='garage', wall='front', x=(23.45, 25.95), y=69.633, **W25),
+    dict(id='W19', room='garage', wall='front', x=(18.789, 21.289), y=69.633, **W25),   # W19-W20 balanced on the wall, three equal 3'-4 1/2" piers (owner, 2026-12-28)
+    dict(id='W20', room='garage', wall='front', x=(24.665, 27.165), y=69.633, **W25),
 ]
 
 # Doors and cased openings. 'at' is the wall line, 'span' the opening along
@@ -311,9 +311,9 @@ WALLS = [
     ('E', 0.46, 67.133, 9.293, 67.593),
     ('E', 11.793, 67.133, 14.96, 67.593),
     ('E', 14.96, 67.133, 15.413, 70.093),
-    ('E', 15.413, 69.633, 20.0, 70.093),
-    ('E', 22.5, 69.633, 23.45, 70.093),
-    ('E', 25.95, 69.633, 30.54, 70.093),
+    ('E', 15.413, 69.633, 18.789, 70.093),
+    ('E', 21.289, 69.633, 24.665, 70.093),
+    ('E', 27.165, 69.633, 30.54, 70.093),
 ]
 
 # Staggered-stud sound walls around the laundry (owner, 2026-10-13): 2x6 plates with 2x4 studs alternating faces.
